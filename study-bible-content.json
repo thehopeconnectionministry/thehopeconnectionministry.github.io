@@ -1,5 +1,5 @@
 {
- "version": 7,
+ "version": 8,
  "plans": {
   "p30": {
    "title": "30 Days With Jesus",
@@ -4143,6 +4143,1782 @@
      "label": "Helps: How to Study the Bible From A to Z"
     }
    ]
+  },
+  {
+   "a": "The \"Syrian language\" is Aramaic. If you read the King James, Daniel 2:4 says the wise men spoke to the king \"in Syriack\" — the newer translations just call it Aramaic. It was the everyday trade language of the ancient world, the tongue of Syria and Babylon. Whole stretches of Daniel (2:4–7:28) and Ezra were written in it, not Hebrew. And Jesus Himself spoke Aramaic — when He cried out from the cross, He cried out in the language of His own home. So when you read about the Syrian language, you are reading about the very words on Jesus' lips.",
+   "id": "lang-syrian",
+   "keywords": "syriac syriack aramaic chaldee daniel ezra language syria",
+   "pointers": [
+    {
+     "b": "DAN",
+     "c": 2,
+     "label": "Read Daniel 2",
+     "type": "read",
+     "v": 4
+    },
+    {
+     "b": "MRK",
+     "c": 15,
+     "label": "Read Mark 15",
+     "type": "read",
+     "v": 34
+    }
+   ],
+   "q": "What is the Syrian language in the Bible?",
+   "scriptures": [
+    {
+     "ref": "Daniel 2:4",
+     "text": "Then the Chaldeans said to the king in Aramaic, \"O king, live forever! Tell your servants the dream, and we will show the interpretation.\""
+    },
+    {
+     "ref": "Mark 15:34",
+     "text": "And at the ninth hour Jesus cried with a loud voice, \"Eloi, Eloi, lema sabachthani?\" which means, \"My God, my God, why have you forsaken me?\""
+    }
+   ],
+   "topic": "the languages of the Bible"
+  },
+  {
+   "a": "The Old Testament was written in Hebrew, the language of God's own people, Israel. A few parts were written in Aramaic instead — parts of Daniel and Ezra, and a verse in Jeremiah — because God's people lived under foreign empires for a time. Hebrew is read right to left, and it is a concrete, picture-filled language: its words for sin, grace, and faith carry the weight of real life. You do not need to learn Hebrew to hear God in the Old Testament — but knowing it was written in the language of a real people, in real places, reminds you this Book is history, not myth.",
+   "id": "lang-hebrew",
+   "keywords": "hebrew old testament original language written",
+   "pointers": [
+    {
+     "b": "GEN",
+     "c": 1,
+     "label": "Read Genesis 1",
+     "type": "read",
+     "v": 1
+    }
+   ],
+   "q": "What language was the Old Testament written in?",
+   "scriptures": [
+    {
+     "ref": "Genesis 1:1",
+     "text": "In the beginning, God created the heavens and the earth."
+    },
+    {
+     "ref": "Psalm 119:105",
+     "text": "Your word is a lamp to my feet and a light to my path."
+    }
+   ],
+   "topic": "the languages of the Bible"
+  },
+  {
+   "a": "The New Testament was written in Greek — not the high Greek of the philosophers, but Koine, the common Greek of the street, the market, and the home. God saw to it that the good news was first written in the language ordinary people actually spoke across the whole Roman world. That is just like Him: the gospel was never locked away for scholars only. When John calls Jesus the Alpha and the Omega, he is using the first and last letters of the Greek alphabet — Jesus is the beginning and the end of everything, from A to Z and beyond.",
+   "id": "lang-greek",
+   "keywords": "greek koine new testament original language written alpha omega",
+   "pointers": [
+    {
+     "b": "JHN",
+     "c": 1,
+     "label": "Read John 1",
+     "type": "read",
+     "v": 1
+    }
+   ],
+   "q": "What language was the New Testament written in?",
+   "scriptures": [
+    {
+     "ref": "John 1:1",
+     "text": "In the beginning was the Word, and the Word was with God, and the Word was God."
+    },
+    {
+     "ref": "Revelation 1:8",
+     "text": "\"I am the Alpha and the Omega,\" says the Lord God, \"who is and who was and who is to come, the Almighty.\""
+    }
+   ],
+   "topic": "the languages of the Bible"
+  },
+  {
+   "a": "Because the Bible was not written in English. It came to us in Hebrew, Aramaic, and Greek, and faithful people have worked ever since to carry it into the language of each generation. Some translations lean word-for-word, some lean thought-for-thought, but the good ones are all reaching back to the same original words. The differences between faithful translations are small; the message is the same. Pick one you can understand, read it every day, and let it read you. What matters is not which faithful translation sits on your table, but whether the Word is getting into your heart.",
+   "id": "lang-translations",
+   "keywords": "translations versions kjv esv why different bible english",
+   "pointers": [
+    {
+     "b": "2TI",
+     "c": 3,
+     "label": "Read 2 Timothy 3",
+     "type": "read",
+     "v": 16
+    }
+   ],
+   "q": "Why are there so many Bible translations?",
+   "scriptures": [
+    {
+     "ref": "2 Timothy 3:16",
+     "text": "All Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for training in righteousness."
+    },
+    {
+     "ref": "Nehemiah 8:8",
+     "text": "They read from the book, from the Law of God, clearly, and they gave the sense, so that the people understood the reading."
+    }
+   ],
+   "topic": "the languages of the Bible"
+  },
+  {
+   "a": "To be born again is to be made alive by God. We are not just improved or turned over a new leaf — dead hearts are given new life by the Holy Spirit. R.C. Sproul taught this plainly: in the new birth, God acts first — He makes the heart alive, and then we believe. That order matters, because it means your salvation starts with God's mercy, not your effort. A man in a graveyard cannot raise himself. God raises him, and then he opens his eyes and trusts Jesus. If you are trusting Christ today, it is because God first gave you a heart that could.",
+   "id": "born-again",
+   "keywords": "born again new birth regeneration saved nicodemus",
+   "pointers": [
+    {
+     "b": "JHN",
+     "c": 3,
+     "label": "Read John 3",
+     "type": "read",
+     "v": 3
+    }
+   ],
+   "q": "What does it mean to be born again?",
+   "scriptures": [
+    {
+     "ref": "John 3:3",
+     "text": "Jesus answered him, \"Truly, truly, I say to you, unless one is born again he cannot see the kingdom of God.\""
+    },
+    {
+     "ref": "Ezekiel 36:26",
+     "text": "And I will give you a new heart, and a new spirit I will put within you. And I will remove the heart of stone from your flesh and give you a heart of flesh."
+    }
+   ],
+   "topic": "salvation"
+  },
+  {
+   "a": "Repentance is a change of mind that shows up as a change of direction. It is not just feeling bad — plenty of people feel bad and go right back. Paul Washer has pressed this home for years: true repentance turns from sin and turns to God, and over time it bears fruit in a changed life. Godly grief over sin leads somewhere — it leads home. Worldly grief just leads to death. So do not only say the words. Turn. Walk the other way, toward Christ, one step at a time, and keep turning every day you live.",
+   "id": "repentance",
+   "keywords": "repent repentance turn sorry change mind",
+   "pointers": [
+    {
+     "b": "ACT",
+     "c": 3,
+     "label": "Read Acts 3",
+     "type": "read",
+     "v": 19
+    },
+    {
+     "b": "2CO",
+     "c": 7,
+     "label": "Read 2 Corinthians 7",
+     "type": "read",
+     "v": 10
+    }
+   ],
+   "q": "What is repentance?",
+   "scriptures": [
+    {
+     "ref": "Acts 3:19",
+     "text": "Repent therefore, and turn back, that your sins may be blotted out."
+    },
+    {
+     "ref": "2 Corinthians 7:10",
+     "text": "For godly grief produces a repentance that leads to salvation without regret, whereas worldly grief produces death."
+    }
+   ],
+   "topic": "salvation"
+  },
+  {
+   "a": "Faith is trusting Jesus Christ — resting your whole weight on who He is and what He has done. It is not a feeling, and it is not believing in yourself. Faith has an object, and the object is Christ. A weak faith holding on to a strong Savior is safer than a strong faith holding on to anything else. Faith comes by hearing the Word, so the way to grow it is not to stare at your faith, but to keep looking at Jesus and keep feeding on what God has said.",
+   "id": "faith-what",
+   "keywords": "faith believe trust what is",
+   "pointers": [
+    {
+     "b": "HEB",
+     "c": 11,
+     "label": "Read Hebrews 11",
+     "type": "read",
+     "v": 1
+    }
+   ],
+   "q": "What is faith?",
+   "scriptures": [
+    {
+     "ref": "Hebrews 11:1",
+     "text": "Now faith is the assurance of things hoped for, the conviction of things not seen."
+    },
+    {
+     "ref": "Romans 10:17",
+     "text": "So faith comes from hearing, and hearing through the word of Christ."
+    }
+   ],
+   "topic": "salvation"
+  },
+  {
+   "a": "No — and that is the bad news before the good news. The law shows us we cannot climb to God by being good; even our best days fall short of His holiness. Martin Luther's whole struggle ended here: the righteous live by faith, not by merit. God saves us by mercy, not by reward. Good works still matter — they are the fruit of a saved life, the evidence that faith is real. But fruit is not the root. Christ is the root. Stop trying to earn what can only be received, and receive it.",
+   "id": "grace-vs-works",
+   "keywords": "works earn good enough grace merit heaven",
+   "pointers": [
+    {
+     "b": "TIT",
+     "c": 3,
+     "label": "Read Titus 3",
+     "type": "read",
+     "v": 5
+    }
+   ],
+   "q": "Can I earn my way to God by being good?",
+   "scriptures": [
+    {
+     "ref": "Titus 3:5",
+     "text": "He saved us, not because of works done by us in righteousness, but according to his own mercy, by the washing of regeneration and renewal of the Holy Spirit."
+    },
+    {
+     "ref": "Romans 3:23",
+     "text": "For all have sinned and fall short of the glory of God."
+    }
+   ],
+   "topic": "salvation"
+  },
+  {
+   "a": "If your salvation rested on your grip, you would lose it before supper. It rests on God's grip. The same God who began the work has promised to finish it, and nobody finishes stronger than God. That does not make a Christian careless — a person truly born again will keep coming back to Christ, keep repenting, keep holding on, because God is holding him. Warnings in Scripture are real, and they are one of the very tools God uses to keep His people. Your part is to keep trusting. His part is to keep you — and He has never dropped one yet.",
+   "id": "once-saved",
+   "keywords": "lose salvation eternal security kept fall away",
+   "pointers": [
+    {
+     "b": "PHP",
+     "c": 1,
+     "label": "Read Philippians 1",
+     "type": "read",
+     "v": 6
+    }
+   ],
+   "q": "Can I lose my salvation?",
+   "scriptures": [
+    {
+     "ref": "Philippians 1:6",
+     "text": "And I am sure of this, that he who began a good work in you will bring it to completion at the day of Jesus Christ."
+    },
+    {
+     "ref": "Jude 24",
+     "text": "Now to him who is able to keep you from stumbling and to present you blameless before the presence of his glory with great joy."
+    }
+   ],
+   "topic": "assurance"
+  },
+  {
+   "a": "That is an honest question, and it deserves an honest answer. Paul Washer has spent his ministry warning people not to rest their eternity on a prayer they prayed once while their life never changed. The Bible never says, \"Remember the date and relax.\" It says, \"Examine yourselves.\" Assurance does not come from a memory — it comes from trusting Christ now and seeing the fruit of a new heart over time. If you are troubled by the question, that itself may be the Spirit stirring you. Do not argue with it. Come to Christ fresh today, trust Him now, and let a changed life follow. He turns no one away who comes.",
+   "id": "examine-assurance",
+   "keywords": "sinners prayer examine assurance changed fruit really saved",
+   "pointers": [
+    {
+     "b": "2CO",
+     "c": 13,
+     "label": "Read 2 Corinthians 13",
+     "type": "read",
+     "v": 5
+    }
+   ],
+   "q": "I prayed a prayer years ago, but nothing changed. Am I saved?",
+   "scriptures": [
+    {
+     "ref": "2 Corinthians 13:5",
+     "text": "Examine yourselves, to see whether you are in the faith. Test yourselves. Or do you not realize this about yourselves, that Jesus Christ is in you? — unless indeed you fail to meet the test!"
+    },
+    {
+     "ref": "1 John 5:13",
+     "text": "I write these things to you who believe in the name of the Son of God, that you may know that you have eternal life."
+    }
+   ],
+   "topic": "assurance"
+  },
+  {
+   "a": "Jesus is God the Son, come in real flesh. He is not a good teacher only, not an angel, not a created being — He is the image of the invisible God, the One through whom everything was made. He lived the sinless life we could not live, died the death our sins deserved, and rose again bodily on the third day. He is the way, the truth, and the life — not one way among many, but the way. Everything in this faith stands or falls on who He is, and the Bible's answer is plain: He is Lord.",
+   "id": "who-is-jesus",
+   "keywords": "jesus christ who son of god messiah",
+   "pointers": [
+    {
+     "b": "COL",
+     "c": 1,
+     "label": "Read Colossians 1",
+     "type": "read",
+     "v": 15
+    },
+    {
+     "b": "JHN",
+     "c": 14,
+     "label": "Read John 14",
+     "type": "read",
+     "v": 6
+    }
+   ],
+   "q": "Who is Jesus?",
+   "scriptures": [
+    {
+     "ref": "Colossians 1:15",
+     "text": "He is the image of the invisible God, the firstborn of all creation."
+    },
+    {
+     "ref": "John 14:6",
+     "text": "Jesus said to him, \"I am the way, and the truth, and the life. No one comes to the Father except through me.\""
+    }
+   ],
+   "topic": "Jesus"
+  },
+  {
+   "a": "Because sin is real, and God is just. The bad news: our sin earned death, and a holy God does not sweep that under the rug. The good news: in love, God the Son took our place. On the cross, Jesus bore the punishment that belonged to us, so that everyone who trusts Him can be forgiven and made right with God — not by ignoring sin, but by paying for it in full. The cross is where God's justice and God's mercy meet. He was pierced for our transgressions — ours. That is why He had to die, and why His death is enough.",
+   "id": "why-jesus-die",
+   "keywords": "cross why die crucified atonement sacrifice",
+   "pointers": [
+    {
+     "b": "ISA",
+     "c": 53,
+     "label": "Read Isaiah 53",
+     "type": "read",
+     "v": 5
+    }
+   ],
+   "q": "Why did Jesus have to die?",
+   "scriptures": [
+    {
+     "ref": "Isaiah 53:5",
+     "text": "But he was pierced for our transgressions; he was crushed for our iniquities; upon him was the chastisement that brought us peace, and with his wounds we are healed."
+    },
+    {
+     "ref": "Romans 5:8",
+     "text": "But God shows his love for us in that while we were still sinners, Christ died for us."
+    }
+   ],
+   "topic": "Jesus"
+  },
+  {
+   "a": "The Trinity means God is one God in three Persons — Father, Son, and Holy Spirit. Not three gods, and not one God wearing three masks. Each Person is fully God, and yet there is only one God. Augustine wrestled with this long ago and taught the church to hold both truths at once: one in essence, three in person. You can see all three together at Jesus' baptism — the Son in the water, the Spirit descending, the Father speaking from heaven. We will never fit God into a box small enough for our minds, and we do not have to. We bow, we believe, and we baptize in that one great Name.",
+   "id": "trinity",
+   "keywords": "trinity father son holy spirit three one god",
+   "pointers": [
+    {
+     "b": "MAT",
+     "c": 3,
+     "label": "Read Matthew 3 — Jesus' baptism",
+     "type": "read",
+     "v": 16
+    }
+   ],
+   "q": "What is the Trinity?",
+   "scriptures": [
+    {
+     "ref": "Matthew 28:19",
+     "text": "Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit."
+    },
+    {
+     "ref": "2 Corinthians 13:14",
+     "text": "The grace of the Lord Jesus Christ and the love of God and the fellowship of the Holy Spirit be with you all."
+    }
+   ],
+   "topic": "God"
+  },
+  {
+   "a": "When the disciples asked Jesus to teach them to pray, He gave them a pattern, not a magic formula. Start with the Father — His name honored, His kingdom come, His will done. Then bring your needs: today's bread, forgiveness as you forgive, and protection from temptation. Notice the order. God first, then us. You can pray His words word-for-word, and you can also pray your own prayers shaped by His pattern. Either way, you are praying the way Jesus taught — like a child talking to a Father who loves him.",
+   "id": "lords-prayer",
+   "keywords": "lords prayer our father how pray jesus taught",
+   "pointers": [
+    {
+     "b": "MAT",
+     "c": 6,
+     "label": "Read Matthew 6",
+     "type": "read",
+     "v": 9
+    }
+   ],
+   "q": "How did Jesus teach us to pray?",
+   "scriptures": [
+    {
+     "ref": "Matthew 6:9-10",
+     "text": "Pray then like this: \"Our Father in heaven, hallowed be your name. Your kingdom come, your will be done, on earth as it is in heaven.\""
+    },
+    {
+     "ref": "Luke 11:1",
+     "text": "Now Jesus was praying in a certain place, and when he finished, one of his disciples said to him, \"Lord, teach us to pray, as John taught his disciples.\""
+    }
+   ],
+   "topic": "prayer"
+  },
+  {
+   "a": "First, be sure He hasn't — \"no\" and \"wait\" are answers too, just not the ones we asked for. Sometimes we ask with wrong motives, and a loving Father will not hand us what would harm us. Sometimes unconfessed sin has clogged the line. And sometimes God is doing something deeper than the thing we asked for, on a timetable we cannot see. Spurgeon often reminded his people that a delayed answer is not a denied one, and that God sometimes gives us something better than our request — Himself, nearer than before. Keep praying. Keep it honest. The Father hears every word, and He answers in wisdom and love, every time.",
+   "id": "prayers-unanswered",
+   "keywords": "unanswered prayer god not answering why silence",
+   "pointers": [
+    {
+     "b": "JAS",
+     "c": 4,
+     "label": "Read James 4",
+     "type": "read",
+     "v": 3
+    }
+   ],
+   "q": "Why doesn't God answer my prayers?",
+   "scriptures": [
+    {
+     "ref": "James 4:3",
+     "text": "You ask and do not receive, because you ask wrongly, to spend it on your passions."
+    },
+    {
+     "ref": "1 John 5:14",
+     "text": "And this is the confidence that we have toward him, that if we ask anything according to his will he hears us."
+    }
+   ],
+   "topic": "prayer"
+  },
+  {
+   "a": "Jesus did not say \"if you fast\" — He said \"when you fast,\" so He expected His people to do it. Fasting is setting aside food for a set time to seek God with a sharper hunger: to pray over a burden, to repent, to ask for direction. It is not a way to twist God's arm or to show off — Jesus warned against fasting for an audience. Done quietly, it teaches your body who is in charge and reminds your heart that man does not live by bread alone. Start small, keep it between you and God, and let the hunger drive you to prayer.",
+   "id": "fasting",
+   "keywords": "fast fasting food abstain",
+   "pointers": [
+    {
+     "b": "MAT",
+     "c": 6,
+     "label": "Read Matthew 6",
+     "type": "read",
+     "v": 16
+    }
+   ],
+   "q": "Should Christians fast?",
+   "scriptures": [
+    {
+     "ref": "Matthew 6:17-18",
+     "text": "But when you fast, anoint your head and wash your face, that your fasting may not be seen by others but by your Father who is in secret. And your Father who sees in secret will reward you."
+    },
+    {
+     "ref": "Joel 2:12",
+     "text": "\"Yet even now,\" declares the LORD, \"return to me with all your heart, with fasting, with weeping, and with mourning.\""
+    }
+   ],
+   "topic": "prayer"
+  },
+  {
+   "a": "Praying in Jesus' name is not a magic tag we add to the end of a prayer. It means we come to the Father on Jesus' merit, not our own — the way a man is let into a place he could never enter by himself because of whose name he carries. It also means we pray in line with Jesus' character and will, asking for things He can put His name on. You have no standing before God in your own name. In His name, you have a welcome that will never be withdrawn. That is why we pray it, and mean it.",
+   "id": "pray-jesus-name",
+   "keywords": "in jesus name pray meaning authority",
+   "pointers": [
+    {
+     "b": "JHN",
+     "c": 14,
+     "label": "Read John 14",
+     "type": "read",
+     "v": 13
+    }
+   ],
+   "q": "What does it mean to pray in Jesus' name?",
+   "scriptures": [
+    {
+     "ref": "John 14:13",
+     "text": "Whatever you ask in my name, this I will do, that the Father may be glorified in the Son."
+    },
+    {
+     "ref": "Hebrews 4:16",
+     "text": "Let us then with confidence draw near to the throne of grace, that we may receive mercy and find grace to help in time of need."
+    }
+   ],
+   "topic": "prayer"
+  },
+  {
+   "a": "You do not drift out of sin — you have to put it to death, daily, on purpose. John Owen, the great Puritan, warned the church that sin must be killed or it will kill you; there is no neutral ground. That killing is not done in your own strength. It is done by the Spirit: you starve the sin of its food, you run from its doors, you confess it in the light, and you fill the empty place with Christ. It is war, but it is a war you fight from victory, not for it — because at the cross, sin's claim on you was already broken.",
+   "id": "kill-sin",
+   "keywords": "mortification kill sin put to death owen flesh",
+   "pointers": [
+    {
+     "b": "COL",
+     "c": 3,
+     "label": "Read Colossians 3",
+     "type": "read",
+     "v": 5
+    }
+   ],
+   "q": "How do I put sin to death?",
+   "scriptures": [
+    {
+     "ref": "Colossians 3:5",
+     "text": "Put to death therefore what is earthly in you: sexual immorality, impurity, passion, evil desire, and covetousness, which is idolatry."
+    },
+    {
+     "ref": "Romans 8:13",
+     "text": "For if you live according to the flesh you will die, but if by the Spirit you put to death the deeds of the body, you will live."
+    }
+   ],
+   "topic": "temptation"
+  },
+  {
+   "a": "Because sin grows in the dark and dies in the light. Alone, you are the easiest person in the world for you to fool. God gave us one another on purpose: a brother or sister who knows the real story, who can ask the hard question, who will pray instead of walk away. Confession to God brings forgiveness; confession to one another brings healing — James puts them side by side. Find one or two trustworthy believers, tell them the truth before the fall and not just after it, and give them permission to check on you. Two are better than one, because when you fall, somebody is there to lift you up.",
+   "id": "accountability",
+   "keywords": "accountability partner confess alone sponsor brother",
+   "pointers": [
+    {
+     "b": "JAS",
+     "c": 5,
+     "label": "Read James 5",
+     "type": "read",
+     "v": 16
+    }
+   ],
+   "q": "Why do I need accountability?",
+   "scriptures": [
+    {
+     "ref": "James 5:16",
+     "text": "Therefore, confess your sins to one another and pray for one another, that you may be healed. The prayer of a righteous person has great power as it is working."
+    },
+    {
+     "ref": "Ecclesiastes 4:9",
+     "text": "Two are better than one, because they have a good reward for their toil."
+    }
+   ],
+   "topic": "recovery"
+  },
+  {
+   "a": "Start where the Bible starts: if you know you have wronged someone, go — do not wait for a better feeling. Go humbly, name what you did without excuses, and do not make your apology a demand for theirs. Where you took something, restore it where you can, the way Zacchaeus did when Jesus came to his house. Some people will receive you, and some will not; their response is not your job. Your job is obedience and honesty. And remember — making amends is not paying for your sins. Christ already did that. Amends are the fruit of a forgiven man setting his house in order.",
+   "id": "amends",
+   "keywords": "amends apologize restore step 8 step 9 sorry hurt",
+   "pointers": [
+    {
+     "b": "LUK",
+     "c": 19,
+     "label": "Read Luke 19 — Zacchaeus",
+     "type": "read",
+     "v": 8
+    }
+   ],
+   "q": "How do I make amends to people I hurt?",
+   "scriptures": [
+    {
+     "ref": "Luke 19:8",
+     "text": "And Zacchaeus stood and said to the Lord, \"Behold, Lord, the half of my goods I give to the poor. And if I have defrauded anyone of anything, I restore it fourfold.\""
+    },
+    {
+     "ref": "Romans 12:18",
+     "text": "If possible, so far as it depends on you, live peaceably with all."
+    }
+   ],
+   "topic": "recovery"
+  },
+  {
+   "a": "You cannot heal in the same doorway where you kept falling. The Bible is blunt about it: bad company ruins good character, and a wise man guards his heart like a gate. That may mean new routes home, new numbers in your phone, and hard goodbyes to people who only know the old you. It is not pride — it is honesty about your own weakness. Jesus spoke of cutting off what causes you to sin; He meant take the threat seriously. Fill the empty spaces on purpose: church, meetings, work, family, God's Word. An empty chair will get filled by something — choose what fills it.",
+   "id": "triggers",
+   "keywords": "triggers places people old friends avoid relapse environment",
+   "pointers": [
+    {
+     "b": "1CO",
+     "c": 15,
+     "label": "Read 1 Corinthians 15",
+     "type": "read",
+     "v": 33
+    }
+   ],
+   "q": "How do I handle the places and people that pull me back?",
+   "scriptures": [
+    {
+     "ref": "1 Corinthians 15:33",
+     "text": "Do not be deceived: \"Bad company ruins good morals.\""
+    },
+    {
+     "ref": "Proverbs 4:23",
+     "text": "Keep your heart with all vigilance, for from it flow the springs of life."
+    }
+   ],
+   "topic": "recovery"
+  },
+  {
+   "a": "Guilt says, \"I did something bad, and it needs to be confessed and forgiven.\" Shame says, \"I am bad, and I need to hide.\" Guilt, honestly faced, drives you to the cross. Shame drives you into the dark, where the old life is waiting. The enemy loves shame because a man who believes he is his sin will eventually go back and live like it. But God does not name His children by their worst chapter. Everyone who believes in Christ will not be put to shame — that is His word, not your feelings. Bring the guilt to Jesus and leave it there. Refuse the shame. It is not your name anymore.",
+   "id": "shame-vs-guilt",
+   "keywords": "shame guilt difference condemnation hide",
+   "pointers": [
+    {
+     "b": "ROM",
+     "c": 10,
+     "label": "Read Romans 10",
+     "type": "read",
+     "v": 11
+    }
+   ],
+   "q": "What is the difference between guilt and shame?",
+   "scriptures": [
+    {
+     "ref": "Romans 10:11",
+     "text": "For the Scripture says, \"Everyone who believes in him will not be put to shame.\""
+    },
+    {
+     "ref": "Micah 7:19",
+     "text": "He will again have compassion on us; he will tread our iniquities underfoot. You will cast all our sins into the depths of the sea."
+    }
+   ],
+   "topic": "recovery"
+  },
+  {
+   "a": "You stay clean the same way you eat and breathe — today. Jesus did not tell us to carry next year's load; He told us today's trouble is enough for today, and His mercies are portioned out new every morning to match it. So do today's part: pray today, read today, call your people today, do the next right thing today. Do not borrow tomorrow's fight, and do not re-fight yesterday's. When the day feels too long, cut it smaller — this hour, this craving, this choice. God has given grace for this day. It will be there again in the morning.",
+   "id": "one-day",
+   "keywords": "one day at a time today clean sober daily",
+   "pointers": [
+    {
+     "b": "MAT",
+     "c": 6,
+     "label": "Read Matthew 6",
+     "type": "read",
+     "v": 34
+    }
+   ],
+   "q": "How do I stay clean one day at a time?",
+   "scriptures": [
+    {
+     "ref": "Matthew 6:34",
+     "text": "Therefore do not be anxious about tomorrow, for tomorrow will be anxious for itself. Sufficient for the day is its own trouble."
+    },
+    {
+     "ref": "Lamentations 3:22-23",
+     "text": "The steadfast love of the LORD never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness."
+    }
+   ],
+   "topic": "recovery"
+  },
+  {
+   "a": "Meetings can be a real help — a room full of people who understand the fight is nothing to shrug at, and this answer will not pretend otherwise. But do not let any meeting take the place of God's house and God's people. The church is not a program; it is a family, and you were saved into it, not just out of something. Bear one another's burdens there. Be known there. If a meeting keeps you honest and humble and points you home, thank God for it — and plant your life in a local church where the Word is preached and the people know your name.",
+   "id": "meetings",
+   "keywords": "meetings aa na recovery church group",
+   "pointers": [
+    {
+     "b": "HEB",
+     "c": 10,
+     "label": "Read Hebrews 10",
+     "type": "read",
+     "v": 25
+    }
+   ],
+   "q": "Should I still go to meetings?",
+   "scriptures": [
+    {
+     "ref": "Hebrews 10:25",
+     "text": "Not neglecting to meet together, as is the habit of some, but encouraging one another, and all the more as you see the Day drawing near."
+    },
+    {
+     "ref": "Galatians 6:2",
+     "text": "Bear one another's burdens, and so fulfill the law of Christ."
+    }
+   ],
+   "topic": "recovery"
+  },
+  {
+   "a": "Do not fight them, and do not feed them. The old life will send pictures through your mind — that is not failure, that is a memory doing what memories do. Paul's own rule was to forget what lies behind, not because it never happened, but because a man running a race does not run looking backward. When a memory comes, thank God for how far He has brought you, and let it remind you why you never want to go back. Your past is a testimony now, not a home address. Press on toward what is ahead.",
+   "id": "old-life-memories",
+   "keywords": "memories old life past flashback remember",
+   "pointers": [
+    {
+     "b": "PHP",
+     "c": 3,
+     "label": "Read Philippians 3",
+     "type": "read",
+     "v": 13
+    }
+   ],
+   "q": "What do I do with memories of my old life?",
+   "scriptures": [
+    {
+     "ref": "Philippians 3:13-14",
+     "text": "Brothers, I do not consider that I have made it my own. But one thing I do: forgetting what lies behind and straining forward to what lies ahead, I press on toward the goal for the prize of the upward call of God in Christ Jesus."
+    },
+    {
+     "ref": "Isaiah 43:18",
+     "text": "Remember not the former things, nor consider the things of old."
+    }
+   ],
+   "topic": "recovery"
+  },
+  {
+   "a": "Here is the honest starting point: in a fallen world, bad things happen to everybody — the rain falls on the just and the unjust. But \"random\" is not the same as \"meaningless.\" R.C. Sproul taught that there is no such thing as chance with God — nothing slips past His hand, not one stray event in all the universe. That does not mean God explains every sorrow to us, and we should be slow to claim we know His reasons. It means your suffering is not an accident in an empty universe. Joseph's brothers meant evil; God meant good — both true at once. Hold both, and trust the God who meant it.",
+   "id": "bad-things",
+   "keywords": "bad things happen good people why suffering evil sproul",
+   "pointers": [
+    {
+     "b": "GEN",
+     "c": 50,
+     "label": "Read Genesis 50",
+     "type": "read",
+     "v": 20
+    },
+    {
+     "b": "ROM",
+     "c": 8,
+     "label": "Read Romans 8",
+     "type": "read",
+     "v": 28
+    }
+   ],
+   "q": "Why do bad things happen to good people?",
+   "scriptures": [
+    {
+     "ref": "Romans 8:28",
+     "text": "And we know that for those who love God all things work together for good, for those who are called according to his purpose."
+    },
+    {
+     "ref": "Genesis 50:20",
+     "text": "As for you, you meant evil against me, but God meant it for good, to bring it about that many people should be kept alive, as they are today."
+    }
+   ],
+   "topic": "suffering"
+  },
+  {
+   "a": "Yes — and His goodness is not measured by your circumstances. Feelings will tell you God is good on the mountain and gone in the valley. The Word tells you He is near to the brokenhearted, especially in the valley. The cross settles the question forever: a God who would give His own Son for you is not holding out on you now. When you cannot trace His hand, trust His heart — and judge His heart by Calvary, not by the season you are in.",
+   "id": "god-good-suffering",
+   "keywords": "god good suffering pain hurt goodness",
+   "pointers": [
+    {
+     "b": "PSA",
+     "c": 34,
+     "label": "Read Psalm 34",
+     "type": "read",
+     "v": 18
+    }
+   ],
+   "q": "Is God still good when life hurts?",
+   "scriptures": [
+    {
+     "ref": "Psalm 34:18",
+     "text": "The LORD is near to the brokenhearted and saves the crushed in spirit."
+    },
+    {
+     "ref": "Nahum 1:7",
+     "text": "The LORD is good, a stronghold in the day of trouble; he knows those who take refuge in him."
+    }
+   ],
+   "topic": "suffering"
+  },
+  {
+   "a": "Worry loves the dark and the quiet, when there is nothing to push back with. So push back on purpose. Pray the worry out loud and name it to God — Paul says that is the trade: anxiety out, requests up, thanksgiving with them, and the peace of God standing guard over your heart and mind. Leave the phone in another room, read a psalm out loud, and remember who else could not sleep — David, who wrote that he could lie down and sleep in peace because God alone kept him safe. The same God is on watch tonight, so you do not have to be.",
+   "id": "anxiety-night",
+   "keywords": "sleep anxiety worry night insomnia peace",
+   "pointers": [
+    {
+     "b": "PSA",
+     "c": 4,
+     "label": "Read Psalm 4",
+     "type": "read",
+     "v": 8
+    },
+    {
+     "b": "PHP",
+     "c": 4,
+     "label": "Read Philippians 4",
+     "type": "read",
+     "v": 6
+    }
+   ],
+   "q": "I can't sleep for worrying. What does God say?",
+   "scriptures": [
+    {
+     "ref": "Philippians 4:6",
+     "text": "Do not be anxious about anything, but in everything by prayer and supplication with thanksgiving let your requests be made known to God."
+    },
+    {
+     "ref": "Psalm 4:8",
+     "text": "In peace I will both lie down and sleep; for you alone, O LORD, make me dwell in safety."
+    }
+   ],
+   "topic": "anxiety"
+  },
+  {
+   "a": "Yes — some of its strongest people walked through it. Elijah, fresh off a great victory, sat down under a tree and asked to die. David wrote psalms from the bottom of the pit. Even Spurgeon, the great preacher, battled deep depression all his life and spoke of it openly — he told his church that God's people may walk through dark seasons without being forsaken in them. A dark season is not proof of a dead faith. God met Elijah with rest, food, and a gentle whisper before He gave him anything to do — take the hint. Rest, eat, tell somebody, tell a doctor if it lingers, and keep holding on to the God who comes near the cast-down.",
+   "id": "depression",
+   "keywords": "depression sad down darkness elijah spurgeon",
+   "pointers": [
+    {
+     "b": "PSA",
+     "c": 42,
+     "label": "Read Psalm 42",
+     "type": "read",
+     "v": 11
+    },
+    {
+     "b": "1KI",
+     "c": 19,
+     "label": "Read 1 Kings 19 — Elijah",
+     "type": "read",
+     "v": 4
+    }
+   ],
+   "q": "Does the Bible understand depression?",
+   "scriptures": [
+    {
+     "ref": "Psalm 42:11",
+     "text": "Why are you cast down, O my soul, and why are you in turmoil within me? Hope in God; for I shall again praise him, my salvation and my God."
+    },
+    {
+     "ref": "Psalm 34:18",
+     "text": "The LORD is near to the brokenhearted and saves the crushed in spirit."
+    }
+   ],
+   "topic": "grief"
+  },
+  {
+   "a": "If your loved one died trusting Christ — yes. That is not a wish; it is a promise built on the resurrection. Paul says we grieve, but not like people with no hope, because the same Jesus who rose will bring His sleeping people with Him when He comes. Death got the body for a while. It did not get the person, and it will not get the last word. There is a day coming when God Himself will wipe every tear away, and funerals will be a thing of the past forever. Grieve honestly until then — and grieve facing east, toward the sunrise.",
+   "id": "grief-hope",
+   "keywords": "see loved one again heaven grief death reunion",
+   "pointers": [
+    {
+     "b": "1TH",
+     "c": 4,
+     "label": "Read 1 Thessalonians 4",
+     "type": "read",
+     "v": 13
+    }
+   ],
+   "q": "Will I see my loved one again?",
+   "scriptures": [
+    {
+     "ref": "1 Thessalonians 4:13-14",
+     "text": "But we do not want you to be uninformed, brothers, about those who are asleep, that you may not grieve as others do who have no hope. For since we believe that Jesus died and rose again, even so, through Jesus, God will bring with him those who have fallen asleep."
+    },
+    {
+     "ref": "Revelation 21:4",
+     "text": "He will wipe away every tear from their eyes, and death shall be no more, neither shall there be mourning, nor crying, nor pain anymore, for the former things have passed away."
+    }
+   ],
+   "topic": "grief"
+  },
+  {
+   "a": "That fear is common, and God does not scold His children for it — He walks with them through it. David called death a valley with a shadow, and a shadow cannot hurt you; what matters is who is walking beside you in it, rod and staff in hand. For the believer, death is not a cliff — it is a doorway Jesus has already gone through and come back from. He broke its power. You will not go through that valley alone, and you will not stay in it. The Shepherd who kept you in life will keep you in death, and on the other side is home.",
+   "id": "fear-of-death",
+   "keywords": "afraid dying death fear valley",
+   "pointers": [
+    {
+     "b": "PSA",
+     "c": 23,
+     "label": "Read Psalm 23",
+     "type": "read",
+     "v": 4
+    }
+   ],
+   "q": "I am afraid of dying. What does God say?",
+   "scriptures": [
+    {
+     "ref": "Psalm 23:4",
+     "text": "Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me; your rod and your staff, they comfort me."
+    },
+    {
+     "ref": "Hebrews 2:14-15",
+     "text": "Since therefore the children share in flesh and blood, he himself likewise partook of the same things, that through death he might destroy the one who has the power of death, that is, the devil, and deliver all those who through fear of death were subject to lifelong slavery."
+    }
+   ],
+   "topic": "death and heaven"
+  },
+  {
+   "a": "The same way you fill anything — you stay under the flow. Being filled with the Spirit is not a one-time event to chase but a daily yielding: you ask, because Jesus said the Father gives the Spirit to those who ask Him; you obey, because grieving the Spirit chokes the flow; and you stay in the Word and in prayer, where He loves to work. Paul contrasts it with drunkenness on purpose — whatever fills you, controls you. Be filled with the Spirit, and let Him do the steering.",
+   "id": "spirit-filling",
+   "keywords": "filled holy spirit filling ask yield",
+   "pointers": [
+    {
+     "b": "EPH",
+     "c": 5,
+     "label": "Read Ephesians 5",
+     "type": "read",
+     "v": 18
+    }
+   ],
+   "q": "How can I be filled with the Holy Spirit?",
+   "scriptures": [
+    {
+     "ref": "Ephesians 5:18",
+     "text": "And do not get drunk with wine, for that is debauchery, but be filled with the Spirit."
+    },
+    {
+     "ref": "Luke 11:13",
+     "text": "If you then, who are evil, know how to give good gifts to your children, how much more will the heavenly Father give the Holy Spirit to those who ask him!"
+    }
+   ],
+   "topic": "the Spirit"
+  },
+  {
+   "a": "Spiritual gifts are abilities the Holy Spirit gives every believer for the good of the whole body — not trophies, and not for show. Teaching, serving, giving, mercy, encouragement, helps, leadership — the lists in Romans 12 and 1 Corinthians 12 are wide on purpose. You do not choose your gift like a career; you discover it by serving. Start where the need is, in your own church, and watch what God blesses and what others confirm. The gift is not about you. It is the Spirit's way of feeding the whole family through your hands.",
+   "id": "spirit-gifts",
+   "keywords": "spiritual gifts abilities serving church talents",
+   "pointers": [
+    {
+     "b": "1CO",
+     "c": 12,
+     "label": "Read 1 Corinthians 12",
+     "type": "read",
+     "v": 4
+    }
+   ],
+   "q": "What are spiritual gifts?",
+   "scriptures": [
+    {
+     "ref": "1 Corinthians 12:4",
+     "text": "Now there are varieties of gifts, but the same Spirit; and there are varieties of service, but the same Lord."
+    },
+    {
+     "ref": "1 Corinthians 12:7",
+     "text": "To each is given the manifestation of the Spirit for the common good."
+    }
+   ],
+   "topic": "the Spirit"
+  },
+  {
+   "a": "The Lord's Supper is the meal Jesus gave His church the night He was betrayed — bread and cup, taken together, in memory of Him. In it we proclaim His death until He comes: the bread His body, the cup the new covenant in His blood. Christians have understood the details differently down the centuries, and honest believers differ — but all agree it is no empty snack and no small thing. Come to the table examining your heart, at peace with your brothers as far as it depends on you, and hungry for Christ. It is a family meal for the forgiven.",
+   "id": "lords-supper",
+   "keywords": "lords supper communion eucharist bread cup table",
+   "pointers": [
+    {
+     "b": "1CO",
+     "c": 11,
+     "label": "Read 1 Corinthians 11",
+     "type": "read",
+     "v": 23
+    }
+   ],
+   "q": "What is the Lord's Supper?",
+   "scriptures": [
+    {
+     "ref": "1 Corinthians 11:26",
+     "text": "For as often as you eat this bread and drink the cup, you proclaim the Lord's death until he comes."
+    },
+    {
+     "ref": "Luke 22:19",
+     "text": "And he took bread, and when he had given thanks, he broke it and gave it to them, saying, \"This is my body, which is given for you. Do this in remembrance of me.\""
+    }
+   ],
+   "topic": "church"
+  },
+  {
+   "a": "It happens, and it hurts worse because it came from people who carry Jesus' name. Two things can be true: the wound was real, and Christ's church is still where He means His people to be planted. Do not let the worst Christians you have met talk you out of the family God gave you. Heal first — honestly, with time and counsel if you need it. Then find a church where the Word is preached straight and the people are humble, and go back in slowly, with your eyes open and your heart guarded by grace, not by bitterness. Forgive as you have been forgiven — that command is for our freedom as much as theirs.",
+   "id": "church-hurt",
+   "keywords": "church hurt wounded people leave back",
+   "pointers": [
+    {
+     "b": "EPH",
+     "c": 4,
+     "label": "Read Ephesians 4",
+     "type": "read",
+     "v": 32
+    }
+   ],
+   "q": "The church hurt me. Should I go back?",
+   "scriptures": [
+    {
+     "ref": "Ephesians 4:32",
+     "text": "Be kind to one another, tenderhearted, forgiving one another, as God in Christ forgave you."
+    },
+    {
+     "ref": "Colossians 3:13",
+     "text": "Bearing with one another and, if one has a complaint against another, forgiving each other; as the Lord has forgiven you, so you also must forgive."
+    }
+   ],
+   "topic": "church"
+  },
+  {
+   "a": "The tithe — a tenth — was God's pattern for Israel under the old covenant, and giving itself runs through the whole Bible. In the New Testament, the stress falls less on a percentage and more on the heart: regular, honest, cheerful giving, as each person has decided before God, not under pressure or for show. A man who gives nothing while claiming everything belongs to God should examine himself. A man who gives joyfully and sacrificially, even if the amount looks different in a different season, is learning the way of his Father, who gave His best. Start somewhere honest. Give first, not last, and watch what God does with a cheerful giver.",
+   "id": "tithing",
+   "keywords": "tithe giving money tenth offering church",
+   "pointers": [
+    {
+     "b": "2CO",
+     "c": 9,
+     "label": "Read 2 Corinthians 9",
+     "type": "read",
+     "v": 7
+    }
+   ],
+   "q": "Do I have to tithe?",
+   "scriptures": [
+    {
+     "ref": "2 Corinthians 9:7",
+     "text": "Each one must give as he has decided in his heart, not reluctantly or under compulsion, for God loves a cheerful giver."
+    },
+    {
+     "ref": "Malachi 3:10",
+     "text": "Bring the full tithe into the storehouse, that there may be food in my house. And thereby put me to the test, says the LORD of hosts, if I will not open the windows of heaven for you and pour down for you a blessing until there is no more need."
+    }
+   ],
+   "topic": "church"
+  },
+  {
+   "a": "Because worship is not a performance for us — it is the family answering back to God for who He is and what He has done. Singing does something sermons alone cannot: it puts the truth on our lips and in our bones, together, out loud. The psalms command it, the early church practiced it, and heaven is full of it. When you sing with God's people, you are rehearsing for eternity and strengthening the brother standing next to you, whether you feel musical or not. Come, let us sing to the Lord is an invitation, not a suggestion.",
+   "id": "worship-why",
+   "keywords": "worship sing music together why church",
+   "pointers": [
+    {
+     "b": "PSA",
+     "c": 95,
+     "label": "Read Psalm 95",
+     "type": "read",
+     "v": 1
+    }
+   ],
+   "q": "Why do we sing and worship together?",
+   "scriptures": [
+    {
+     "ref": "Psalm 95:1",
+     "text": "Oh come, let us sing to the LORD; let us make a joyful noise to the rock of our salvation!"
+    },
+    {
+     "ref": "Colossians 3:16",
+     "text": "Let the word of Christ dwell in you richly, teaching and admonishing one another in all wisdom, singing psalms and hymns and spiritual songs, with thankfulness in your hearts to God."
+    }
+   ],
+   "topic": "church"
+  },
+  {
+   "a": "Rest is not laziness — it is a confession. When you rest, you are saying out loud that God runs the world and you do not. God built the pattern into creation itself and commanded a Sabbath so His people would remember they were slaves no longer. For the Christian, the deepest rest is found in Christ Himself: come to Me, all who labor, and I will give you rest. Take a real day off. Worship, eat, sleep, enjoy your family, and let the world spin without your hands on it. It will. He is faithful.",
+   "id": "sabbath-rest",
+   "keywords": "rest sabbath tired day off weary",
+   "pointers": [
+    {
+     "b": "MAT",
+     "c": 11,
+     "label": "Read Matthew 11",
+     "type": "read",
+     "v": 28
+    }
+   ],
+   "q": "What does the Bible say about rest?",
+   "scriptures": [
+    {
+     "ref": "Matthew 11:28",
+     "text": "Come to me, all who labor and are heavy laden, and I will give you rest."
+    },
+    {
+     "ref": "Hebrews 4:9-10",
+     "text": "So then, there remains a Sabbath rest for the people of God, for whoever has entered God's rest has also rested from his works as God did from his."
+    }
+   ],
+   "topic": "daily life"
+  },
+  {
+   "a": "Yes — more than most Christians realize. Martin Luther taught that God cares for His world through ordinary callings: the parent, the farmer, the tradesman are the very hands God uses to feed and shelter His people, like masks God wears to do His work. Your job is not a distraction from serving God; done honestly and for His glory, it is serving God. Work heartily, as for the Lord — the Boss who sees in secret is the one you are really working for, and no honest labor done for Him is wasted.",
+   "id": "work-calling",
+   "keywords": "work job calling vocation matter luther",
+   "pointers": [
+    {
+     "b": "COL",
+     "c": 3,
+     "label": "Read Colossians 3",
+     "type": "read",
+     "v": 23
+    }
+   ],
+   "q": "Does my everyday work matter to God?",
+   "scriptures": [
+    {
+     "ref": "Colossians 3:23",
+     "text": "Whatever you do, work heartily, as for the Lord, not for men."
+    },
+    {
+     "ref": "Genesis 2:15",
+     "text": "The LORD God took the man and put him in the garden of Eden to work it and keep it."
+    }
+   ],
+   "topic": "daily life"
+  },
+  {
+   "a": "Because it has proven itself in the only laboratory that matters — real life, over thousands of years. God breathed it out through real men who spoke from God, and it has done what no other book does: it reads you while you read it, it has survived every attempt to destroy it, and its central promise — a crucified and risen Savior — was written down centuries before Jesus was born and fulfilled in detail. Spurgeon treated the Bible the way you treat a lion: you do not defend a lion, you open the cage and let it out. Read it with an open heart and watch what it does. No book has ever carried so many broken people home.",
+   "id": "bible-true",
+   "keywords": "bible true trust reliable inspired spurgeon",
+   "pointers": [
+    {
+     "b": "2TI",
+     "c": 3,
+     "label": "Read 2 Timothy 3",
+     "type": "read",
+     "v": 16
+    },
+    {
+     "b": "2PE",
+     "c": 1,
+     "label": "Read 2 Peter 1",
+     "type": "read",
+     "v": 21
+    }
+   ],
+   "q": "How do I know the Bible is true?",
+   "scriptures": [
+    {
+     "ref": "2 Timothy 3:16",
+     "text": "All Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for training in righteousness."
+    },
+    {
+     "ref": "2 Peter 1:21",
+     "text": "For no prophecy was ever produced by the will of man, but men spoke from God as they were carried along by the Holy Spirit."
+    }
+   ],
+   "topic": "the Bible"
+  },
+  {
+   "a": "You are in good company — the Ethiopian in Acts 8 was reading Isaiah and said plainly, \"How can I understand, unless someone guides me?\" Some parts of Scripture are milk and some are meat, and even Peter said Paul wrote some things that are hard to understand. So: pray first and ask the Spirit to teach you. Read the passage in its context — what comes before and after explains most of it. Compare Scripture with Scripture. Ask a pastor or a mature believer. And be patient with yourself: understanding grows the way strength does, a little every day, over years. Matthew Henry wrote his famous commentary for exactly this reason — to give ordinary readers a plain, faithful guide at their elbow.",
+   "id": "bible-hard",
+   "keywords": "hard understand bible difficult passage confused henry",
+   "pointers": [
+    {
+     "b": "ACT",
+     "c": 8,
+     "label": "Read Acts 8",
+     "type": "read",
+     "v": 30
+    }
+   ],
+   "q": "What do I do when the Bible is hard to understand?",
+   "scriptures": [
+    {
+     "ref": "Acts 8:31",
+     "text": "And he said, \"How can I, unless someone guides me?\" And he invited Philip to come up and sit with him."
+    },
+    {
+     "ref": "Nehemiah 8:8",
+     "text": "They read from the book, from the Law of God, clearly, and they gave the sense, so that the people understood the reading."
+    }
+   ],
+   "topic": "the Bible"
+  },
+  {
+   "a": "Start smaller than your ambition and steadier than your feelings. Pick a book — Mark or John if you are new — and read a chapter a day, same time, same place, phone in another room. Read it out loud when you can. Ask three questions: What does it say? What does it mean? What will I do with it? Spurgeon liked to say, \"By perseverance the snail reached the ark\" — slow and steady is how the Word gets deep. Miss a day? Do not punish yourself with double. Just open it tomorrow. The habit is built by returning, not by never missing.",
+   "id": "daily-reading",
+   "keywords": "daily reading habit bible routine start spurgeon",
+   "pointers": [
+    {
+     "b": "JOS",
+     "c": 1,
+     "label": "Read Joshua 1",
+     "type": "read",
+     "v": 8
+    }
+   ],
+   "q": "How do I build a daily habit of reading the Bible?",
+   "scriptures": [
+    {
+     "ref": "Joshua 1:8",
+     "text": "This Book of the Law shall not depart from your mouth, but you shall meditate on it day and night, so that you may be careful to do according to all that is written in it."
+    },
+    {
+     "ref": "Psalm 1:2",
+     "text": "But his delight is in the law of the LORD, and on his law he meditates day and night."
+    }
+   ],
+   "topic": "the Bible"
+  },
+  {
+   "a": "Because what is stored in the heart shows up in the fight. Jesus answered every temptation in the wilderness with Scripture He carried inside Him — He did not go looking for a scroll while the devil was talking. David said he stored God's Word in his heart so he would not sin against God. Memorized verses preach to you at 2 a.m., in the car, in the craving, in the hospital waiting room — all the places your Bible is not open. Start with one verse a week. Say it out loud, write it down, carry it. You are stocking a pantry you will eat from for the rest of your life.",
+   "id": "memorize",
+   "keywords": "memorize scripture memory verse heart hide",
+   "pointers": [
+    {
+     "b": "PSA",
+     "c": 119,
+     "label": "Read Psalm 119",
+     "type": "read",
+     "v": 11
+    }
+   ],
+   "q": "Why should I memorize Scripture?",
+   "scriptures": [
+    {
+     "ref": "Psalm 119:11",
+     "text": "I have stored up your word in my heart, that I might not sin against you."
+    },
+    {
+     "ref": "Deuteronomy 6:6",
+     "text": "And these words that I command you today shall be on your heart."
+    }
+   ],
+   "topic": "the Bible"
+  },
+  {
+   "a": "It matters because Jesus is in it. On the road to Emmaus, the risen Christ opened the Scriptures — all of them, Moses and the prophets — and showed how they were about Him. The Old Testament is the promise; the New is the fulfillment. Without the Old, you would not understand sin, sacrifice, covenant, or why a Savior had to come. Read it looking for Christ: the lamb, the temple, the prophets, the suffering servant — all of it leans forward to Him. It was written for our instruction, and the hope it builds is real.",
+   "id": "old-testament",
+   "keywords": "old testament matter christians relevant jesus promise",
+   "pointers": [
+    {
+     "b": "ROM",
+     "c": 15,
+     "label": "Read Romans 15",
+     "type": "read",
+     "v": 4
+    },
+    {
+     "b": "LUK",
+     "c": 24,
+     "label": "Read Luke 24",
+     "type": "read",
+     "v": 27
+    }
+   ],
+   "q": "Does the Old Testament still matter for Christians?",
+   "scriptures": [
+    {
+     "ref": "Romans 15:4",
+     "text": "For whatever was written in former days was written for our instruction, that through endurance and through the encouragement of the Scriptures we might have hope."
+    },
+    {
+     "ref": "Luke 24:27",
+     "text": "And beginning with Moses and all the Prophets, he interpreted to them in all the Scriptures the things concerning himself."
+    }
+   ],
+   "topic": "the Bible"
+  },
+  {
+   "a": "God made it — all of it, out of nothing, by His word. In the beginning God created the heavens and the earth: that is the Bible's first sentence and the foundation under everything else. John Calvin called this world a theater of God's glory — everywhere you look, His power and wisdom are on display. That means you are not an accident, and neither is anyone you have ever met. You were made on purpose, by a God who speaks and it is done. Creation is not just how the story starts; it is why every person you meet carries dignity, including the one in your mirror.",
+   "id": "creation",
+   "keywords": "creation beginning genesis made world calvin",
+   "pointers": [
+    {
+     "b": "GEN",
+     "c": 1,
+     "label": "Read Genesis 1",
+     "type": "read",
+     "v": 1
+    }
+   ],
+   "q": "How did everything begin?",
+   "scriptures": [
+    {
+     "ref": "Genesis 1:1",
+     "text": "In the beginning, God created the heavens and the earth."
+    },
+    {
+     "ref": "Hebrews 11:3",
+     "text": "By faith we understand that the universe was created by the word of God, so that what is seen was not made out of things that are visible."
+    }
+   ],
+   "topic": "God"
+  },
+  {
+   "a": "Better than we usually imagine, and more solid. Heaven is not clouds and harps and boredom — it is the world made new, with God dwelling with His people the way He always meant to. Jesus called it His Father's house and said He was going to prepare a place for us — for us, by name. No death, no mourning, no crying, no pain, and no more curse. We will know Him face to face, work without futility, and feast without end. Everything good you have ever loved about this life is a shadow of that one. Set your hope there, and watch how it steadies you here.",
+   "id": "heaven-like",
+   "keywords": "heaven like eternal life new earth home",
+   "pointers": [
+    {
+     "b": "REV",
+     "c": 21,
+     "label": "Read Revelation 21",
+     "type": "read",
+     "v": 3
+    },
+    {
+     "b": "JHN",
+     "c": 14,
+     "label": "Read John 14",
+     "type": "read",
+     "v": 2
+    }
+   ],
+   "q": "What will heaven be like?",
+   "scriptures": [
+    {
+     "ref": "Revelation 21:3",
+     "text": "And I heard a loud voice from the throne saying, \"Behold, the dwelling place of God is with man. He will dwell with them, and they will be his people, and God himself will be with them as their God.\""
+    },
+    {
+     "ref": "John 14:2",
+     "text": "In my Father's house are many rooms. If it were not so, would I have told you that I go to prepare a place for you?"
+    }
+   ],
+   "topic": "death and heaven"
+  },
+  {
+   "a": "Yes — the angels at His ascension said so to men standing there watching the sky: this same Jesus will come back the same way He went. His return is not a symbol; it is a promise from the same Lord who kept every other one. What He did not give us is the date. Jesus said plainly that no one knows the day or the hour, so anyone who sets one is speaking past his orders. The right response is not a chart — it is readiness: live awake, live holy, and work while it is day. He is coming. Be found faithful when He does.",
+   "id": "jesus-coming-back",
+   "keywords": "second coming jesus return back rapture when",
+   "pointers": [
+    {
+     "b": "ACT",
+     "c": 1,
+     "label": "Read Acts 1",
+     "type": "read",
+     "v": 11
+    }
+   ],
+   "q": "Is Jesus really coming back?",
+   "scriptures": [
+    {
+     "ref": "Acts 1:11",
+     "text": "And said, \"Men of Galilee, why do you stand looking into heaven? This Jesus, who was taken up from you into heaven, will come in the same way as you saw him go into heaven.\""
+    },
+    {
+     "ref": "Matthew 24:36",
+     "text": "But concerning that day and hour no one knows, not even the angels of heaven, nor the Son, but the Father only."
+    }
+   ],
+   "topic": "the end times"
+  },
+  {
+   "a": "In one sense, God's people have lived in the last days ever since Jesus rose — John said as much to his own generation. The signs Jesus and the apostles described — trouble, deception, hearts growing cold — have marked every age, and they warn us to stay awake, not to set dates. Faithful Christians read the details of the end differently, and this answer will not pretend otherwise; what none of us may do is trade watchfulness for speculation. The question is never really \"How close is it?\" It is \"Am I ready, and am I doing what He gave me to do?\" Live that way, and the day can never catch you off guard.",
+   "id": "end-times-signs",
+   "keywords": "end times last days signs prophecy tribulation",
+   "pointers": [
+    {
+     "b": "2TI",
+     "c": 3,
+     "label": "Read 2 Timothy 3",
+     "type": "read",
+     "v": 1
+    }
+   ],
+   "q": "Are we living in the end times?",
+   "scriptures": [
+    {
+     "ref": "2 Timothy 3:1",
+     "text": "But understand this, that in the last days there will come times of difficulty."
+    },
+    {
+     "ref": "1 John 2:18",
+     "text": "Children, it is the last hour, and as you have heard that antichrist is coming, so now many antichrists have come. Therefore we know that it is the last hour."
+    }
+   ],
+   "topic": "the end times"
+  },
+  {
+   "a": "Yes, hell is real — Jesus spoke of it more than anyone in the Bible, and He did not speak carelessly. But notice whose heart is behind the warning: the same Lord who wept over the city that rejected Him and then died for His enemies. God takes no pleasure in the death of the wicked; He urges them to turn and live. Hell is not God being cruel — it is the terrible end of a road chosen against a holy God who warned us at the cost of His own Son's blood. R.C. Sproul spent his life teaching that once you see how holy God is, the question stops being \"Why would God send anyone to hell?\" and becomes \"Why would He save anyone at all?\" The answer to that second question is grace — and it is offered to you, today, in Christ.",
+   "id": "hell",
+   "keywords": "hell real loving god judgment eternal punishment sproul",
+   "pointers": [
+    {
+     "b": "MAT",
+     "c": 25,
+     "label": "Read Matthew 25",
+     "type": "read",
+     "v": 46
+    }
+   ],
+   "q": "Does hell really exist? Would a loving God send anyone there?",
+   "scriptures": [
+    {
+     "ref": "Matthew 25:46",
+     "text": "And these will go away into eternal punishment, but the righteous into eternal life."
+    },
+    {
+     "ref": "Ezekiel 33:11",
+     "text": "Say to them, As I live, declares the Lord GOD, I have no pleasure in the death of the wicked, but that the wicked turn from his way and live; turn back, turn back from your evil ways, for why will you die, O house of Israel?"
+    }
+   ],
+   "topic": "the end times"
+  },
+  {
+   "a": "Not the way you mean. There is a difference between shaking your fist at God in rebellion and bringing your pain to Him honestly. The psalms are full of God's own people crying, \"How long, O LORD?\" — and those cries are in the Bible, prayed by believers, kept for us on purpose. Job argued, Jeremiah wept, David questioned — and God drew near to them instead of striking them down. So do not hide your anger behind polite silence; that helps no one. Bring it to Him raw, in prayer, the way the psalmists did. He can handle your honesty. What He calls you from is cursing Him and walking away — not from telling Him the truth.",
+   "id": "anger-at-god",
+   "keywords": "angry god anger lament psalms honest",
+   "pointers": [
+    {
+     "b": "PSA",
+     "c": 13,
+     "label": "Read Psalm 13",
+     "type": "read",
+     "v": 1
+    }
+   ],
+   "q": "Is it wrong to be angry at God?",
+   "scriptures": [
+    {
+     "ref": "Psalm 13:1",
+     "text": "How long, O LORD? Will you forget me forever? How long will you hide your face from me?"
+    },
+    {
+     "ref": "Job 38:1",
+     "text": "Then the LORD answered Job out of the whirlwind and said."
+    }
+   ],
+   "topic": "suffering"
+  },
+  {
+   "a": "Trust is not pretending you understand — it is leaning on the One who does, precisely when you do not. Proverbs says lean not on your own understanding, and that word lean is the whole thing: put your weight on Him. God's ways run higher than ours the way heaven sits above earth; you will not always see the thread. So trust Him in the dark by remembering what He did in the light — above all, the cross, where He proved forever that He is for you. Acknowledge Him in all your ways, one decision at a time, and let Him make the path straight as you walk it, not before.",
+   "id": "trusting-god",
+   "keywords": "trust god cannot see understand lean providence",
+   "pointers": [
+    {
+     "b": "PRO",
+     "c": 3,
+     "label": "Read Proverbs 3",
+     "type": "read",
+     "v": 5
+    }
+   ],
+   "q": "How do I trust God when I can't see what He's doing?",
+   "scriptures": [
+    {
+     "ref": "Proverbs 3:5-6",
+     "text": "Trust in the LORD with all your heart, and do not lean on your own understanding. In all your ways acknowledge him, and he will make straight your paths."
+    },
+    {
+     "ref": "Isaiah 55:8-9",
+     "text": "For my thoughts are not your thoughts, neither are your ways my ways, declares the LORD. For as the heavens are higher than the earth, so are my ways higher than your ways and my thoughts than your thoughts."
+    }
+   ],
+   "topic": "trust"
+  },
+  {
+   "a": "Because God does some of His best work in the waiting room. Waiting is not God being late — His clock and ours are not the same, and He is never in a hurry and never behind. In the wait He grows things that cannot be grown any other way: strength, patience, a faith that holds when it cannot see. Isaiah says those who wait on the Lord renew their strength — the waiting itself is the renewing. So do not just endure the season. Wait on Him actively: pray, obey what you already know, and keep showing up. The eagle's wings come to the waiters.",
+   "id": "waiting-on-god",
+   "keywords": "waiting god wait season patience delay",
+   "pointers": [
+    {
+     "b": "PSA",
+     "c": 27,
+     "label": "Read Psalm 27",
+     "type": "read",
+     "v": 14
+    },
+    {
+     "b": "ISA",
+     "c": 40,
+     "label": "Read Isaiah 40",
+     "type": "read",
+     "v": 31
+    }
+   ],
+   "q": "Why is God making me wait?",
+   "scriptures": [
+    {
+     "ref": "Psalm 27:14",
+     "text": "Wait for the LORD; be strong, and let your heart take courage; wait for the LORD!"
+    },
+    {
+     "ref": "Isaiah 40:31",
+     "text": "But they who wait for the LORD shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint."
+    }
+   ],
+   "topic": "trust"
+  },
+  {
+   "a": "Start with what He has already said, because most of God's will is not hidden. Do justice, love kindness, walk humbly with God. Love Him, love your neighbor, flee sin, be honest, be faithful where you are planted. For the decisions Scripture does not name outright, God gives wisdom: pray, read, seek counsel from mature believers, and weigh what fits the gifts and duties He has already given you. Renew your mind in the Word and your discernment sharpens — that is Romans 12. God is a Father, not a puzzle-maker. Walk in the light you have, and He will give more as you need it.",
+   "id": "gods-will",
+   "keywords": "gods will know decision guidance discern direction",
+   "pointers": [
+    {
+     "b": "MIC",
+     "c": 6,
+     "label": "Read Micah 6",
+     "type": "read",
+     "v": 8
+    }
+   ],
+   "q": "How do I know God's will for my life?",
+   "scriptures": [
+    {
+     "ref": "Micah 6:8",
+     "text": "He has told you, O man, what is good; and what does the LORD require of you but to do justice, and to love kindness, and to walk humbly with your God?"
+    },
+    {
+     "ref": "Romans 12:2",
+     "text": "Do not be conformed to this world, but be transformed by the renewal of your mind, that by testing you may discern what is the will of God, what is good and acceptable and perfect."
+    }
+   ],
+   "topic": "trust"
+  },
+  {
+   "a": "Hear this carefully: if God has forgiven you and you will not forgive yourself, you are quietly setting your judgment above His. He has cast your sins into the depths of the sea — and you keep going fishing. That is not humility; humility agrees with God. Your feelings are real, but they are not the judge. The Judge has spoken: no condemnation for those in Christ Jesus. When the memory comes back, answer it out loud with His verdict, not yours. It may take time for your heart to catch up with the truth. Let it catch up. His word stands in the meantime.",
+   "id": "forgive-self",
+   "keywords": "forgive myself self guilt cannot let go",
+   "pointers": [
+    {
+     "b": "MIC",
+     "c": 7,
+     "label": "Read Micah 7",
+     "type": "read",
+     "v": 19
+    }
+   ],
+   "q": "God forgave me, but I can't forgive myself.",
+   "scriptures": [
+    {
+     "ref": "Micah 7:19",
+     "text": "He will again have compassion on us; he will tread our iniquities underfoot. You will cast all our sins into the depths of the sea."
+    },
+    {
+     "ref": "Romans 8:1",
+     "text": "There is therefore now no condemnation for those who are in Christ Jesus."
+    }
+   ],
+   "topic": "forgiveness"
+  },
+  {
+   "a": "Marriage is God's idea, older than sin, older than the church: a man and a woman bound together as one flesh for life, a covenant and not a contract. It is also a picture — the Bible ends with a wedding, and Paul says the mystery of marriage points to Christ and His church. That is why a husband is called to love the way Christ loved: by laying his life down. Matthew Henry noted that the woman was made from man's side — not from his head to rule over him, not from his feet to be stepped on, but from his side, to be beside him, near his heart. Marriage built on that pattern is hard work and great mercy at the same time.",
+   "id": "marriage",
+   "keywords": "marriage husband wife henry one flesh",
+   "pointers": [
+    {
+     "b": "GEN",
+     "c": 2,
+     "label": "Read Genesis 2",
+     "type": "read",
+     "v": 24
+    },
+    {
+     "b": "EPH",
+     "c": 5,
+     "label": "Read Ephesians 5",
+     "type": "read",
+     "v": 25
+    }
+   ],
+   "q": "What does the Bible say about marriage?",
+   "scriptures": [
+    {
+     "ref": "Genesis 2:24",
+     "text": "Therefore a man shall leave his father and his mother and hold fast to his wife, and they shall become one flesh."
+    },
+    {
+     "ref": "Ephesians 5:25",
+     "text": "Husbands, love your wives, as Christ loved the church and gave himself up for her."
+    }
+   ],
+   "topic": "family"
+  },
+  {
+   "a": "God hands that job to parents first. Voddie Baucham taught families this for years: the church can come alongside, but it cannot take the place of a father and mother teaching their own children at home — at the table, on the road, at bedtime, at breakfast, the way Deuteronomy describes. You do not need a seminary degree for this. You need consistency: read the Bible with them, pray with them, answer their questions honestly, let them watch you repent when you fail. A child who sees real faith at home, with all its stumbles, has been given more than any program can give.",
+   "id": "children-faith",
+   "keywords": "children raise kids family discipleship baucham deuteronomy",
+   "pointers": [
+    {
+     "b": "DEU",
+     "c": 6,
+     "label": "Read Deuteronomy 6",
+     "type": "read",
+     "v": 6
+    }
+   ],
+   "q": "How should I raise my children in the faith?",
+   "scriptures": [
+    {
+     "ref": "Deuteronomy 6:7",
+     "text": "You shall teach them diligently to your children, and shall talk of them when you sit in your house, and when you walk by the way, and when you lie down, and when you rise."
+    },
+    {
+     "ref": "Proverbs 22:6",
+     "text": "Train up a child in the way he should go; even when he is old he will not depart from it."
+    }
+   ],
+   "topic": "family"
+  },
+  {
+   "a": "Money is a tool and a test. The Bible never says money is evil — it says the love of it is a root of all kinds of evil, and it warns plainly that the borrower becomes the slave of the lender. Debt feels normal because everybody carries it, but Scripture treats it as a weight to get out from under, slowly and honestly, the way you got in. Owe no one anything except love: that is Paul's picture of freedom. Make a plan, tell the truth about the numbers, pay what you owe, and learn contentment as you go — contentment is the real wealth, and it cannot be repossessed.",
+   "id": "money-debt",
+   "keywords": "money debt finances owe borrower contentment",
+   "pointers": [
+    {
+     "b": "PRO",
+     "c": 22,
+     "label": "Read Proverbs 22",
+     "type": "read",
+     "v": 7
+    }
+   ],
+   "q": "What does the Bible say about money and debt?",
+   "scriptures": [
+    {
+     "ref": "Proverbs 22:7",
+     "text": "The rich rules over the poor, and the borrower is the slave of the lender."
+    },
+    {
+     "ref": "Romans 13:8",
+     "text": "Owe no one anything, except to love each other, for the one who loves another has fulfilled the law."
+    }
+   ],
+   "topic": "daily life"
+  },
+  {
+   "a": "The exchanged life means the Christian life is not you straining to live for God — it is Christ living His life in you. Watchman Nee taught this from Galatians 2:20: I have been crucified with Christ; it is no longer I who live, but Christ who lives in me. Your old life was not patched up; it was exchanged at the cross for His. That changes how you fight: a branch does not strain to bear fruit, it abides in the vine and the life flows. Stop trying to manufacture a life you were never meant to produce. Abide, trust, obey — and let His life do what yours could not.",
+   "id": "exchanged-life",
+   "keywords": "exchanged life christ lives in me nee abide crucified",
+   "pointers": [
+    {
+     "b": "GAL",
+     "c": 2,
+     "label": "Read Galatians 2",
+     "type": "read",
+     "v": 20
+    },
+    {
+     "b": "JHN",
+     "c": 15,
+     "label": "Read John 15",
+     "type": "read",
+     "v": 5
+    }
+   ],
+   "q": "What is the exchanged life?",
+   "scriptures": [
+    {
+     "ref": "Galatians 2:20",
+     "text": "I have been crucified with Christ. It is no longer I who live, but Christ who lives in me. And the life I now live in the flesh I live by faith in the Son of God, who loved me and gave himself for me."
+    },
+    {
+     "ref": "John 15:5",
+     "text": "I am the vine; you are the branches. Whoever abides in me and I in him, he it is that bears much fruit, for apart from me you can do nothing."
+    }
+   ],
+   "topic": "the Christian life"
+  },
+  {
+   "a": "It is a picture of the Christian life drawn from Ephesians, made famous by Watchman Nee's little book Sit, Walk, Stand. Sit: our story begins at rest, seated with Christ in the heavenly places — our position is settled before we take a single step. Walk: from that rest, we walk worthy of the calling in everyday life — at home, at work, in the church. Stand: and when the enemy pushes, we stand firm in God's armor, holding ground Christ already won. The order is everything. Christians who try to walk or stand before they have sat down live exhausted. Sit first. Everything flows from rest in what He has done.",
+   "id": "sit-walk-stand",
+   "keywords": "sit walk stand ephesians nee rest position armor",
+   "pointers": [
+    {
+     "b": "EPH",
+     "c": 2,
+     "label": "Read Ephesians 2",
+     "type": "read",
+     "v": 6
+    },
+    {
+     "b": "EPH",
+     "c": 6,
+     "label": "Read Ephesians 6",
+     "type": "read",
+     "v": 13
+    }
+   ],
+   "q": "What does it mean to sit, walk, and stand in Ephesians?",
+   "scriptures": [
+    {
+     "ref": "Ephesians 2:6",
+     "text": "And raised us up with him and seated us with him in the heavenly places in Christ Jesus."
+    },
+    {
+     "ref": "Ephesians 6:13",
+     "text": "Therefore take up the whole armor of God, that you may be able to withstand in the evil day, and having done all, to stand firm."
+    }
+   ],
+   "topic": "the Christian life"
+  },
+  {
+   "a": "Brokenness is not God hurting you for sport — it is God freeing you from the hard shell of the self-life. Watchman Nee used the picture of the outer man and the inner man: as long as the outer man stays hard and unbroken, the life of the Spirit stays sealed inside, like perfume in an unbroken jar. God, in mercy, allows the breaking — through trials, failures, and suffering we would never choose — so that what is inside can finally flow out to bless others. David knew it: a broken and contrite heart, God will not despise. Do not waste your breaking. The jar cracks, but the treasure is Christ, and He is worth the cracking.",
+   "id": "brokenness",
+   "keywords": "brokenness broken outer man nee contrite vessel",
+   "pointers": [
+    {
+     "b": "PSA",
+     "c": 51,
+     "label": "Read Psalm 51",
+     "type": "read",
+     "v": 17
+    }
+   ],
+   "q": "What does it mean to be broken before God?",
+   "scriptures": [
+    {
+     "ref": "Psalm 51:17",
+     "text": "The sacrifices of God are a broken spirit; a broken and contrite heart, O God, you will not despise."
+    },
+    {
+     "ref": "2 Corinthians 4:7",
+     "text": "But we have this treasure in jars of clay, to show that the surpassing power belongs to God and not to us."
+    }
+   ],
+   "topic": "the Christian life"
+  },
+  {
+   "a": "Holy means set apart — and before it is something we do, it is something God is. R.C. Sproul built his whole ministry on this: God is holy, holy, holy, and once you see that, you understand both why sin is so serious and why grace is so amazing. Our holiness is God's work in us making us like Him — set apart from the old life, set apart for His purposes. It is not a list of rules to impress people; it is a family resemblance growing in a child of God. You will not finish the work in this life, but the direction is unmistakable: away from the old, toward the Father, one surrendered day at a time.",
+   "id": "holiness",
+   "keywords": "holy holiness set apart sproul sanctification",
+   "pointers": [
+    {
+     "b": "1PE",
+     "c": 1,
+     "label": "Read 1 Peter 1",
+     "type": "read",
+     "v": 15
+    },
+    {
+     "b": "ISA",
+     "c": 6,
+     "label": "Read Isaiah 6",
+     "type": "read",
+     "v": 3
+    }
+   ],
+   "q": "What does it mean to be holy?",
+   "scriptures": [
+    {
+     "ref": "Isaiah 6:3",
+     "text": "And one called to another and said: \"Holy, holy, holy is the LORD of hosts; the whole earth is full of his glory!\""
+    },
+    {
+     "ref": "1 Peter 1:15-16",
+     "text": "But as he who called you is holy, you also be holy in all your conduct, since it is written, \"You shall be holy, for I am holy.\""
+    }
+   ],
+   "topic": "the Christian life"
+  },
+  {
+   "a": "Everywhere — that is the honest answer. Jesus said the Scriptures bear witness about Him, and He meant all of them. In Genesis He is the promised offspring who would crush the serpent's head. In Exodus He is the Passover lamb. In the psalms He is the suffering and reigning King. In Isaiah He is the servant wounded for our transgressions. The sacrifices, the temple, the prophets — all of it is a shadow cast by a real Person walking toward us. Read the Old Testament with your eyes open for Him and it will read like a letter you have finally learned to understand: every page was leaning toward Bethlehem and the cross.",
+   "id": "jesus-in-ot",
+   "keywords": "jesus old testament christ types shadows find",
+   "pointers": [
+    {
+     "b": "JHN",
+     "c": 5,
+     "label": "Read John 5",
+     "type": "read",
+     "v": 39
+    },
+    {
+     "b": "GEN",
+     "c": 3,
+     "label": "Read Genesis 3",
+     "type": "read",
+     "v": 15
+    }
+   ],
+   "q": "Where is Jesus in the Old Testament?",
+   "scriptures": [
+    {
+     "ref": "John 5:39",
+     "text": "You search the Scriptures because you think that in them you have eternal life; and it is they that bear witness about me."
+    },
+    {
+     "ref": "Genesis 3:15",
+     "text": "I will put enmity between you and the woman, and between your offspring and her offspring; he shall bruise your head, and you shall bruise his heel."
+    }
+   ],
+   "topic": "Jesus"
+  },
+  {
+   "a": "Because you were made for God, and nothing smaller will fill the space. Augustine opened his Confessions with it long ago: \"You have made us for yourself, O Lord, and our hearts are restless until they rest in you.\" That restlessness is not a defect — it is a compass. People try to quiet it with success, pleasure, addiction, applause, and every one of them leaves the ache where it was, because the ache is God-shaped. Do not curse your restlessness. Follow it home. The rest you are looking for has a name, and He is still saying, Come to Me, and I will give you rest.",
+   "id": "restless",
+   "keywords": "restless empty ache augustine rest heart void",
+   "pointers": [
+    {
+     "b": "MAT",
+     "c": 11,
+     "label": "Read Matthew 11",
+     "type": "read",
+     "v": 28
+    }
+   ],
+   "q": "Why do I feel restless and empty inside?",
+   "scriptures": [
+    {
+     "ref": "Matthew 11:28",
+     "text": "Come to me, all who labor and are heavy laden, and I will give you rest."
+    },
+    {
+     "ref": "Psalm 42:1",
+     "text": "As a deer pants for flowing streams, so pants my soul for you, O God."
+    }
+   ],
+   "topic": "God"
+  },
+  {
+   "a": "Yes — not in a thin, sentimental way, but in the way that cost Him His Son. God's love is not a mood He is in when you behave; it is who He is, settled before you were born and proven at the cross while you were still a sinner. Here is a picture most people miss: God rejoices over His people with singing. The Judge of all the earth, singing over the likes of us — that is in the Bible, plain as day. If He did not spare His own Son for you, He is not going to stop loving you on a bad Tuesday. You are loved. Live like it.",
+   "id": "gods-love",
+   "keywords": "god love me loves really care",
+   "pointers": [
+    {
+     "b": "ZEP",
+     "c": 3,
+     "label": "Read Zephaniah 3",
+     "type": "read",
+     "v": 17
+    },
+    {
+     "b": "1JN",
+     "c": 4,
+     "label": "Read 1 John 4",
+     "type": "read",
+     "v": 10
+    }
+   ],
+   "q": "Does God really love me?",
+   "scriptures": [
+    {
+     "ref": "Zephaniah 3:17",
+     "text": "The LORD your God is in your midst, a mighty one who will save; he will rejoice over you with gladness; he will quiet you by his love; he will exult over you with loud singing."
+    },
+    {
+     "ref": "1 John 4:10",
+     "text": "In this is love, not that we have loved God but that he loved us and sent his Son to be the propitiation for our sins."
+    }
+   ],
+   "topic": "God"
   }
  ],
  "verseMeanings": {},
