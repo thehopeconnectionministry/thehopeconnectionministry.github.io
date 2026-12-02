@@ -1,5 +1,5 @@
 {
- "version": 8,
+ "version": 9,
  "plans": {
   "p30": {
    "title": "30 Days With Jesus",
@@ -714,6 +714,7 @@
   "devotionals": [
    {
     "date": "2026-09-25",
+    "slot": "morning",
     "title": "No Longer a Slave, but a Son",
     "ref": "Galatians 4:4–7",
     "verse": "But when the fullness of time had come, God sent forth his Son, born of woman, born under the law, to redeem those who were under the law, so that we might receive adoption as sons. And because you are sons, God has sent the Spirit of his Son into our hearts, crying, 'Abba! Father!' So you are no longer a slave, but a son, and if a son, then an heir through God.",
@@ -736,6 +737,7 @@
    },
    {
     "date": "2026-09-26",
+    "slot": "morning",
     "title": "Not My Own",
     "ref": "Romans 14:7–8",
     "verse": "For none of us lives to himself, and none of us dies to himself. For if we live, we live to the Lord, and if we die, we die to the Lord. So then, whether we live or whether we die, we are the Lord's.",
@@ -758,6 +760,7 @@
    },
    {
     "date": "2026-09-30",
+    "slot": "morning",
     "title": "Not One Sparrow Falls",
     "ref": "Matthew 10:29–31",
     "verse": "Are not two sparrows sold for a penny? And not one of them will fall to the ground apart from your Father. But even the hairs of your head are all numbered. Fear not, therefore; you are of more value than many sparrows.",
@@ -780,6 +783,7 @@
    },
    {
     "date": "2026-10-01",
+    "slot": "morning",
     "title": "That You May Know",
     "ref": "1 John 5:13",
     "verse": "I write these things to you who believe in the name of the Son of God, that you may know that you have eternal life.",
@@ -802,6 +806,7 @@
    },
    {
     "date": "2026-10-02",
+    "slot": "morning",
     "title": "You Must Be Born Again",
     "ref": "Ezekiel 36:26–27",
     "verse": "I will also give you a new heart, and I will put a new spirit within you. I will take away the stony heart out of your flesh, and I will give you a heart of flesh. I will put my Spirit within you, and cause you to walk in my statutes. You will keep my ordinances and do them.",
@@ -823,6 +828,7 @@
    },
    {
     "date": "2026-10-03",
+    "slot": "morning",
     "title": "Be Killing Sin",
     "ref": "Colossians 3:5",
     "verse": "Put to death therefore your members which are on the earth: sexual immorality, uncleanness, depraved passion, evil desire, and covetousness, which is idolatry.",
@@ -844,6 +850,7 @@
    },
    {
     "date": "2026-10-04",
+    "slot": "morning",
     "title": "Grafted Into Christ",
     "ref": "John 15:4–5",
     "verse": "Remain in me, and I in you. As the branch can’ t bear fruit by itself unless it remains in the vine, so neither can you, unless you remain in me. I am the vine. You are the branches. He who remains in me and I in him bears much fruit, for apart from me you can do nothing.",
@@ -865,6 +872,7 @@
    },
    {
     "date": "2026-10-05",
+    "slot": "morning",
     "title": "Dead, Not Just Wounded",
     "ref": "Ephesians 2:1–3",
     "verse": "You were made alive when you were dead in transgressions and sins, in which you once walked according to the course of this world, according to the prince of the power of the air, the spirit who now works in the children of disobedience. We also all once lived among them in the lusts of our flesh, doing the desires of the flesh and of the mind, and were by nature children of wrath, even as the rest.",
@@ -886,6 +894,7 @@
    },
    {
     "date": "2026-10-06",
+    "slot": "morning",
     "title": "By Grace, Through Faith",
     "ref": "Ephesians 2:8–10",
     "verse": "for by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, that no one would boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared before that we would walk in them.",
@@ -907,6 +916,7 @@
    },
    {
     "date": "2026-10-27",
+    "slot": "morning",
     "title": "Counted Back: Not One Written Off",
     "ref": "Ezra 1:9–11",
     "verse": "30 basins of gold, 1,000 basins of silver, 29 censers, 30 bowls of gold, 410 bowls of silver, and 1,000 other vessels; all the vessels of gold and of silver were 5,400",
@@ -940,6 +950,7 @@
    },
    {
     "date": "2026-10-28",
+    "slot": "morning",
     "title": "276 Out of 276",
     "ref": "Acts 27:44",
     "verse": "and the rest should follow, some on planks and some on other things from the ship. So they all escaped safely to the land.",
@@ -972,6 +983,7 @@
    },
    {
     "date": "2026-10-29",
+    "slot": "morning",
     "title": "God of the Valleys Too",
     "ref": "1 Kings 20:28",
     "verse": "A man of God came near and spoke to the king of Israel, and said, “ The LORD says, ‘ Because the Syrians have said, “ The LORD is a god of the hills, but he is not a god of the valleys,” therefore I will deliver all this great multitude into your hand, and you shall know that I am the LORD.’”",
@@ -1005,6 +1017,7 @@
    },
    {
     "date": "2026-10-30",
+    "slot": "morning",
     "title": "The Mercy Seat: Where God Said \"Meet Me There\"",
     "ref": "Exodus 25:22",
     "verse": "There I will meet with you",
@@ -1038,6 +1051,7 @@
    },
    {
     "date": "2026-10-31",
+    "slot": "morning",
     "title": "What Does It Mean That Noah 'Found Grace'?",
     "ref": "Genesis 6:8",
     "verse": "But Noah found favor in the eyes of the LORD.",
@@ -1071,6 +1085,7 @@
    },
    {
     "date": "2026-11-01",
+    "slot": "morning",
     "title": "Loved for No Reason in Us",
     "ref": "Deuteronomy 7:7-8",
     "verse": "The LORD didn’t set his love on you nor choose you, because you were more in number than any people; for you were the fewest of all peoples; but because the LORD loves you, and because he desires to keep the oath which he swore to your fathers, the LORD has brought you out with a mighty hand and redeemed you out of the house of bondage, from the hand of Pharaoh king of Egypt.",
@@ -1104,6 +1119,7 @@
    },
    {
     "date": "2026-11-02",
+    "slot": "morning",
     "title": "The Valley of Dry Bones",
     "ref": "Ezekiel 37:14",
     "verse": "And I will put my Spirit within you, and you shall live, and I will place you in your own land. Then you shall know that I am the LORD; I have spoken, and I will do it, declares the LORD",
@@ -1134,6 +1150,7 @@
    },
    {
     "date": "2026-11-03",
+    "slot": "morning",
     "title": "Treasure in Jars of Clay",
     "ref": "2 Corinthians 4:7",
     "verse": "But we have this treasure in clay vessels, that the exceeding greatness of the power may be of God and not from ourselves.",
@@ -1164,6 +1181,7 @@
    },
    {
     "date": "2026-11-04",
+    "slot": "morning",
     "title": "The Ship That Almost Broke",
     "ref": "Jonah 1:4",
     "verse": "But the LORD hurled a great wind upon the sea, and there was a mighty tempest on the sea, so that the ship threatened to break up",
@@ -1195,6 +1213,7 @@
    },
    {
     "date": "2026-11-05",
+    "slot": "morning",
     "title": "Booths: Built to Remember",
     "ref": "Leviticus 23:42-43",
     "verse": "You shall dwell in booths for seven days. All native Israelites shall dwell in booths, that your generations may know that I made the people of Israel dwell in booths when I brought them out of the land of Egypt: I am the LORD your God",
@@ -1225,6 +1244,7 @@
    },
    {
     "date": "2026-11-06",
+    "slot": "morning",
     "title": "Erastus: The Name Rome Carved in Stone",
     "ref": "Romans 16:23",
     "verse": "Gaius, who is host to me and to the whole church, greets you. Erastus, the city treasurer, and our brother Quartus, greet you",
@@ -1255,6 +1275,7 @@
    },
    {
     "date": "2026-11-07",
+    "slot": "morning",
     "title": "Written on Hearts, Not Stone",
     "ref": "Jeremiah 31:33-34",
     "verse": "For this is the covenant that I will make with the house of Israel after those days, declares the LORD: I will put my law within them, and I will write it on their hearts. And I will be their God, and they shall be my people. And no longer shall each one teach his neighbor and each his brother, saying, 'Know the LORD,' for they shall all know me, from the least of them to the greatest, declares the LORD. For I will forgive their iniquity, and I will remember their sin no more",
@@ -1285,6 +1306,7 @@
    },
    {
     "date": "2026-11-08",
+    "slot": "morning",
     "title": "The First Promise in the Garden",
     "ref": "Genesis 3:15",
     "verse": "I will put enmity between you and the woman, and between your offspring and her offspring; he shall bruise your head, and you shall bruise his heel",
@@ -1315,6 +1337,7 @@
    },
    {
     "date": "2026-11-09",
+    "slot": "morning",
     "title": "Far Off — and Brought Near",
     "ref": "Isaiah 59:2",
     "verse": "But your iniquities have separated you and your God,\n\n     and your sins have hidden his face from you,\n\n     so that he will not hear.",
@@ -1345,6 +1368,7 @@
    },
    {
     "date": "2026-11-10",
+    "slot": "morning",
     "title": "Love, Counted Slowly",
     "ref": "1 Corinthians 13:4–7",
     "verse": "Love is patient and is kind. Love doesn’ t envy. Love doesn’ t brag, is not proud, doesn’ t behave itself inappropriately, doesn’ t seek its own way, is not provoked, takes no account of evil; doesn’ t rejoice in unrighteousness, but rejoices with the truth; bears all things, believes all things, hopes all things, and endures all things.",
@@ -1375,6 +1399,7 @@
    },
    {
     "date": "2026-11-11",
+    "slot": "morning",
     "title": "Great Is Thy Faithfulness",
     "ref": "Lamentations 3:22–23",
     "verse": "It is because of the LORD’s loving kindnesses that we are not consumed,\n\n     because his mercies don’t fail. They are new every morning.\n\n     Great is your faithfulness.",
@@ -1406,6 +1431,7 @@
    },
    {
     "date": "2026-11-12",
+    "slot": "morning",
     "title": "Carmel: Twelve Stones and Four Jars of Water",
     "ref": "1 Kings 18:39",
     "verse": "When all the people saw it, they fell on their faces. They said, “ The LORD, he is God! The LORD, he is God!”",
@@ -1437,6 +1463,7 @@
    },
    {
     "date": "2026-11-13",
+    "slot": "morning",
     "title": "Set My Feet Upon a Rock",
     "ref": "Psalm 40:2",
     "verse": "He brought me up also out of a horrible pit,\n\n     out of the miry clay.\n\nHe set my feet on a rock,\n\n     and gave me a firm place to stand.",
@@ -1467,6 +1494,7 @@
    },
    {
     "date": "2026-11-14",
+    "slot": "morning",
     "title": "What Is the Trumpet Announcing?",
     "ref": "Leviticus 25:9–10",
     "verse": "Then you shall sound the loud trumpet on the tenth day of the seventh month. On the Day of Atonement you shall sound the trumpet throughout all your land. You shall make the fiftieth year holy, and proclaim liberty throughout the land to all its inhabitants. It shall be a jubilee to you; and each of you shall return to his own property, and each of you shall return to his family.",
@@ -1498,6 +1526,7 @@
    },
    {
     "date": "2026-11-15",
+    "slot": "morning",
     "title": "Brought to the Desired Haven",
     "ref": "Psalm 107:30",
     "verse": "Then they were glad that the waters were quiet, and he brought them to their desired haven",
@@ -1529,6 +1558,7 @@
    },
    {
     "date": "2026-11-16",
+    "slot": "morning",
     "title": "A Seat at the King's Table",
     "ref": "2 Samuel 9:13",
     "verse": "So Mephibosheth lived in Jerusalem, for he ate always at the king's table. Now he was lame in both his feet",
@@ -1559,6 +1589,7 @@
    },
    {
     "date": "2026-11-17",
+    "slot": "morning",
     "title": "El Roi: The God Who Sees Me",
     "ref": "Genesis 16:13",
     "verse": "So she called the name of the LORD who spoke to her, 'You are a God of seeing,' for she said, 'Truly here I have seen him who looks after me'",
@@ -1590,6 +1621,7 @@
    },
    {
     "date": "2026-11-18",
+    "slot": "morning",
     "title": "By His Wounds",
     "ref": "Isaiah 53:5",
     "verse": "But he was pierced for our transgressions; he was crushed for our iniquities; upon him was the chastisement that brought us peace, and with his wounds we are healed",
@@ -1621,6 +1653,7 @@
    },
    {
     "date": "2026-11-19",
+    "slot": "morning",
     "title": "Why Do We Run From the Throne We Need?",
     "ref": "Hebrews 4:16",
     "verse": "Let us then with confidence draw near to the throne of grace, that we may receive mercy and find grace to help in time of need",
@@ -1652,6 +1685,7 @@
    },
    {
     "date": "2026-11-20",
+    "slot": "morning",
     "title": "Joy — Chara",
     "ref": "Galatians 5:22",
     "verse": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness",
@@ -1682,6 +1716,7 @@
    },
    {
     "date": "2026-11-21",
+    "slot": "morning",
     "title": "450 Feet of Obedience",
     "ref": "Genesis 6:15",
     "verse": "This is how you are to make it: the length of the ark 300 cubits, its breadth 50 cubits, and its height 30 cubits",
@@ -1711,6 +1746,7 @@
    },
    {
     "date": "2026-11-22",
+    "slot": "morning",
     "title": "Still in the Potter's Hand",
     "ref": "Jeremiah 18:6",
     "verse": "O house of Israel, can I not do with you as this potter has done? declares the LORD. Behold, like the clay in the potter's hand, so are you in my hand, O house of Israel",
@@ -1738,6 +1774,322 @@
      {
       "q": "What is the one specific thing to do with this today?",
       "a": "Name one marred place in your life, bring it honestly to God in prayer, and stay under His hand instead of hiding it or hardening over it."
+     }
+    ]
+   },
+   {
+    "date": "2026-11-23",
+    "slot": "morning",
+    "title": "The Basket and the Creed",
+    "ref": "Deuteronomy 26:10–11",
+    "verse": "And behold, now I bring the first of the fruit of the ground, which you, O LORD, have given me. And you shall set it down before the LORD your God and worship before the LORD your God. And you shall rejoice in all the good that the LORD your God has given to you and to your house, you, and the Levite, and the sojourner who is among you.",
+    "body": [
+     "*Meeting others where they are in the Name of Jesus*",
+     "God did not leave thanksgiving to chance, and He did not leave it to a feeling. When an Israelite farmer gathered his first ripe produce, he put it in a basket, carried it to the priest, set it down before the LORD, and spoke a creed over it out loud: \"A wandering Aramean was my father. And he went down into Egypt and sojourned there, few in number, and there he became a nation, great, mighty, and populous\" (Deuteronomy 26:5). Then he told the whole story — slavery, crying out, and the LORD who \"brought us out of Egypt with a mighty hand\" — and only then did he rejoice, and not alone: the Levite and the sojourner at his table rejoiced with him.",
+     "The law in that basket is plain, and it searches us. Left to ourselves, we do the opposite of Deuteronomy 26. We call the harvest ours. We give God the leftovers if there are any, we keep the story of our rescue quiet, and we enjoy what we have behind a closed door. Ingratitude is not a small flaw in us; it is the old nature naming itself as its own provider. The farmer with the basket had to confess the truth about himself first — *a wandering nobody, a slave in Egypt* — before his thanksgiving meant anything. Bad news first: we brought nothing into this story but need.",
+     "The good news is that the basket always pointed beyond the farmer. Paul gathers this same harvest joy into the New Testament: \"Each one must give as he has decided in his heart, not reluctantly or under compulsion, for God loves a cheerful giver\" (2 Corinthians 9:7), and he says the generosity of God's people \"overflows in many thanksgivings to God\" (2 Corinthians 9:12). And behind every basket stands the greater Firstfruit: \"But in fact Christ has been raised from the dead, the firstfruits of those who have fallen asleep\" (1 Corinthians 15:20). We do not give first in order to be loved. We give first because we were loved first — because the risen Christ has already been set before the Father as the guarantee of the whole harvest, including us. Gratitude in the Christian life is *sola gratia* with its hands open: grace alone received, grace alone returned in praise.",
+     "**A word to carry:** The Hebrew word behind \"the first of the fruit\" is *reshith* — first, beginning, the best part. God did not ask for the last of the crop, once the barns were full and the risk was gone. He asked for the *reshith*, given at the moment when trusting Him for the rest cost the most. That is still the shape of thanksgiving: first, not leftover.",
+     "John Calvin taught that gratitude is not an extra added to the Christian life but the very shape of it — that we are not our own, and that everything we hold has come to us from God's fatherly hand, so that thanksgiving is simply telling the truth about where it all came from. The Puritans carried the same conviction into ordinary days, keeping days of thanksgiving in common homes over common food, because they believed a rehearsed, spoken gratitude guards the heart in a way a passing feeling never can. Deuteronomy 26 is where they learned it: say the story out loud, and say it often.",
+     "**Put off** — \"to put off your old self, which belongs to your former manner of life and is corrupt through deceitful desires\" (Ephesians 4:22). Put off the tight fist and the short memory: the lie that you built this life yourself, and the quiet habit of enjoying God's gifts without ever naming the Giver.",
+     "**Put on** — \"and to put on the new self, created after the likeness of God in true righteousness and holiness\" (Ephesians 4:24). Put on the basket: give first rather than last, speak your rescue story out loud at your own table this week, and set a place in your rejoicing for somebody who cannot repay you — the Levite and the sojourner were never optional guests.",
+     "Father, forgive us for calling Your gifts our own and for keeping our thanks silent and our tables closed. You brought us out with a mighty hand when we were wandering and enslaved, and You have set Your own Son before us as the firstfruits of all that is coming. Teach us to give first and not last, to say the old story out loud until our hearts believe it again, and to rejoice with room at the table for others. In Jesus' name, Amen.",
+     "*Christ Proclaimed. Jesus is Lord.*"
+    ],
+    "reflect": [
+     {
+      "q": "Why did God command a spoken creed over a basket of produce?",
+      "a": "Because gratitude that is never said soon stops being believed. The farmer rehearsed who he was — a wandering Aramean, a rescued slave — and who God is, so that his field would always be read as gift and never as achievement (Deuteronomy 26:5–10)."
+     },
+     {
+      "q": "What makes Christian giving different from paying God back?",
+      "a": "We can never pay Him back, and He does not ask us to. Christ is the firstfruits (1 Corinthians 15:20); our giving is a response to a finished gift, offered \"not reluctantly or under compulsion, for God loves a cheerful giver\" (2 Corinthians 9:7)."
+     },
+     {
+      "q": "Who belongs at the table when I rejoice?",
+      "a": "More people than I would naturally invite. The command names the household, the Levite, and the sojourner together (Deuteronomy 26:11) — rejoicing that shuts the stranger out has not yet learned the lesson of the basket."
+     }
+    ]
+   },
+   {
+    "date": "2026-11-24",
+    "slot": "morning",
+    "title": "The Valley Named Blessing",
+    "ref": "2 Chronicles 20:26",
+    "verse": "On the fourth day they assembled in the Valley of Beracah, for there they blessed the LORD. Therefore the name of that place has been called the Valley of Beracah to this day.",
+    "body": [
+     "*Meeting others where they are in the Name of Jesus*",
+     "Start with the army you cannot beat. A vast coalition came against Judah, and King Jehoshaphat was afraid — Scripture does not hide that. He set his face to seek the LORD and prayed the prayer of a man with no plan left: \"For we are powerless against this great horde that is coming against us. We do not know what to do, but our eyes are on you\" (2 Chronicles 20:12). That is where this valley begins — not with strength, but with a king telling God the truth about his weakness in front of all his people.",
+     "The law in that prayer searches us. Our first instinct in trouble is to trust our own horde: our effort, our record, our trying harder. Jehoshaphat confessed he had none of that to stand on. Bad news first: \"we are powerless\" is not only his condition, it is ours — powerless against sin, powerless to save ourselves, powerless to rename the hard places in our own story by our own strength.",
+     "Then God answered, and the answer is pure gospel: \"Do not be afraid and do not be dismayed at this great horde, for the battle is not yours but God's\" (2 Chronicles 20:15). Judah marched out the next morning with the singers in front of the army, singing, \"Give thanks to the LORD, for his steadfast love endures forever.\" And this is what happened: \"And when they began to sing and praise, the LORD set an ambush against the men of Ammon, Moab, and Mount Seir, who had come against Judah, so that they were routed\" (2 Chronicles 20:22). Judah never had to win that battle. God won it while His people praised. On the fourth day they gathered in that same valley — the ground that should have been named for their fear, or their defeat — and they blessed the LORD there. So they called it Beracah, Blessing. That is *sola gratia* in geography: grace alone fought, grace alone won, and the place gets named for what God did, not for what we felt.",
+     "Worship, in this valley, was not what God's people did after He won. By His mercy it was the very means He used while He won. That does not make praise a trick to force God's hand — Jehoshaphat's choir sang a true sentence, \"his steadfast love endures forever,\" because it was true before the battle ever started. Thanksgiving week, Beracah asks a plain question: what valley in your life still carries the wrong name — named for the wound, the fear, the enemy — when God has already met you there?",
+     "**A word to carry:** Beracah comes from the Hebrew *berakah* — blessing, and the blessing given back to God in praise. The same valley holds both directions: God blesses His powerless people with deliverance, and His delivered people bless Him in return. In Hebrew thought a *berakah* is never vague good feeling; it is a spoken, named acknowledgment of who God is and what He has done. Judah did not just feel grateful in that valley. They named it.",
+     "Matthew Henry, the Puritan commentator whose work on this chapter has taught ordinary believers for three hundred years, drew out the pattern of Jehoshaphat's prayer: a man who begins by magnifying God's power, confesses his own weakness honestly, and then rests his whole case on God's promise. Henry's age knew what ours forgets — that prayer like that is not giving up. It is the fight, fought on the only ground where it can be won: \"our eyes are on you.\"",
+     "**Put off** — \"to put off your old self, which belongs to your former manner of life and is corrupt through deceitful desires\" (Ephesians 4:22). Put off naming your valleys by your wounds alone, and put off the self-reliance that would rather panic in private than confess \"we do not know what to do\" out loud before God and His people.",
+     "**Put on** — \"and to put on the new self, created after the likeness of God in true righteousness and holiness\" (Ephesians 4:24). Put on praise that goes first: thank God out loud for His steadfast love before you see how the trouble ends, and where He has met you in a hard place, say so — rename it, in your own telling, by His goodness and not by your fear.",
+     "Father, we confess it plainly: we are powerless against the hordes that come against us, and we do not know what to do. But our eyes are on You. Thank You that the battle was never finally ours — that in Christ You have fought the greater battle against sin and death and won it while we were still powerless. Teach us to bless You in the valley, to sing of Your steadfast love before the trouble lifts, and to name the hard places in our story by what You did there. In Jesus' name, Amen.",
+     "*Christ Proclaimed. Jesus is Lord.*"
+    ],
+    "reflect": [
+     {
+      "q": "Why did Judah name the valley Blessing instead of naming it for the battle?",
+      "a": "Because the battle was not the main thing that happened there — God was. \"There they blessed the LORD. Therefore the name of that place has been called the Valley of Beracah to this day\" (2 Chronicles 20:26). The name preaches what God did."
+     },
+     {
+      "q": "Did praise win the battle, then? Should I sing to make God act?",
+      "a": "No — God won the battle; praise was His people's God-given posture while He did it. The word to Judah was \"the battle is not yours but God's\" (2 Chronicles 20:15). We praise because His steadfast love endures forever, whether or not we yet see the ambush He has set."
+     },
+     {
+      "q": "What do I do when I honestly do not know what to do?",
+      "a": "Exactly what Jehoshaphat did. Say it to God without dressing it up — \"We do not know what to do, but our eyes are on you\" (2 Chronicles 20:12) — and keep your eyes there. Powerlessness confessed is not unbelief; it is where faith starts."
+     }
+    ]
+   },
+   {
+    "date": "2026-11-25",
+    "slot": "morning",
+    "title": "The God Who Sings Over His People",
+    "ref": "Zephaniah 3:17",
+    "verse": "The LORD your God is in your midst, a mighty one who will save; he will rejoice over you with gladness; he will quiet you by his love; he will exult over you with loud singing.",
+    "body": [
+     "*Meeting others where they are in the Name of Jesus*",
+     "Read this verse the way you would answer a psalm — slowly, line by line, and let each line answer the fear that came before it.",
+     "Zephaniah is mostly a book of judgment. Page after page, the day of the LORD falls on nations that trusted their own strength, and on God's own people who had grown comfortable with idols. That is the bad news, and it is real: we cannot sing our way around it, and God does not pretend it away. Left to ourselves, we are not a people God could rejoice over. We are a people who needed to be saved — and \"a mighty one who will save\" is exactly who He says He is.",
+     "So hear the first line as the gospel answer: \"The LORD your God is in your midst.\" Not far off. Not waiting to see how we turn out. In our midst — the same God who once dwelt with Israel in the tabernacle, and who in Christ \"became flesh and dwelt among us.\" The Mighty One did not save us from a distance. He came near.",
+     "Then the verse turns, and this is where it stops sounding like anything we expected: \"he will rejoice over you with gladness; he will quiet you by his love.\" God's love for His redeemed people is not reluctant tolerance. He is not holding His nose over the people Christ died for. He delights in them. And notice what His love does to us — it quiets us. The anxious heart, the heart still braced for rejection, is stilled not by our finally performing well enough, but by His love spoken over us. That is *sola gratia* sung out loud: grace alone saved us, and grace alone is the reason He can rejoice.",
+     "And then the last line, the one to carry into Thanksgiving: \"he will exult over you with loud singing.\" In Psalm 42, the believer hears that same song in the dark: \"By day the LORD commands his steadfast love, and at night his song is with me, a prayer to the God of my life\" (Psalm 42:8). God's song over His people is not only for the day of triumph. It is with us in the night, when His joy is hardest to hear. Zephaniah's singing God leans all the way forward to the marriage supper of the Lamb, when His joy over His people will be heard without sorrow, without interruption, and without end.",
+     "**A word to carry:** The Hebrew word behind \"loud singing\" is *rinnah* — a ringing cry of joy, a shout that becomes a song. It is the same word used for the joyful shouting of God's people in worship. Zephaniah turns it around: here, God Himself does the singing, and His people are the song. We do not manufacture God's gladness over us. In Christ, we receive it — and then, quieted by His love, we sing back.",
+     "Charles Spurgeon, the nineteenth-century London preacher, returned to this verse again and again because it overturned the picture so many believers carry of a cold, distant God. Spurgeon's counsel was simple: if God rejoices over His people, then His people have no business doubting that He is glad to receive them when they come home. The Puritans before him taught the same comfort — that assurance rests not on the strength of our hold on God, but on His delight in holding us.",
+     "**Put off** — \"to put off your old self, which belongs to your former manner of life and is corrupt through deceitful desires\" (Ephesians 4:22). Put off the picture of God as reluctant and hard to please, and put off bracing for rejection every time you come to Him in prayer.",
+     "**Put on** — \"and to put on the new self, created after the likeness of God in true righteousness and holiness\" (Ephesians 4:24). Put on a quieted heart: come to the Father today as one He delights in for Christ's sake, and let thanksgiving — not fear — be the sound your life makes back to Him.",
+     "Father, thank You that You are in our midst — a mighty One who saves. We confess we have often pictured You as reluctant, when Your Word says You rejoice over Your people with gladness. Quiet us by Your love tonight and tomorrow. On this Thanksgiving eve, teach us to sing back to You, not to earn Your delight, but because in Christ we already have it. In Jesus' name, Amen.",
+     "*Christ Proclaimed. Jesus is Lord.*"
+    ],
+    "reflect": [
+     {
+      "q": "How can God rejoice over people who still sin?",
+      "a": "Because His rejoicing rests on Christ's finished work, not on our record. Zephaniah's God is \"a mighty one who will save\" (Zephaniah 3:17) — He rejoices over a people He Himself has saved, washed, and brought near."
+     },
+     {
+      "q": "What does it mean that He \"will quiet you by his love\"?",
+      "a": "His love stills the fear that He is waiting to reject us. We are quieted not by proving ourselves, but by hearing what He says over us: He is in our midst, He has saved us, and He is glad."
+     },
+     {
+      "q": "What if I cannot hear God's song in the night seasons?",
+      "a": "Psalm 42 answers: \"at night his song is with me\" (Psalm 42:8). The song does not depend on our hearing it clearly. He is with His people in the night, whether the night feels silent or not."
+     }
+    ]
+   },
+   {
+    "date": "2026-11-26",
+    "slot": "morning",
+    "title": "Thanks in All Circumstances: Grace That Teaches Gratitude",
+    "ref": "1 Thessalonians 5:16–18",
+    "verse": "Rejoice always, pray without ceasing, give thanks in all circumstances; for this is the will of God in Christ Jesus for you.",
+    "body": [
+     "Paul wrote to a young church in Thessalonica that was suffering for its faith. He did not tell them to give thanks only when the pressure lifted. He told them to give thanks *in* all circumstances — not for every evil they endured, but in the middle of it, because their standing was held by a God who had not let go of them in Christ.",
+     "Here is the bad news first, because gratitude will not grow on a dishonest root. By nature, we are not thankful people. Paul says of fallen humanity, \"For although they knew God, they did not honor him as God or give thanks to him, but they became futile in their thinking, and their foolish hearts were darkened\" (Romans 1:21, ESV). Ingratitude is not a small bad habit. It is the old self treating God's gifts as wages we earned, comforts we are owed, or accidents that just happened. When life is hard, that same heart grumbles. When life is easy, it forgets. The law exposes this plainly: a command to \"give thanks in all circumstances\" condemns every one of us, because none of us has done it — not today, not for a single whole day of our lives.",
+     "The good news is that thanksgiving in the Christian life is never a payment we offer to get God on our side. It is fruit, not a fee. We are saved by grace alone (*sola gratia*), through faith alone (*sola fide*), in Christ alone (*solus Christus*) — and gratitude grows out of that finished gift. Christ obeyed where we grumbled. Christ bore the wrath our ingratitude deserved. In Him we already have the one gift that can never be taken away, so we can learn to say with the psalmist, \"Enter his gates with thanksgiving, and his courts with praise! Give thanks to him; bless his name!\" (Psalm 100:4, ESV). Thanksgiving Day does not create a thankful heart. The gospel does, one remembered mercy at a time.",
+     "There is a word tucked inside this. The Greek word for giving thanks is *eucharisteō* — and at its root sits *charis*, the word for grace. To give thanks, in the Bible's own language, is to answer grace with grace-shaped words: I did not earn this, God gave it, and I will name the Giver out loud. That is why the Heidelberg Catechism puts gratitude in its own third part of the Christian life — not as a ladder back to God, but as the shape of a life already delivered. John Calvin taught the same instinct: gratitude is the chief exercise of faith, because faith keeps looking past the gift to the hand that gave it.",
+     "So today, do not measure your thankfulness by how full the table is or how quiet the year has been. Measure it by Christ. If you belong to Him, you have reason to give thanks in circumstances that, on their own, would give you no reason at all.",
+     "**Put off / put on.** *Put off* the old self's grumbling and entitlement — \"put away\" the complaint that God owes you a different life (Ephesians 4:22–24; Colossians 3:8–10). *Put on* the new self's plain, spoken gratitude: name God's mercies out loud today, to Him and to the people at your table, \"giving thanks to God the Father through him\" (Colossians 3:17, ESV).",
+     "**Prayer:** Father, forgive my unthankful heart. I have grumbled where I should have praised, and forgotten where I should have remembered. Thank You that my standing does not rest on my gratitude, but on Christ alone. By Your Spirit, teach me to give thanks in all circumstances — not because every circumstance is good, but because You are, and because in Jesus I already have more than I could ever deserve. In Jesus' name, Amen.",
+     "*Meeting others where they are in the Name of Jesus*",
+     "*Christ Proclaimed. Jesus is Lord.*"
+    ],
+    "reflect": [
+     {
+      "q": "For reflection today",
+      "a": "What is one mercy you have treated as ordinary — or as owed — that you can name today, out loud, as a gift of grace in Christ?"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-27",
+    "slot": "morning",
+    "title": "He Called, and We Came: The God Who Draws Sinners Home",
+    "ref": "John 6:44",
+    "verse": "No one can come to me unless the Father who sent me draws him. And I will raise him up on the last day.",
+    "body": [
+     "Jesus spoke these words in the synagogue at Capernaum, to a crowd that had followed Him for bread and then grumbled when He gave them hard truth instead. They were near Him outwardly and far from Him inwardly — and Jesus did not soften the reason. Coming to Christ is not something a fallen heart can manufacture for itself.",
+     "Here is the bad news first. By nature we do not seek God; we resist Him. A general call goes out in the preaching of the gospel — come, believe, live — and men and women hear it with their ears and shrug it off with their hearts. If God's call depended for its success on our willingness, no one would ever come, because willingness is exactly what sin has ruined. The law of God exposes this: we cannot even take the first step toward the Savior we so desperately need.",
+     "The good news is that God does not leave His call hanging on our ability. There is a calling that accomplishes what it commands. Paul traces the unbroken chain: \"And those whom he predestined he also called, and those whom he called he also justified, and those whom he justified he also glorified\" (Romans 8:30, ESV). No one falls out of that chain between calling and glory. And Jesus Himself gives the promise from the other side: \"All that the Father gives me will come to me, and whoever comes to me I will never cast out\" (John 6:37, ESV). This is grace alone (*sola gratia*) at work — God saved us and \"called us to a holy calling, not because of our works but because of his own purpose and grace, which he gave us in Christ Jesus before the ages began\" (2 Timothy 1:9, ESV).",
+     "There is a word underneath this worth carrying today. The Greek word for \"draws\" in John 6:44 is *helkysē*, from *helkō* — to draw or drag in. It is the word used for hauling in a net full of fish and for drawing a sword from its sheath. It is not the picture of God standing at a distance, hoping we will wander over. It is the picture of a Father who effectually draws His people in — overcoming their resistance not by crushing their will, but by making them willing, opening deaf ears so that the Shepherd's voice is finally heard as the voice they were made for.",
+     "The Westminster Confession, in its chapter \"Of Effectual Calling,\" confesses that God calls His elect \"by his Word and Spirit, out of that state of sin and death\" and enlightens their minds and renews their wills, so that they come \"most freely, being made willing by his grace.\" Augustine had fought for this same truth twelve centuries earlier against Pelagius, insisting that grace does not merely offer help to a willing heart — grace creates the willingness. If you have come to Christ, it is not because you were wiser or softer than your neighbor. It is because the Father drew you, and He will finish what He began: \"I will raise him up on the last day.\"",
+     "**Put off / put on.** *Put off* the old self's pride in your own coming — \"to put off your old self, which belongs to your former manner of life and is corrupt through deceitful desires\" (Ephesians 4:22, ESV) — including the quiet thought that you found God because you were smart enough to look. *Put on* the new self (Ephesians 4:24): humble gratitude and a listening ear, answering today's ordinary calls to obey, pray, and repent as one who was drawn by mercy and is still held by it.",
+     "**Prayer:** Father, I did not find You by my own wisdom or will. You drew me when I could not come, and in Christ You will never cast me out. Thank You for a calling that does not fail and a Savior who will raise me up on the last day. Make me willing again today — willing to listen, willing to obey, willing to trust that the hand that drew me home will keep me home. In Jesus' name, Amen.",
+     "*Meeting others where they are in the Name of Jesus*",
+     "*Christ Proclaimed. Jesus is Lord.*"
+    ],
+    "reflect": [
+     {
+      "q": "For reflection today",
+      "a": "If the Father's drawing — not your strength — is why you came to Christ, what fear about staying in Christ does that answer today?"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-28",
+    "slot": "morning",
+    "title": "He Always Lives to Intercede",
+    "ref": "Hebrews 7:25",
+    "verse": "Consequently, he is able to save to the uttermost those who draw near to God through him, since he always lives to make intercession for them.",
+    "body": [
+     "The writer to the Hebrews was speaking to believers tempted to drift back to an old priesthood — priests who offered sacrifices morning and evening, grew old, and died, so that another man always had to take their place. Against that long, unfinished line stands one Priest who never dies and never hands His office to anyone else.",
+     "Here is the bad news first. Left to ourselves, we have no prayer good enough and no standing strong enough to hold before a holy God. Our best days are mixed with wandering thoughts, cold affections, and sins we did not even notice until later. The law exposes this honestly: if our acceptance depended on the quality of our own pleading, we would be undone, because a righteous God cannot pretend that sin is nothing. We need someone to speak for us who is not part of the problem.",
+     "The good news is that we have exactly that Someone. Jesus Christ did not only die for His people — He rose, He ascended, and He lives now for a purpose this verse names plainly: to make intercession for them. Paul asks the same wonder from the other side: \"Who is to condemn? Christ Jesus is the one who died—more than that, who was raised—who is at the right hand of God, who indeed is interceding for us\" (Romans 8:34, ESV). This is Christ alone (*solus Christus*), by grace alone (*sola gratia*), received through faith alone (*sola fide*): the Judge's own Son is the believer's Advocate, and His pleading rests not on our worthiness but on His finished sacrifice. That is why the verse can say He saves \"to the uttermost\" — completely, and to the very end. No charge outlasts His intercession, and no saint drifts beyond its reach.",
+     "There is a word underneath this worth carrying today. The Greek word for \"make intercession\" is *entynchanein*, from *entynchanō* — to meet with someone, to plead on another's behalf, to intervene for them. It is not a cold legal formality. It is the living Christ personally presenting His people before the Father, again and again, as one who knows them by name. John Calvin taught that Christ's intercession is the continual application of His once-for-all death — because Christ intercedes, the benefits of His cross are never exhausted and never expire. The Puritan Thomas Goodwin pressed the comfort even closer to the heart: Christ's heart in heaven beats toward sinners on earth just as it did when He wept over them and died for them here. His office did not cool His affection.",
+     "So do not measure God's welcome today by the strength of your prayers. Measure it by the life of your Priest. He always lives — therefore He always intercedes — therefore those who draw near to God through Him are saved to the uttermost.",
+     "**Put off / put on.** *Put off* the old self's self-reliance in prayer — \"to put off your old self, which belongs to your former manner of life and is corrupt through deceitful desires\" (Ephesians 4:22, ESV) — including the habit of staying away from God until you feel worthy enough to come. *Put on* the new self (Ephesians 4:24): draw near today, promptly and honestly, confessing sin quickly and praying in Jesus' name, because \"we have confidence to enter the holy places by the blood of Jesus\" (Hebrews 10:19, ESV), and put away the accusing voice that says your case has been dropped (Colossians 3:8–10).",
+     "**Prayer:** Father, thank You that I do not stand before You on my own pleading. Thank You that Jesus, my great High Priest, always lives to make intercession for me, and that He is able to save to the uttermost. When my prayers feel weak and my heart feels cold, remind me that my welcome rests on His life and His wounds, not on my strength. Teach me to draw near with confidence today. In Jesus' name, Amen.",
+     "*Meeting others where they are in the Name of Jesus*",
+     "*Christ Proclaimed. Jesus is Lord.*"
+    ],
+    "reflect": [
+     {
+      "q": "For reflection today",
+      "a": "If Christ Himself is pleading for you right now, what accusation — from your conscience, your past, or the enemy — can you answer today simply by pointing to your Advocate?"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-29",
+    "slot": "morning",
+    "title": "There Remains a Rest",
+    "ref": "Hebrews 4:9-11",
+    "verse": "So then, there remains a Sabbath rest for the people of God, for whoever has entered God's rest has also rested from his works as God did from his. Let us therefore strive to enter that rest, so that no one may fall by the same sort of disobedience.",
+    "body": [
+     "The writer to the Hebrews was warning believers who were tired and tempted to turn back. He pointed them to Israel in the wilderness — a whole generation that heard God's promise of rest, refused to believe it, and fell short of it. Then he lifted their eyes higher: Joshua gave Israel a land, but he could not give them the final rest. That rest still remains, open today, for the people of God.",
+     "Here is the bad news first. We do not know how to rest. We work as if everything depended on us, and then we carry the work home in our heads — the unfinished list, the old failures, the fear that if we stop striving, we will stop mattering, or God will stop being pleased with us. The law exposes this for what it is: unbelief dressed up as diligence. Israel's disobedience was not mainly that they broke rules; it was that they would not trust God enough to stop and receive what He had promised. A heart that cannot rest from its works is a heart still trying to be its own savior.",
+     "The good news is that God has provided a rest we could never earn. In Christ, the believer rests from his works the way God rested from His — not because there is nothing left to do in life, but because the decisive work is finished. Jesus bore the curse, satisfied the Father, and rose again, so acceptance with God no longer rises and falls with our performance. This is grace alone (*sola gratia*), received through faith alone (*sola fide*), in Christ alone (*solus Christus*), according to Scripture alone (*sola Scriptura*), to the glory of God alone (*soli Deo gloria*). The weekly Lord's Day is a gift pointing to that greater rest: one day in seven where God's people gather, hear the Word, and practice in advance the rest that heaven will make permanent.",
+     "There is a word underneath this worth carrying today. The Greek word for \"Sabbath rest\" in verse 9 is *sabbatismos* — a word found nowhere else in the New Testament. It does not mean a mere nap or a day off. It means a Sabbath-keeping, a celebration of rest — the kind of rest God Himself entered when His work of creation was complete. The writer chose a rare, rich word on purpose: what remains for God's people is not exhaustion finally collapsing, but joyful, God-given rest that lasts.",
+     "John Calvin taught that the Sabbath was never meant as an end in itself; it pointed God's people to rest from their own works so that God might work in them by His Spirit. The Puritan Thomas Watson pressed the same comfort homeward, calling the Lord's Day a foretaste of heaven — a day to step out of the week's noise and remember that our standing before God rests on Christ's finished work, not on our unfinished lists. A day of rest, rightly received, is a sermon we live: God is God, and we are not.",
+     "So strive, as the verse says — but notice what kind of striving this is. It is not striving to earn rest. It is striving to believe, to stop, to trust, and to enter the rest that is already provided. The hardest work for a weary sinner is often simply to cease from self-reliance and be received.",
+     "**Put off / put on.** *Put off* the old self's restless self-reliance — \"to put off your old self, which belongs to your former manner of life and is corrupt through deceitful desires\" (Ephesians 4:22, ESV) — including anxious striving, irritability, and the speech of a heart that never stops (Colossians 3:8-10). *Put on* the new self (Ephesians 4:24): set apart the Lord's Day for worship and mercy, receive rest as a gift rather than a reward, and let a rested heart speak gently to the people around you.",
+     "**Prayer:** Father, thank You that there remains a Sabbath rest for Your people, and that it rests on Christ's finished work, not mine. Forgive my unbelief — the striving that trusts myself more than You. Teach me to cease from my own works, to rejoice in Your day, and to live this week from rest instead of for rest. In Jesus' name, Amen.",
+     "*Meeting others where they are in the Name of Jesus*",
+     "*Christ Proclaimed. Jesus is Lord.*"
+    ],
+    "reflect": [
+     {
+      "q": "For reflection today",
+      "a": "What work — in your hands or only in your head — are you still carrying as if your acceptance with God depended on it, and what would it look like today to lay it down and enter His rest by faith?"
+     }
+    ]
+   },
+   {
+    "date": "2026-11-30",
+    "slot": "morning",
+    "title": "He Will Finish What He Started",
+    "ref": "Philippians 1:6",
+    "verse": "And I am sure of this, that he who began a good work in you will bring it to completion at the day of Jesus Christ.",
+    "body": [
+     "Paul wrote these words from prison to a church he loved, and he did not write them as a hope or a maybe. He wrote, \"I am sure of this.\" The Philippians were not impressive people by the world's measure, and Paul knew their weaknesses as well as anyone. His confidence did not rest on their grip on God. It rested on God's grip on them — on who started the work, and on who would finish it.",
+     "Here is the bad news first. Left to ourselves, we do not finish. We start warm and grow cold. We make promises in the morning and break them by night. The old self drifts, tires, and wanders, and our own hearts are the proof: if our standing with God depended on our ability to hold on to Him, none of us would hold on for long. The law exposes this honestly — our perseverance, by itself, is no perseverance at all. We are kept, or we are not kept at all.",
+     "The good news is that salvation is God's work from beginning to end. He began it — not us. Paul does not say, \"You who began a good work in yourselves.\" He says, \"*he* who began a good work in you will bring it to completion.\" The same hand that started it will finish it, at the day of Jesus Christ. This is grace alone (*sola gratia*), received through faith alone (*sola fide*), in Christ alone (*solus Christus*), according to Scripture alone (*sola Scriptura*), to the glory of God alone (*soli Deo gloria*). A God who begins and abandons would not be faithful. Our God finishes.",
+     "There is a word underneath this worth carrying today. The Greek verb for \"will bring it to completion\" is *epitelesei*, from *epiteleō* — to bring something all the way to its intended end, to finish it fully and completely. Paul did not choose a word for \"will keep trying\" or \"will do His best.\" He chose a word of completion. What God starts, He carries through to the *telos*, the finished goal — the day of Jesus Christ itself.",
+     "The church has held this comfort with both hands. At the Synod of Dort (1618–1619), the Reformed churches confessed the perseverance of the saints: true believers can fall into serious sin and for a time lose the sense of God's favor, but God does not utterly forsake His own — He preserves them by His Spirit so that they are finally kept. John Calvin put the root of it simply: our perseverance rests not on our own strength, but on Christ's intercession and the Father's unchanging love. The saints persevere because God preserves.",
+     "So walk today as one who is being kept. Your job is not to manufacture a grip strong enough for heaven. Your job is to trust the hand that already holds you, to return when you wander, and to keep walking — knowing the finish does not rest on your faithfulness, but on His.",
+     "**Put off / put on.** *Put off* the old self's anxious self-keeping — \"to put off your old self, which belongs to your former manner of life and is corrupt through deceitful desires\" (Ephesians 4:22, ESV) — including fear-driven striving and the cold speech of a heart that believes it is one failure away from being dropped (Colossians 3:8-10). *Put on* the new self (Ephesians 4:24): confidence in God's preserving grace, steady obedience without panic, and kind, patient speech toward others who are also still in the middle of the work God is finishing in them.",
+     "**Prayer:** Father, thank You that You finish what You start. Forgive me for trusting my own hold on You more than Your hold on me. Keep me today by Your Spirit, bring me back quickly when I wander, and carry the good work in me all the way to the day of Jesus Christ. In Jesus' name, Amen.",
+     "*Meeting others where they are in the Name of Jesus*",
+     "*Christ Proclaimed. Jesus is Lord.*"
+    ],
+    "reflect": [
+     {
+      "q": "For reflection today",
+      "a": "Where are you measuring your standing with God by the strength of your grip on Him, instead of resting in His grip on you — and what would change today if you believed He will finish what He started?"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "slot": "morning",
+    "title": "He Also Glorified",
+    "ref": "Romans 8:30",
+    "verse": "And those whom he predestined he also called, and those whom he called he also justified, and those whom he justified he also glorified.",
+    "body": [
+     "Paul writes Romans 8 to believers who are suffering now and groaning now — \"the sufferings of this present time\" (Romans 8:18, ESV) are real, and creation itself groans with them. Then, near the end of the chapter, he lays out a chain with no weak link in it: predestined, called, justified, glorified. Every verb has the same subject — God — and every link holds the same people. Those He justified, He also glorified. Not some of them. Not most of them. Those.",
+     "Here is the bad news first. By ourselves, we break every chain we touch. We break our promises to God, our promises to other people, and our promises to ourselves before the day is out. Our bodies break down, our minds wander, and death still waits at the end of every life lived in this fallen world. The law tells the truth about us: left in our own hands, the story does not end in glory. It ends in dust. If the last link depended on us, there would be no last link at all.",
+     "The good news is that the last link does not depend on us. Listen to Paul's grammar, because the grammar preaches: \"those whom he justified he also *glorified*\" — past tense, *edoxasen*, from the Greek *doxazō*, to honor, to clothe with splendor and glory. Paul does not write \"will glorify,\" as if it were still in doubt. Writing of a future day, he speaks of it as already accomplished, because in God's purpose it is that certain. The same God who began the chain before the foundation of the world will not drop a single soul between justification and glory. This is grace alone (*sola gratia*), through faith alone (*sola fide*), in Christ alone (*solus Christus*), according to Scripture alone (*sola Scriptura*), to the glory of God alone (*soli Deo gloria*) — and it is Christ's own glory believers will share, for He prayed \"that they may be with me where I am, to see my glory\" (John 17:24, ESV).",
+     "The church has confessed this hope plainly. The Westminster Shorter Catechism, Question 38, asks what benefits believers receive from Christ at the resurrection, and answers that they are \"raised up in glory\" and \"made perfectly blessed in the full enjoying of God to all eternity.\" John Calvin taught the same certainty from this very text: Paul counts glorification among things already done because God's eternal purpose cannot fail — what He has decreed, He will bring to pass, and no suffering in between can break His chain.",
+     "So walk today in the middle of the story without mistaking the middle for the end. Groaning is real, and Paul never pretends otherwise — but groaning is not the last word over anyone who is in Christ. The last word is glory, and God Himself has already spoken it.",
+     "**Put off / put on.** *Put off* the old self — \"to put off your old self, which belongs to your former manner of life and is corrupt through deceitful desires\" (Ephesians 4:22, ESV) — including hopeless speech about yourself and others, as if suffering and death get the final say (Colossians 3:8-10). *Put on* the new self (Ephesians 4:24): hope that endures in hardship, patience with fellow believers who are still groaning as you are, and words that point people past the present suffering to the glory that is coming.",
+     "**Prayer:** Father, thank You that Your chain does not break. Forgive me for living as if my glory depended on my strength. Teach me to groan honestly and hope stubbornly at the same time, trusting that You who called and justified me in Christ will also glorify me, to Your glory alone. In Jesus' name, Amen.",
+     "*Meeting others where they are in the Name of Jesus*",
+     "*Christ Proclaimed. Jesus is Lord.*"
+    ],
+    "reflect": [
+     {
+      "q": "For reflection today",
+      "a": "Where are you reading your present suffering as if it were the end of your story — and what changes today if you believe God has already spoken \"glorified\" over everyone He has justified, including you?"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "slot": "evening",
+    "title": "Lie Down in Peace",
+    "ref": "Psalm 4:8",
+    "verse": "In peace I will both lie down and sleep; for you alone, O LORD, make me dwell in safety.",
+    "body": [
+     "David did not write this psalm from a quiet life. Psalm 4 opens with men turning his honor into shame and telling lies about him, and David is praying with trouble close enough to touch. Yet the psalm does not end with David still standing guard. It ends with him lying down. \"In peace I will both lie down and sleep; for you alone, O LORD, make me dwell in safety.\"",
+     "Hear the bad news first, because the night has a way of preaching it to us anyway. When the house goes quiet, our guard drops and our thoughts do not. We replay what we said, rehearse what is coming, and reach for a safety we cannot make for ourselves. The truth is, sleeping is the most helpless thing we do — eight hours in which we protect nothing, fix nothing, and watch over nothing, not even ourselves. Left to ourselves, we are not safe, and all our worrying through the night has never once stood guard over anybody. Anxiety is just the old self trying to do God's job on the night shift.",
+     "The good news is that safety was never our job. Notice where David puts it: \"for you *alone*, O LORD, make me dwell in safety.\" David's enemies had not gone away when he lay down. What had changed is who was watching. The Hebrew word for safety here is *betach* — a settled security, the confidence of someone who is held rather than someone who is holding on. David could close his eyes because God's were open. He had learned it before, in a worse night than this: \"I lay down and slept; I woke again, for the LORD sustained me\" (Psalm 3:5). And the same Lord still gives what we could never earn by staying awake: \"he gives to his beloved sleep\" (Psalm 127:2). Sleep is a gift, and it is a confession — God runs the world through the night, and we do not.",
+     "Rest tonight in the greater David, who slept in the back of a boat in the middle of a storm because He trusted His Father completely — and who has since faced the only danger that could truly destroy us. Sin and death were the real threat, and Christ has borne them. If God has handled that, He can handle this night.",
+     "**Prayer:** Father, You alone make me dwell in safety. Forgive me for trying to keep watch over what only You can guard. Quiet my heart with David's confidence, hold what I cannot hold, and let me sleep as Your beloved — kept, not keeping. In Jesus' name, Amen.",
+     "*Meeting others where they are in the Name of Jesus*",
+     "*Christ Proclaimed. Jesus is Lord.*"
+    ],
+    "reflect": [
+     {
+      "q": "For reflection tonight",
+      "a": "What are you still standing guard over as you lie down — and what would it mean to hand that watch to the Lord who alone makes you dwell in safety?"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "slot": "morning",
+    "title": "Satisfied in the Morning",
+    "ref": "Psalm 90:14",
+    "verse": "Satisfy us in the morning with your steadfast love, that we may rejoice and be glad all our days.",
+    "body": [
+     "Psalm 90 is the oldest psalm we have — a prayer of Moses, the man of God, prayed in the wilderness while a whole generation was dying off around him. Moses knew what a short life feels like from the inside. \"The years of our life are seventy, or even by reason of strength eighty; yet their span is but toil and trouble; they are soon gone, and we fly away\" (Psalm 90:10). This is not a young man's guess about life. This is an old man who buried his contemporaries in the sand, telling the truth.",
+     "So hear the bad news the way Moses preached it. Our days are few, and we are hungry. We wake up reaching — for the phone, for the news, for the next worry, for one more thing that might finally fill us — and by nightfall we are still empty and the days are shorter. Left to ourselves we spend a brief life chasing satisfaction in work that rusts, in people who cannot carry that weight, and in appetites that grow by being fed. The law in Moses' prayer is honest: \"we are brought to an end by your anger\" (Psalm 90:7), and a sinner's life, measured on its own, is toil and trouble and then gone — like grass that sprouts in the morning and by evening is dry and withered (Psalm 90:5–6).",
+     "Now notice what Moses does *not* pray. He does not ask God to make the days longer. He asks God to make the days *full*: \"Satisfy us in the morning with your steadfast love.\" The word underneath is *chesed* — God's covenant love, His loyal, never-letting-go kindness toward His own people, the love He swore to keep for a thousand generations. Moses is asking to be filled first thing, before the day makes its claims, with the one thing that can actually fill a person: not longer life, but loved life. And this satisfaction is not a wage for the deserving. It is the prayer of a man who knew his people's sin up close, asking for grace before breakfast. In Christ that prayer is answered in full, because the steadfast love Moses begged for is the very love that was poured out at the cross and that now rests on everyone who is in Jesus. God does not satisfy us with things and leave us hungry for Him. He satisfies us with Himself.",
+     "The church has leaned on this psalm ever since. Isaac Watts turned it into \"O God, Our Help in Ages Past,\" and believers have sung it at gravesides and new years for three hundred years — because Moses' order is the only one that works: satisfied in the morning, \"that we may rejoice and be glad *all our days*.\" Gladness all day is downstream of satisfaction first. We have it backwards when we run all day trying to earn a gladness we could have received on our knees before the day began.",
+     "So begin today the way Moses prayed. Before the work, before the worry, before the reaching — be satisfied. I am not held up by my grip on God. I am held by His grip on me, and His grip is *chesed*: it does not loosen, it does not expire, and it is new toward me this morning.",
+     "**Put off / put on.** *Put off* the old self's morning scramble — the reaching for everything except God to fill the day's hunger, and the grumbling arithmetic that counts everybody else's portion against yours. *Put on* the new self: first words given to God before the world's, a heart taught to number its days (Psalm 90:12), and gladness that is received as a gift instead of chased as a wage.",
+     "**Prayer:** Father, satisfy me this morning with Your steadfast love. My days are few and I have wasted too many of them hungry for what cannot fill me. Teach me to number my days, fill me with Your *chesed* before the day begins, and let Your gladness carry me through all of it — to Your glory alone. In Jesus' name, Amen.",
+     "*Meeting others where they are in the Name of Jesus*",
+     "*Christ Proclaimed. Jesus is Lord.*"
+    ],
+    "reflect": [
+     {
+      "q": "For reflection today",
+      "a": "What do you reach for first in the morning to satisfy you — and what would change today if you let God's steadfast love do that work before anything else gets a chance?"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "slot": "evening",
+    "title": "Kept in Perfect Peace",
+    "ref": "Isaiah 26:3",
+    "verse": "You keep him in perfect peace whose mind is stayed on you, because he trusts in you.",
+    "body": [
+     "Isaiah 26 is a song, and it was written for people who would have to sing it before they could see it. Judah sang of a strong city and an everlasting Rock while trouble was still on the horizon and deliverance had not yet arrived. That is usually when God's people need a song most — not after the storm, but in the night before it breaks.",
+     "Hear the bad news first, plainly, because most of us live it nightly. A mind left to itself does not stay anywhere good. It wanders — to the bill, to the diagnosis, to the child, to the thing we said and cannot unsay — and every lap around the worry winds us tighter. We try to think our way into peace, as if peace were a conclusion we could reach if we just rehearsed the fears carefully enough. It never works. Peace manufactured by our own minds has to be remanufactured every night, and by 2 a.m. the factory is closed. Left to ourselves we are keepers of nothing, not even our own hearts.",
+     "The good news is in the grammar, so listen to who does the keeping: \"*You* keep him in perfect peace.\" The keeping is God's verb, not ours. In the Hebrew it is *shalom shalom* — peace, peace, the word doubled the way Scripture doubles a thing to say it is complete and certain. And the mind that is kept is the mind \"stayed\" on God — *samukh*, leaned hard against something, propped up by a weight outside itself. We do not balance ourselves into this peace. We lean, and God keeps. That is why the very next verse is not advice but an anchor: \"Trust in the LORD forever, for the LORD GOD is an everlasting rock\" (Isaiah 26:4). Rocks do not move in the night, and neither does He.",
+     "This is the peace Jesus handed to His own on the night before the cross: \"Peace I leave with you; my peace I give to you. Not as the world gives do I give to you. Let not your hearts be troubled, neither let them be afraid\" (John 14:27). He did not say He would show us how to build peace. He said He gives it — His own peace, the peace of the Son who trusted the Father through the darkest night in history and came out the other side alive. Paul heard the same promise and put a guard in it: the peace of God \"will guard your hearts and your minds in Christ Jesus\" (Philippians 4:7). God's peace stands watch tonight so that you don't have to.",
+     "**Prayer:** Father, keep me in Your perfect peace. My mind wanders and my own keeping fails, but Your keeping does not. Stay my heart on You tonight, guard what I cannot guard, and let me rest as one who is kept by an everlasting Rock. In Jesus' name, Amen.",
+     "*Meeting others where they are in the Name of Jesus*",
+     "*Christ Proclaimed. Jesus is Lord.*"
+    ],
+    "reflect": [
+     {
+      "q": "For reflection tonight",
+      "a": "Where has your mind been wandering as the day ends — and what would it look like to lean it, on purpose, against the everlasting Rock before you sleep?"
      }
     ]
    }
