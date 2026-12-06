@@ -1,5 +1,5 @@
 {
- "version": 16,
+ "version": 17,
  "plans": {
   "p30": {
    "title": "30 Days With Jesus",
@@ -6675,6 +6675,294 @@
     {
      "ref": "Isaiah 11:2",
      "text": "And the Spirit of the LORD shall rest upon him, the Spirit of wisdom and understanding, the Spirit of counsel and might, the Spirit of knowledge and the fear of the LORD."
+    }
+   ]
+  },
+  {
+   "id": "holiness-of-god",
+   "topic": "God",
+   "q": "What does it mean that God is holy?",
+   "a": "It means He is set apart — there is nobody and nothing like Him, and there never will be. The Hebrew word is qadosh (H6918): sacred, set apart, in a class entirely His own. The Greek word is hagios (G40), and it runs through the New Testament 233 times. Here is how you know holiness stands at the center of who God is: it is the only attribute of His that Scripture ever raises to the third power. The Bible never says God is \"love, love, love\" or \"just, just, just.\" But around His throne the seraphim cry, \"Holy, holy, holy is the LORD of hosts; the whole earth is full of his glory!\" (Isaiah 6:3). And the first thing that holiness did to the prophet who saw it was undo him: \"Woe is me! For I am lost; for I am a man of unclean lips... for my eyes have seen the King, the LORD of hosts!\" (Isaiah 6:5). That is not cruelty — that is honesty. Measured against Him, every one of us comes apart. But holiness is also purity without a shadow: \"God is light, and in him is no darkness at all\" (1 John 1:5). His love is a holy love, His mercy is a holy mercy, His wrath is a holy wrath — holiness is the light all the other attributes shine in. And the wonder is this: the Holy One does not stay far off. He commands, \"You shall be holy, for I am holy\" (1 Peter 1:16) — and then in Christ He gives what He commands, cleansing sinners by blood and making them His own. I walked through all of it in a full teaching on the blog, \"Holy, Holy, Holy — The Holiness of God\": https://thehopeconnectionministry.github.io/teachings/holiness-of-god.html",
+   "scriptures": [
+    {
+     "ref": "Isaiah 6:3",
+     "text": "And one called to another and said: \"Holy, holy, holy is the LORD of hosts; the whole earth is full of his glory!\""
+    },
+    {
+     "ref": "Isaiah 6:5",
+     "text": "And I said: \"Woe is me! For I am lost; for I am a man of unclean lips, and I dwell in the midst of a people of unclean lips; for my eyes have seen the King, the LORD of hosts!\""
+    },
+    {
+     "ref": "1 John 1:5",
+     "text": "This is the message we have heard from him and proclaim to you, that God is light, and in him is no darkness at all."
+    },
+    {
+     "ref": "1 Peter 1:16",
+     "text": "since it is written, \"You shall be holy, for I am holy.\""
+    }
+   ]
+  },
+  {
+   "id": "promises-of-god",
+   "topic": "trust",
+   "q": "What has God promised us — and can I trust His promises?",
+   "a": "You can trust them, because a promise is only as good as the One who made it — and this One has never broken one yet. Solomon said it at the temple dedication: \"Not one word has failed of all his good promise\" (1 Kings 8:56). And Paul tells us where every promise lands: \"For all the promises of God find their Yes in him\" (2 Corinthians 1:20). In Christ, God has already said Yes. So here is what He has promised, gathered by need. His presence: \"I will never leave you nor forsake you\" (Hebrews 13:5), and \"fear not, for I am with you... I will strengthen you, I will help you\" (Isaiah 41:10). His strength: \"they who wait for the LORD shall renew their strength; they shall mount up with wings like eagles\" (Isaiah 40:31). His peace: \"the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus\" (Philippians 4:7). His provision: \"my God will supply every need of yours according to his riches in glory in Christ Jesus\" (Philippians 4:19). His forgiveness: \"If we confess our sins, he is faithful and just to forgive us our sins and to cleanse us from all unrighteousness\" (1 John 1:9). His grip: \"There is therefore now no condemnation for those who are in Christ Jesus\" (Romans 8:1), and nothing in all creation \"will be able to separate us from the love of God in Christ Jesus our Lord\" (Romans 8:39). His way through: \"God is faithful, and he will not let you be tempted beyond your ability\" (1 Corinthians 10:13), and \"for those who love God all things work together for good\" (Romans 8:28). And His finish: \"I will come again and will take you to myself\" (John 14:3), to the place where \"He will wipe away every tear from their eyes, and death shall be no more\" (Revelation 21:4). Friend, you are not holding onto the promises tonight — through Christ, they are holding onto you. I gathered every one of them by need in a full teaching on the blog, \"The Promises of God\": https://thehopeconnectionministry.github.io/teachings/the-promises-of-god.html",
+   "scriptures": [
+    {
+     "ref": "2 Corinthians 1:20",
+     "text": "For all the promises of God find their Yes in him. That is why it is through him that we utter our Amen to God for his glory."
+    },
+    {
+     "ref": "1 Kings 8:56",
+     "text": "Blessed be the LORD who has given rest to his people Israel, according to all that he promised. Not one word has failed of all his good promise, which he spoke by Moses his servant."
+    },
+    {
+     "ref": "Hebrews 13:5",
+     "text": "Keep your life free from love of money, and be content with what you have, for he has said, \"I will never leave you nor forsake you.\""
+    },
+    {
+     "ref": "Isaiah 41:10",
+     "text": "fear not, for I am with you; be not dismayed, for I am your God; I will strengthen you, I will help you, I will uphold you with my righteous right hand."
+    },
+    {
+     "ref": "Isaiah 40:31",
+     "text": "but they who wait for the LORD shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint."
+    },
+    {
+     "ref": "Philippians 4:7",
+     "text": "And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus."
+    },
+    {
+     "ref": "Philippians 4:19",
+     "text": "And my God will supply every need of yours according to his riches in glory in Christ Jesus."
+    },
+    {
+     "ref": "1 John 1:9",
+     "text": "If we confess our sins, he is faithful and just to forgive us our sins and to cleanse us from all unrighteousness."
+    },
+    {
+     "ref": "Romans 8:1",
+     "text": "There is therefore now no condemnation for those who are in Christ Jesus."
+    },
+    {
+     "ref": "Romans 8:38–39",
+     "text": "For I am sure that neither death nor life, nor angels nor rulers, nor things present nor things to come, nor powers, nor height nor depth, nor anything else in all creation, will be able to separate us from the love of God in Christ Jesus our Lord."
+    },
+    {
+     "ref": "1 Corinthians 10:13",
+     "text": "No temptation has overtaken you that is not common to man. God is faithful, and he will not let you be tempted beyond your ability, but with the temptation he will also provide the way of escape, that you may be able to endure it."
+    },
+    {
+     "ref": "Romans 8:28",
+     "text": "And we know that for those who love God all things work together for good, for those who are called according to his purpose."
+    },
+    {
+     "ref": "John 14:3",
+     "text": "And if I go and prepare a place for you, I will come again and will take you to myself, that where I am you may be also."
+    },
+    {
+     "ref": "Revelation 21:4",
+     "text": "He will wipe away every tear from their eyes, and death shall be no more, neither shall there be mourning, nor crying, nor pain anymore, for the former things have passed away."
+    }
+   ]
+  },
+  {
+   "id": "knowing-god-personally",
+   "topic": "God",
+   "q": "How can I really know God?",
+   "a": "Start here: knowing God is not an elective for advanced Christians — Jesus says it is eternal life itself. \"And this is eternal life, that they know you, the only true God, and Jesus Christ whom you have sent\" (John 17:3). Not know about you — know you. And God Himself tells us it is the one thing worth boasting in: \"let him who boasts boast in this, that he understands and knows me, that I am the LORD who practices steadfast love, justice, and righteousness in the earth. For in these things I delight, declares the LORD\" (Jeremiah 9:24). So how? The same way you come to know anyone: by listening to Him and spending time in His presence — except this Person has written down what He is like and sent His Spirit to live in the student. Read His self-introduction in Exodus 34:6–7, where He proclaims His own name. Sit under the names He earned in other people's trouble — Provider, Healer, Shepherd, the LORD who is there. Come to Him in Jesus, who is God with a face: \"whoever has seen me has seen the Father\" (John 14:9). Pray honestly, the way you would talk to a Father who already knows. And keep at it the way Paul did, a man who had walked with God for decades and still prayed \"that I may know him and the power of his resurrection\" (Philippians 3:10). Knowing God is not a summit you reach; it is a road you walk, and He walks it with you. I gathered His names, His attributes, and His own words about Himself in a full teaching on the blog, \"Knowing God — What He Says About Himself\": https://thehopeconnectionministry.github.io/teachings/knowing-god.html",
+   "scriptures": [
+    {
+     "ref": "John 17:3",
+     "text": "And this is eternal life, that they know you, the only true God, and Jesus Christ whom you have sent."
+    },
+    {
+     "ref": "Jeremiah 9:23–24",
+     "text": "Thus says the LORD: \"Let not the wise man boast in his wisdom, let not the mighty man boast in his might, let not the rich man boast in his riches, but let him who boasts boast in this, that he understands and knows me, that I am the LORD who practices steadfast love, justice, and righteousness in the earth. For in these things I delight, declares the LORD.\""
+    },
+    {
+     "ref": "Philippians 3:10",
+     "text": "that I may know him and the power of his resurrection, and may share his sufferings, becoming like him in his death,"
+    }
+   ]
+  },
+  {
+   "id": "disciplined-walk",
+   "topic": "daily life",
+   "q": "How do I build a disciplined life of prayer and Bible study?",
+   "a": "The way you train for anything: small, daily, and on purpose. Paul puts it in the language of the gym: \"train yourself for godliness; for while bodily training is of some value, godliness is of value in every way\" (1 Timothy 4:7–8). Nobody drifts into godliness, and nobody crams for it either. Here is the shape of the walk I live by. In the morning, start with God, not the phone: the day's devotional, the week's memory verse said out loud, then prayer in four plain parts — praise Him for who He is, confess what's there, thank Him, then ask — and time in the Word with a simple pattern: remember, read, study, pray. At midday, take one pause: re-read the morning verse and pray one short prayer — two minutes that stir the coal back into the fire. In the evening, close the day with Him: look back, name where you saw Him and where you drifted, and confess it the same day, because \"whoever conceals his transgressions will not prosper, but he who confesses and forsakes them will obtain mercy\" (Proverbs 28:13). And hear this, because it will keep you on the road: rest is obedience too — \"It is in vain that you rise up early and go late to rest... for he gives to his beloved sleep\" (Psalm 127:2). So the rule over the whole plan is the no-guilt rule: miss a day, owe nothing, pick up tomorrow. Discipline isn't earning anything. It's tending a fire Someone else lit — and you're held by His grip, not yours.",
+   "scriptures": [
+    {
+     "ref": "1 Timothy 4:7–8",
+     "text": "Have nothing to do with irreverent, silly myths. Rather train yourself for godliness; for while bodily training is of some value, godliness is of value in every way, as it holds promise for the present life and also for the life to come."
+    },
+    {
+     "ref": "Proverbs 28:13",
+     "text": "Whoever conceals his transgressions will not prosper, but he who confesses and forsakes them will obtain mercy."
+    },
+    {
+     "ref": "Psalm 127:2",
+     "text": "It is in vain that you rise up early and go late to rest, eating the bread of anxious toil; for he gives to his beloved sleep."
+    }
+   ]
+  },
+  {
+   "id": "god-of-comfort",
+   "topic": "suffering",
+   "q": "Where is God when I'm hurting?",
+   "a": "Closer than He has ever felt. Friend, hurting has a way of convincing us that distance is what we're feeling — that if God were near, it wouldn't hurt like this. Scripture says the opposite: \"The LORD is near to the brokenhearted and saves the crushed in spirit\" (Psalm 34:18). Near — not watching from a distance, not waiting for you to pull yourself together first. Paul opens a whole letter by blessing \"the God and Father of our Lord Jesus Christ, the Father of mercies and God of all comfort, who comforts us in all our affliction\" (2 Corinthians 1:3–4). Notice the names: Father of mercies. God of ALL comfort — and all means all: every kind, every hour, every affliction, not just the respectable ones. And He doesn't only comfort; He sends: the comfort you receive in your dark season becomes the comfort you carry to somebody else in theirs. Nothing you are walking through is wasted in His hands. So where is God when you're hurting? He is where He promised to be: \"fear not, for I am with you; be not dismayed, for I am your God; I will strengthen you, I will help you, I will uphold you with my righteous right hand\" (Isaiah 41:10). You may not feel Him tonight. Feelings are weather. His nearness is climate — it doesn't move when yours do.",
+   "scriptures": [
+    {
+     "ref": "2 Corinthians 1:3–4",
+     "text": "Blessed be the God and Father of our Lord Jesus Christ, the Father of mercies and God of all comfort, who comforts us in all our affliction, so that we may be able to comfort those who are in any affliction, with the comfort with which we ourselves are comforted by God."
+    },
+    {
+     "ref": "Psalm 34:18",
+     "text": "The LORD is near to the brokenhearted and saves the crushed in spirit."
+    },
+    {
+     "ref": "Isaiah 41:10",
+     "text": "fear not, for I am with you; be not dismayed, for I am your God; I will strengthen you, I will help you, I will uphold you with my righteous right hand."
+    }
+   ]
+  },
+  {
+   "id": "suicide-hope",
+   "topic": "suffering",
+   "q": "I don't want to live anymore. What does God say to me?",
+   "a": "First, hear this from somebody who understands more of that darkness than you might think: God is not angry at you for feeling this way, and He is not going anywhere. One of the greatest prophets in the Bible sat down under a tree and prayed to die: \"It is enough; now, O LORD, take away my life\" (1 Kings 19:4). That was Elijah — the man who had just called down fire from heaven. And God's answer to that prayer was not a rebuke. He let him sleep. He fed him — twice, with food He sent. He spoke to him, not in the earthquake or the fire, but in a gentle whisper. And He gave him a next step and a friend to walk with. That is how God treats a man who wants to die: with food, rest, His voice, and a reason to get up. Friend, \"The LORD is near to the brokenhearted and saves the crushed in spirit\" (Psalm 34:18) — near to you, right now, in this. The voice telling you the world would be better without you is not His voice. \"The thief comes only to steal and kill and destroy. I came that they may have life and have it abundantly\" (John 10:10). Jesus came to give life — yours included. And nothing about this night can cut you off from Him: nothing \"in all creation will be able to separate us from the love of God in Christ Jesus our Lord\" (Romans 8:38–39). I know something of this from the inside. In my addiction years, I tried to end my life — but God had different plans. I'm still here because He wasn't finished, and He is not finished with you either. So please, do two things today: tell someone — a friend, a pastor, anybody who will sit with you — and if you are in the United States, call or text 988 right now, the Suicide and Crisis Lifeline. Reaching for help is not a lack of faith. Elijah's help came through food, rest, and God's voice, and God still uses people. Stay. There is life on the other side of this night, and He is holding it for you.",
+   "scriptures": [
+    {
+     "ref": "1 Kings 19:4",
+     "text": "But he himself went a day's journey into the wilderness and came and sat down under a broom tree. And he asked that he might die, saying, \"It is enough; now, O LORD, take away my life, for I am no better than my fathers.\""
+    },
+    {
+     "ref": "Psalm 34:18",
+     "text": "The LORD is near to the brokenhearted and saves the crushed in spirit."
+    },
+    {
+     "ref": "John 10:10",
+     "text": "The thief comes only to steal and kill and destroy. I came that they may have life and have it abundantly."
+    },
+    {
+     "ref": "Romans 8:38–39",
+     "text": "For I am sure that neither death nor life, nor angels nor rulers, nor things present nor things to come, nor powers, nor height nor depth, nor anything else in all creation, will be able to separate us from the love of God in Christ Jesus our Lord."
+    }
+   ]
+  },
+  {
+   "id": "addiction-freedom",
+   "topic": "addiction",
+   "q": "Can God free me from addiction?",
+   "a": "Yes — and I don't say that from a textbook. Jesus put it as plainly as it can be put: \"So if the Son sets you free, you will be free indeed\" (John 8:36). Not managed. Not improved. Free indeed. Paul says the same thing as a standing order: \"For freedom Christ has set us free; stand firm therefore, and do not submit again to a yoke of slavery\" (Galatians 5:1). Addiction is a yoke of slavery — it promises relief and delivers chains — and Christ did not set you free so you could visit the old cell on weekends. Here is the ground you stand on: \"For sin will have no dominion over you, since you are not under law but under grace\" (Romans 6:14). Dominion means it doesn't get the final say anymore. That doesn't mean the fight ends in a day — freedom is a Person before it's a process, and the process is walked out one honest day at a time: confession instead of hiding, God's people instead of isolation, the Word instead of the old noise, and help received without shame. I know the other side of this from the inside — I spent over thirty years chained to what was killing me, and the God who had different plans for my life is the same God offering you yours. You were not freed to be almost free. Stand firm. Freedom is not a rumor; it's a promise with His name on it.",
+   "scriptures": [
+    {
+     "ref": "John 8:36",
+     "text": "So if the Son sets you free, you will be free indeed."
+    },
+    {
+     "ref": "Galatians 5:1",
+     "text": "For freedom Christ has set us free; stand firm therefore, and do not submit again to a yoke of slavery."
+    },
+    {
+     "ref": "Romans 6:14",
+     "text": "For sin will have no dominion over you, since you are not under law but under grace."
+    }
+   ]
+  },
+  {
+   "id": "loneliness",
+   "topic": "daily life",
+   "q": "What does God say when I feel alone?",
+   "a": "He says you are feeling something real — and that it isn't the whole truth. Loneliness is one of the heaviest things a person can carry, and God never once mocks it in His Word. David prayed it out loud: \"Turn to me and be gracious to me, for I am lonely and afflicted\" (Psalm 25:16). If the king after God's own heart could say that to God, so can you. But hear what stands underneath the feeling. Before Israel crossed into everything scary and new, God said: \"It is the LORD who goes before you. He will be with you; he will not leave you or forsake you. Do not fear or be dismayed\" (Deuteronomy 31:8). Goes before you — He's already in the room you're dreading. Will be with you — present tense, not someday. Will not leave you — not when it's hard, not when you're not much fun to be around, not ever. And Jesus closed His time on earth with the same promise, spoken to people He was about to send into a hostile world: \"And behold, I am with you always, to the end of the age\" (Matthew 28:20). Always means the quiet apartment counts. The empty chair counts. The 2 a.m. counts. You may be by yourself tonight, friend, but if you are in Christ, you are never alone — and the God who is with you is also the God who puts people in your path, so let His people in when He sends them.",
+   "scriptures": [
+    {
+     "ref": "Deuteronomy 31:8",
+     "text": "It is the LORD who goes before you. He will be with you; he will not leave you or forsake you. Do not fear or be dismayed."
+    },
+    {
+     "ref": "Psalm 25:16",
+     "text": "Turn to me and be gracious to me, for I am lonely and afflicted."
+    },
+    {
+     "ref": "Matthew 28:20",
+     "text": "teaching them to observe all that I have commanded you. And behold, I am with you always, to the end of the age."
+    }
+   ]
+  },
+  {
+   "id": "hope",
+   "topic": "trust",
+   "q": "Where can I find real hope?",
+   "a": "Not in circumstances — they change too fast to hold your weight. Real hope has an address: it lives in a Person. Paul calls Him \"the God of hope\" and prays, \"May the God of hope fill you with all joy and peace in believing, so that by the power of the Holy Spirit you may abound in hope\" (Romans 15:13). Notice where hope comes from: not from trying harder to feel hopeful, but from God filling — by His Spirit, through believing. And this hope is not the fragile kind that embarrasses you later. \"Hope does not put us to shame, because God's love has been poured into our hearts through the Holy Spirit who has been given to us\" (Romans 5:5). Wishful thinking can shame you; this hope can't, because it is anchored to what God has already done in Christ, not to what you hope He might do. That's why Hebrews pictures it the way it does: \"We have this as a sure and steadfast anchor of the soul, a hope that enters into the inner place behind the curtain\" (Hebrews 6:19). An anchor doesn't hold the ship by keeping the storm away. It holds because it's fixed to something on the other side that doesn't move. Friend, if your hope has been riding on outcomes, people, or your own strength, no wonder it keeps slipping. Throw it where it holds: on the God of hope Himself, who raised Jesus from the dead and has never once let go of anybody who was anchored to Him.",
+   "scriptures": [
+    {
+     "ref": "Romans 15:13",
+     "text": "May the God of hope fill you with all joy and peace in believing, so that by the power of the Holy Spirit you may abound in hope."
+    },
+    {
+     "ref": "Romans 5:5",
+     "text": "and hope does not put us to shame, because God's love has been poured into our hearts through the Holy Spirit who has been given to us."
+    },
+    {
+     "ref": "Hebrews 6:19",
+     "text": "We have this as a sure and steadfast anchor of the soul, a hope that enters into the inner place behind the curtain,"
+    }
+   ]
+  },
+  {
+   "id": "gods-peace",
+   "topic": "anxiety",
+   "q": "How can I have God's peace?",
+   "a": "God's peace is not found by emptying your mind — it's found by filling your prayers. Paul gives the exchange rate: \"do not be anxious about anything, but in everything by prayer and supplication with thanksgiving let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus\" (Philippians 4:6–7). Worry carried to God in prayer comes back as peace standing guard — a peace that doesn't even have to make sense, because it doesn't depend on the situation improving. It depends on who is holding it. And this peace is a gift with a Giver, not a mood you manufacture. On His last night with His disciples, Jesus said, \"Peace I leave with you; my peace I give to you. Not as the world gives do I give to you. Let not your hearts be troubled, neither let them be afraid\" (John 14:27). The world gives peace when everything is calm; Jesus gives peace in the middle of the storm, and then tells your heart it doesn't have to be troubled — as if peace were His to command. It is. Isaiah knew the secret centuries earlier: \"You keep him in perfect peace whose mind is stayed on you, because he trusts in you\" (Isaiah 26:3). Stayed — leaned, fixed, parked on God instead of on the problem. Friend, you don't need your circumstances to quiet down before you can have peace. You need your mind stayed on the One who is peace, and your worries carried to Him in prayer, one honest request at a time.",
+   "scriptures": [
+    {
+     "ref": "Philippians 4:6–7",
+     "text": "do not be anxious about anything, but in everything by prayer and supplication with thanksgiving let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus."
+    },
+    {
+     "ref": "John 14:27",
+     "text": "Peace I leave with you; my peace I give to you. Not as the world gives do I give to you. Let not your hearts be troubled, neither let them be afraid."
+    },
+    {
+     "ref": "Isaiah 26:3",
+     "text": "You keep him in perfect peace whose mind is stayed on you, because he trusts in you."
+    }
+   ]
+  },
+  {
+   "id": "joy-again",
+   "topic": "daily life",
+   "q": "Can I have joy again?",
+   "a": "Yes — and not the thin kind that depends on a good week. The joy God gives is not the reward for everything going right; it's a strength that carries you when it isn't. When God's people stood weeping over their sin at the rebuilt wall, Nehemiah told them, \"do not be grieved, for the joy of the LORD is your strength\" (Nehemiah 8:10). Joy as strength — fuel, not decoration. And Jesus says this joy is His own, handed over: \"These things I have spoken to you, that my joy may be in you, and that your joy may be full\" (John 15:11). He spoke those words on the night before the cross, which tells you joy in Christ was never about the absence of sorrow. It can live in the same heart, on the same night, as grief. David knew the rhythm of it: \"Weeping may tarry for the night, but joy comes with the morning\" (Psalm 30:5). Tarry is a guest word — weeping visits; it doesn't move in and take the deed. Morning is coming, and it isn't coming because you finally felt better. It's coming because the God who raises the dead keeps His appointments. Friend, if joy has been gone a long time, you don't have to go find it. Come back to the One whose joy it is, stay close to His words — that's where Jesus said His joy gets in — and let Him fill what sorrow emptied.",
+   "scriptures": [
+    {
+     "ref": "John 15:11",
+     "text": "These things I have spoken to you, that my joy may be in you, and that your joy may be full."
+    },
+    {
+     "ref": "Nehemiah 8:10",
+     "text": "Then he said to them, \"Go your way. Eat the fat and drink sweet wine and send portions to anyone who has nothing ready, for this day is holy to our Lord. And do not be grieved, for the joy of the LORD is your strength.\""
+    },
+    {
+     "ref": "Psalm 30:5",
+     "text": "For his anger is but for a moment, and his favor is for a lifetime. Weeping may tarry for the night, but joy comes with the morning."
+    }
+   ]
+  },
+  {
+   "id": "contentment",
+   "topic": "daily life",
+   "q": "How do I learn contentment?",
+   "a": "Learn is the right word — Paul uses it himself, twice in two verses, and he learned it in prison and in hunger, not in comfort: \"I have learned in whatever situation I am to be content. I know how to be brought low, and I know how to abound. In any and every circumstance, I have learned the secret of facing plenty and hunger, abundance and need. I can do all things through him who strengthens me\" (Philippians 4:11–13). Notice: contentment is a secret learned, not a feeling stumbled into — and the secret is not having enough. The secret is a Who: \"through him who strengthens me.\" Contentment doesn't come from getting your circumstances up to your hopes. It comes from Christ being enough in the middle of circumstances that haven't changed. That's why gratitude is its daily exercise: \"give thanks in all circumstances; for this is the will of God in Christ Jesus for you\" (1 Thessalonians 5:18). In all circumstances — not for the hard ones, but in them, because thanks turns your eyes from what you're missing to the Hand that hasn't missed you once. Start small and honest: name three gifts a day out loud to God, especially on the days the list feels short. Contentment grows the way the disciplined walk grows — one day of practice at a time, leaning on the strength of Somebody else.",
+   "scriptures": [
+    {
+     "ref": "Philippians 4:11–13",
+     "text": "Not that I am speaking of being in need, for I have learned in whatever situation I am to be content. I know how to be brought low, and I know how to abound. In any and every circumstance, I have learned the secret of facing plenty and hunger, abundance and need. I can do all things through him who strengthens me."
+    },
+    {
+     "ref": "1 Thessalonians 5:18",
+     "text": "give thanks in all circumstances; for this is the will of God in Christ Jesus for you."
     }
    ]
   }
