@@ -1,5 +1,5 @@
 {
- "version": 13,
+ "version": 14,
  "plans": {
   "p30": {
    "title": "30 Days With Jesus",
@@ -2274,6 +2274,36 @@
      {
       "q": "For reflection tonight",
       "a": "What trouble is your heart still holding tonight, and what would it mean to receive Christ's peace as an inheritance already yours instead of a feeling you have to manufacture?"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-07",
+    "slot": "morning",
+    "title": "Tend the Fire",
+    "ref": "Leviticus 6:13",
+    "verse": "Fire shall be kept burning on the altar continually; it shall not go out.",
+    "body": [
+     "Friend, nobody has to kill a fire. You just stop feeding it. Leave the embers alone — no wood, no stirring, no attention — and what's blazing tonight is cold ash by morning. That's how most of us drift from God. Not in one big fall. In the slow neglect of a flame nobody tended.",
+     "And drift comes through two doors. The first door is sloth — the fire never gets built because we never get started. Proverbs sends the sluggard to school under an insect: \"Go to the ant, O sluggard; consider her ways, and be wise. Without having any chief, officer, or ruler, she prepares her bread in summer and gathers her food in harvest\" (Proverbs 6:6–8). No boss, no applause, no perfect mood — she just does today's work today. James makes it plainer still: \"So whoever knows the right thing to do and fails to do it, for him it is sin\" (James 4:17). Delayed obedience is still disobedience, and every \"tomorrow\" is another day the wood stays stacked beside a cold altar.",
+     "The second door is quieter. The fire was lit — you know it was — but somewhere along the way the tending stopped. Days run on autopilot until you stop noticing God altogether. The noise never shuts off long enough to hear Him. The private life shrinks while the public one performs. Small compromises go unconfessed until guilt turns to numbness, and numbness kills hunger. You pull away from God's people right when you need them most, feeding on clips and quotes — a sugar rush, never a meal. Different habits, same result: embers, cooling.",
+     "Here's the good news, and don't miss it. Tending is your part, but keeping was never finally up to you. \"Not by might, nor by power, but by my Spirit, says the LORD of hosts\" (Zechariah 4:6). Jesus finished the work the Father gave Him — \"I glorified you on earth, having accomplished the work that you gave me to do\" (John 17:4) — and Jude says He \"is able to keep you from stumbling and to present you blameless before the presence of his glory with great joy\" (Jude 24). So stir the embers. Confess the thing. Do the work you've been putting off, as for the Lord (Colossians 3:23). And then rest tonight like a man whose fire is guarded by stronger hands than his own. I say it everywhere I go, because it's the truest thing I know: I am not held up by my grip on God. I am held by His grip on me.",
+     "**Prayer:** Lord, forgive me for the days I let the fire sit untended — for what I put off, and for what I let go cold. Rekindle in me a hunger that noise and numbness can't smother. Give me grace to do today's work today, and to rest tonight in Your grip, not mine. In Jesus' name, Amen.",
+     "*Meeting others where they are in the Name of Jesus*",
+     "*Christ Proclaimed. Jesus is Lord.*"
+    ],
+    "reflect": [
+     {
+      "q": "Is my drift one big failure, or something smaller?",
+      "a": "Usually smaller. Fire dies by neglect more often than by attack — the untended day, the delayed obedience (James 4:17). That's why the cure starts small too: one confession, one act of obedience, one quiet morning."
+     },
+     {
+      "q": "What if I've been putting off what God told me to do?",
+      "a": "Do it today, and do it as unto Him: \"Whatever you do, work heartily, as for the Lord, not for men\" (Colossians 3:23). And when the strength isn't there, ask — the willing and the working both come from God (Philippians 2:13)."
+     },
+     {
+      "q": "What if the fire feels all the way out?",
+      "a": "Then come rest before you come work. \"It is in vain that you rise up early and go late to rest, eating the bread of anxious toil; for he gives to his beloved sleep\" (Psalm 127:2). The God who kept you while you drifted can rekindle you. His grip never loosened."
      }
     ]
    }
@@ -6455,6 +6485,46 @@
     }
    ],
    "topic": "God"
+  },
+  {
+   "id": "laziness",
+   "topic": "daily life",
+   "q": "What does the Bible say about laziness and putting things off?",
+   "a": "Scripture calls it sloth, and it does not treat it as a harmless quirk. Proverbs sends the sluggard to school under an ant — no boss, no applause, no perfect mood; she just does today's work today. James raises the stakes: knowing the right thing to do and failing to do it is sin, so delayed obedience is still disobedience. And Colossians tells us where diligence gets its strength — we work heartily as for the Lord and not for men, because the One we finally serve is Christ. Hear the good news under it all: your standing with God never rested on your productivity. Jesus finished His work, so you do yours as a free man, not as a man trying to earn his place. I walked through it all in a full study on the blog, \"Kill the Sloth — Fifteen Biblical Ways to Stop Putting It Off\": https://thehopeconnectionministry.github.io/teachings/kill-the-sloth.html",
+   "scriptures": [
+    {
+     "ref": "Proverbs 6:6–8",
+     "text": "Go to the ant, O sluggard; consider her ways, and be wise. Without having any chief, officer, or ruler, she prepares her bread in summer and gathers her food in harvest."
+    },
+    {
+     "ref": "James 4:17",
+     "text": "So whoever knows the right thing to do and fails to do it, for him it is sin."
+    },
+    {
+     "ref": "Colossians 3:23",
+     "text": "Whatever you do, work heartily, as for the Lord, not for men,"
+    }
+   ]
+  },
+  {
+   "id": "spiritual-fire-cold",
+   "topic": "weariness",
+   "q": "Why does my spiritual fire feel cold, and how do I tend it?",
+   "a": "Most fires are not attacked; they are neglected. Nobody has to kill a fire — you just stop feeding it, and what blazed last month is cold ash now. God gave the old-covenant priests a standing order: the fire on the altar was to be kept burning continually; it was not to go out. Our part is the tending — confession instead of hiding, the Word instead of noise, prayer when nobody is watching, God's people instead of isolation, obedience today instead of tomorrow. But hear the good news: the keeping was never finally up to you. \"Not by might, nor by power, but by my Spirit, says the LORD of hosts.\" And Jude says Christ is able to keep you from stumbling. I say it everywhere I go, because it is the truest thing I know: I am not held up by my grip on God. I am held by His grip on me. I wrote the whole thing out in a study on the blog, \"Habits That Kill Your Spiritual Fire\": https://thehopeconnectionministry.github.io/teachings/habits-that-kill-your-spiritual-fire.html",
+   "scriptures": [
+    {
+     "ref": "Leviticus 6:13",
+     "text": "Fire shall be kept burning on the altar continually; it shall not go out."
+    },
+    {
+     "ref": "Zechariah 4:6",
+     "text": "Then he said to me, \"This is the word of the LORD to Zerubbabel: Not by might, nor by power, but by my Spirit, says the LORD of hosts.\""
+    },
+    {
+     "ref": "Jude 24",
+     "text": "Now to him who is able to keep you from stumbling and to present you blameless before the presence of his glory with great joy,"
+    }
+   ]
   }
  ],
  "verseMeanings": {},
