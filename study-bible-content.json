@@ -1,5 +1,5 @@
 {
- "version": 15,
+ "version": 16,
  "plans": {
   "p30": {
    "title": "30 Days With Jesus",
@@ -6603,6 +6603,78 @@
     {
      "ref": "John 1:42",
      "text": "He brought him to Jesus. Jesus looked at him and said, \"You are Simon the son of John. You shall be called Cephas\" (which means Peter)."
+    }
+   ]
+  },
+  {
+   "id": "attributes-of-god",
+   "topic": "God",
+   "q": "What is God like? What are His attributes?",
+   "a": "Friend, you don't have to guess what God is like — He told us Himself. When Moses asked to see His glory, God passed by and proclaimed His own name: \"The LORD, the LORD, a God merciful and gracious, slow to anger, and abounding in steadfast love and faithfulness, keeping steadfast love for thousands, forgiving iniquity and transgression and sin, but who will by no means clear the guilty\" (Exodus 34:6–7). That is God's own self-description, and the rest of the Bible keeps quoting it. Merciful — rachum (H7349), tender compassion, and it is always used of God. Gracious — channun (H2587), favor for people who can't earn it. Slow to anger — erek appayim (H750 + H639), literally \"long of nostrils\": His anger is a long time coming. Abounding in steadfast love — chesed (H2617), covenant love that will not quit, a word used about 245 times. Faithfulness — emet (H571), truth and reliability; it's the root our word \"amen\" comes from. Forgiving — nasa (H5375), to lift and carry away: He bears sin off His people. And just — He will by no means clear the guilty (naqah, H5352); mercy never cancels justice, which is why the two meet at the cross. Around that anchor stand the rest: He is holy — \"Holy, holy, holy is the LORD of hosts\" (Isaiah 6:3; qadosh, H6918). He is love itself — \"God is love\" (1 John 4:8; agapē, G26). And He does not change — \"For I the LORD do not change\" (Malachi 3:6). The God who introduced Himself to Moses is the God who knows your name today. I walked through all of it in a full teaching on the blog, \"Knowing God — What He Says About Himself\": https://thehopeconnectionministry.github.io/teachings/knowing-god.html",
+   "scriptures": [
+    {
+     "ref": "Exodus 34:6–7",
+     "text": "The LORD passed before him and proclaimed, \"The LORD, the LORD, a God merciful and gracious, slow to anger, and abounding in steadfast love and faithfulness, keeping steadfast love for thousands, forgiving iniquity and transgression and sin, but who will by no means clear the guilty, visiting the iniquity of the fathers on the children and the children's children, to the third and the fourth generation.\""
+    },
+    {
+     "ref": "Isaiah 6:3",
+     "text": "And one called to another and said: \"Holy, holy, holy is the LORD of hosts; the whole earth is full of his glory!\""
+    },
+    {
+     "ref": "1 John 4:8",
+     "text": "Anyone who does not love does not know God, because God is love."
+    },
+    {
+     "ref": "Malachi 3:6",
+     "text": "For I the LORD do not change; therefore you, O children of Jacob, are not consumed."
+    }
+   ]
+  },
+  {
+   "id": "i-am-statements",
+   "topic": "Jesus",
+   "q": "What did Jesus mean by His 'I AM' statements?",
+   "a": "When God met Moses at the burning bush, He gave His name: \"I AM WHO I AM... I AM has sent me to you\" (Exodus 3:14). In Greek that name is egō eimi — \"I am\" (G1473 + G1510). Jesus took that very name on His own lips. The sharpest use has no picture attached: \"Truly, truly, I say to you, before Abraham was, I am\" (John 8:58). Not \"I was\" — I am. The crowd reached for stones because they knew exactly what He was claiming. Then, seven times in John's Gospel, He filled the name out with a picture. He is the bread of life (John 6:35) — artos (G740), the daily bread for hungry souls, manna fulfilled. The light of the world (John 8:12) — phōs (G5457); whoever follows Him will not walk in darkness. The door of the sheep (John 10:9) — thyra (G2374); one way in, and He is standing open. The good shepherd (John 10:11) — poimēn (G4166), who lays down His life for the sheep; Psalm 23's Shepherd with a face. The resurrection and the life (John 11:25) — anastasis (G386); standing at a grave, He didn't say He could arrange one, He said He is one. The way, and the truth, and the life (John 14:6) — hodos (G3598), alētheia (G225), zōē (G2222); no one comes to the Father except through Him. And the true vine (John 15:1) — ampelos (G288); everyone grafted into Him lives off His life, not their own. Seven pictures, one claim: the God who introduced Himself at Sinai has come near in Jesus, and everything God said He was, Jesus is — to you. I walked through them all in a full teaching on the blog, \"Knowing God — What He Says About Himself\": https://thehopeconnectionministry.github.io/teachings/knowing-god.html",
+   "scriptures": [
+    {
+     "ref": "Exodus 3:14",
+     "text": "God said to Moses, \"I AM WHO I AM.\" And he said, \"Say this to the people of Israel: I AM has sent me to you.\""
+    },
+    {
+     "ref": "John 8:58",
+     "text": "Jesus said to them, \"Truly, truly, I say to you, before Abraham was, I am.\""
+    },
+    {
+     "ref": "John 6:35",
+     "text": "Jesus said to them, \"I am the bread of life; whoever comes to me shall not hunger, and whoever believes in me shall never thirst.\""
+    },
+    {
+     "ref": "John 11:25",
+     "text": "Jesus said to her, \"I am the resurrection and the life. Whoever believes in me, though he die, yet shall he live.\""
+    },
+    {
+     "ref": "John 14:6",
+     "text": "Jesus said to him, \"I am the way, and the truth, and the life. No one comes to the Father except through me.\""
+    }
+   ]
+  },
+  {
+   "id": "names-of-the-holy-spirit",
+   "topic": "the Spirit",
+   "q": "What are the names and titles of the Holy Spirit?",
+   "a": "Scripture never gives the Holy Spirit a formal personal name the way it names the Father and the Son — instead it gives Him titles, and every title tells you what He does in a believer's life. Jesus called Him the Helper — Paraklētos (G3875), the One called to your side to help: advocate, intercessor, comforter. The word is used only five times, all by John — four of the Spirit, and once of Jesus Himself as our Advocate with the Father (1 John 2:1), which is why Jesus promised \"another Helper\" (John 14:16): another of the same kind. He is the Spirit of truth (John 14:17; 15:26; 16:13), who guides into all truth and points always to Christ, never to Himself. He is the Spirit of adoption (Romans 8:15) — huiothesia (G5206), being placed as a son with full belonging; by Him we cry, \"Abba! Father!\" He is the Spirit of grace (Hebrews 10:29; see Zechariah 12:10, \"a spirit of grace and pleas for mercy\"). And long before Pentecost, Isaiah saw Him resting on the coming King in sevenfold fullness: \"the Spirit of wisdom and understanding, the Spirit of counsel and might, the Spirit of knowledge and the fear of the LORD\" (Isaiah 11:2) — wisdom (chokmah, H2451), understanding (binah, H998), counsel (etsah, H6098), might (gevurah, H1369), knowledge (da'at, H1847), and the fear of the LORD (yir'ah, H3374). The Spirit who rested on Jesus in fullness is the same Spirit given to every believer — knowing God is not a solo project; the Teacher lives in the student. I walked through His names in a full teaching on the blog, \"Knowing God — What He Says About Himself\": https://thehopeconnectionministry.github.io/teachings/knowing-god.html",
+   "scriptures": [
+    {
+     "ref": "John 14:16–17",
+     "text": "And I will ask the Father, and he will give you another Helper, to be with you forever, even the Spirit of truth, whom the world cannot receive, because it neither sees him nor knows him. You know him, for he dwells with you and will be in you."
+    },
+    {
+     "ref": "Romans 8:15",
+     "text": "For you did not receive the spirit of slavery to fall back into fear, but you have received the Spirit of adoption as sons, by whom we cry, \"Abba! Father!\""
+    },
+    {
+     "ref": "Isaiah 11:2",
+     "text": "And the Spirit of the LORD shall rest upon him, the Spirit of wisdom and understanding, the Spirit of counsel and might, the Spirit of knowledge and the fear of the LORD."
     }
    ]
   }
