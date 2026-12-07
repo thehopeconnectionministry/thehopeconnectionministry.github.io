@@ -1,5 +1,5 @@
 {
- "version": 19,
+ "version": 20,
  "plans": {
   "p30": {
    "title": "30 Days With Jesus",
@@ -4139,7 +4139,7 @@
    "id": "holy-spirit",
    "topic": "the Spirit",
    "q": "Who is the Holy Spirit, and what does He do in me?",
-   "a": "The Holy Spirit is God Himself, come to live in everyone who trusts Christ. He convicts us of sin, teaches us from the Word, comforts us in trouble, and grows Christ's character in us — love, joy, peace, and the rest of the fruit — from the inside out.",
+   "a": "The Holy Spirit is God Himself — the third Person of the Trinity, not a force and not a feeling. Peter told Ananias he had lied \"to the Holy Spirit,\" and then said plainly, \"You have not lied to man but to God\" (Acts 5:3–4). He is a Person: He teaches, He speaks, He can be grieved. Jesus promised Him by name: \"And I will ask the Father, and he will give you another Helper, to be with you forever, even the Spirit of truth... he dwells with you and will be in you\" (John 14:16–17). Here is His work. He convicts the world \"concerning sin and righteousness and judgment\" (John 16:8) — He is the one who shows a sinner his sin and his need of Christ. He gives new birth and washes us clean (Titus 3:5). He lives in every believer — your body is His temple (1 Corinthians 6:19). And He seals us as God's own: in Christ you \"were sealed with the promised Holy Spirit, who is the guarantee of our inheritance\" (Ephesians 1:13–14). From the inside out He grows Christ's character in us — love, joy, peace, and the rest of the fruit of the Spirit — and His whole ministry is to point us to Jesus, never to Himself. For more, see the answers here on the names of the Holy Spirit, being filled with the Spirit, and spiritual gifts. I taught through this in full on the blog, \"Doctrine of the Holy Spirit — Who the Spirit Is\": https://thehopeconnectionministry.github.io/teachings/doctrine-of-the-holy-spirit.html",
    "scriptures": [
     {
      "ref": "John 14:26",
@@ -4148,6 +4148,22 @@
     {
      "ref": "Galatians 5:22-23",
      "text": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control."
+    },
+    {
+     "ref": "John 14:16–17",
+     "text": "And I will ask the Father, and he will give you another Helper, to be with you forever, even the Spirit of truth, whom the world cannot receive, because it neither sees him nor knows him. You know him, for he dwells with you and will be in you."
+    },
+    {
+     "ref": "John 16:8",
+     "text": "And when he comes, he will convict the world concerning sin and righteousness and judgment:"
+    },
+    {
+     "ref": "Ephesians 1:13–14",
+     "text": "In him you also, when you heard the word of truth, the gospel of your salvation, and believed in him, were sealed with the promised Holy Spirit, who is the guarantee of our inheritance until we acquire possession of it, to the praise of his glory."
+    },
+    {
+     "ref": "Acts 5:3–4",
+     "text": "But Peter said, \"Ananias, why has Satan filled your heart to lie to the Holy Spirit and to keep back for yourself part of the proceeds of the land? While it remained unsold, did it not remain your own? And after it was sold, was it not at your disposal? Why is it that you have contrived this deed in your heart? You have not lied to man but to God.\""
     }
    ],
    "pointers": [
@@ -4164,8 +4180,23 @@
      "c": 5,
      "v": 22,
      "label": "Read Galatians 5"
+    },
+    {
+     "type": "read",
+     "b": "JHN",
+     "c": 16,
+     "v": 8,
+     "label": "Read John 16"
+    },
+    {
+     "type": "read",
+     "b": "EPH",
+     "c": 1,
+     "v": 13,
+     "label": "Read Ephesians 1"
     }
-   ]
+   ],
+   "keywords": "holy spirit helper comforter who is the spirit third person"
   },
   {
    "id": "share-faith",
@@ -4985,9 +5016,9 @@
    "topic": "assurance"
   },
   {
-   "a": "Jesus is God the Son, come in real flesh. He is not a good teacher only, not an angel, not a created being — He is the image of the invisible God, the One through whom everything was made. He lived the sinless life we could not live, died the death our sins deserved, and rose again bodily on the third day. He is the way, the truth, and the life — not one way among many, but the way. Everything in this faith stands or falls on who He is, and the Bible's answer is plain: He is Lord.",
+   "a": "Jesus is God the Son, come in real flesh. John opens his Gospel with it: \"In the beginning was the Word, and the Word was with God, and the Word was God\" (John 1:1) — and then: \"And the Word became flesh and dwelt among us\" (John 1:14). He is not a good teacher only, not an angel, not a created being. Paul says it as plainly as it can be said: \"For in him the whole fullness of deity dwells bodily\" (Colossians 2:9). Truly God, and truly man — born of a virgin, sinless in a life lived under the same pressures as ours, and obedient all the way down: He \"humbled himself by becoming obedient to the point of death, even death on a cross. Therefore God has highly exalted him and bestowed on him the name that is above every name\" (Philippians 2:8–9). He lived the life we could not live, died the death our sins deserved, rose bodily on the third day, ascended to the Father, and is coming again. He is the way, the truth, and the life — not one way among many, but the way. Everything in this faith stands or falls on who He is, and the Bible's answer is plain: He is Lord. For His names and titles, see the answer on the names of Jesus here in Ask, and His \"I AM\" statements. I taught through this in full on the blog, \"Doctrine of the Son — Who Jesus Is\": https://thehopeconnectionministry.github.io/teachings/doctrine-of-the-son.html",
    "id": "who-is-jesus",
-   "keywords": "jesus christ who son of god messiah",
+   "keywords": "jesus christ who son of god messiah god the son incarnation",
    "pointers": [
     {
      "b": "COL",
@@ -5013,6 +5044,22 @@
     {
      "ref": "John 14:6",
      "text": "Jesus said to him, \"I am the way, and the truth, and the life. No one comes to the Father except through me.\""
+    },
+    {
+     "ref": "John 1:1",
+     "text": "In the beginning was the Word, and the Word was with God, and the Word was God."
+    },
+    {
+     "ref": "John 1:14",
+     "text": "And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth."
+    },
+    {
+     "ref": "Colossians 2:9",
+     "text": "For in him the whole fullness of deity dwells bodily,"
+    },
+    {
+     "ref": "Philippians 2:8–9",
+     "text": "And being found in human form, he humbled himself by becoming obedient to the point of death, even death on a cross. Therefore God has highly exalted him and bestowed on him the name that is above every name,"
     }
    ],
    "topic": "Jesus"
@@ -6977,6 +7024,213 @@
      "text": "give thanks in all circumstances; for this is the will of God in Christ Jesus for you."
     }
    ]
+  },
+  {
+   "id": "doctrine",
+   "topic": "doctrine",
+   "q": "What is doctrine — and why does it matter?",
+   "a": "Doctrine sounds like a word for seminary classrooms, but it is much simpler than that: doctrine is just what the Bible teaches — God's truth set down in words so it can be believed, held, and lived. And it matters more than most people think, because what you believe always walks out in how you live. Paul told Timothy: \"Keep a close watch on yourself and on the teaching. Persist in this, for by so doing you will save both yourself and your hearers\" (1 Timothy 4:16). Notice he puts the life and the doctrine side by side — watch yourself AND the teaching — because the two rise or fall together. A man's doctrine is the root; his life is the fruit. Sound doctrine also keeps us from drifting: God gave teachers to the church \"so that we may no longer be children, tossed to and fro by the waves and carried about by every wind of doctrine, by human cunning, by craftiness in deceitful schemes\" (Ephesians 4:14). Every wind of teaching is blowing, friend — on every phone and every screen. The man with no doctrine is not open-minded; he is unanchored. And doctrine is not cold: \"All Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for training in righteousness\" (2 Timothy 3:16). Right belief about Christ is the difference between the true Christ and one we made up — and only the true Christ saves. That is why doctrine matters: it is the truth that holds us, because it is the truth about the God who holds us. I taught through this in full on the blog, \"Doctrine — Why It Matters\": https://thehopeconnectionministry.github.io/teachings/doctrine-why-it-matters.html",
+   "scriptures": [
+    {
+     "ref": "1 Timothy 4:16",
+     "text": "Keep a close watch on yourself and on the teaching. Persist in this, for by so doing you will save both yourself and your hearers."
+    },
+    {
+     "ref": "Ephesians 4:14",
+     "text": "so that we may no longer be children, tossed to and fro by the waves and carried about by every wind of doctrine, by human cunning, by craftiness in deceitful schemes."
+    },
+    {
+     "ref": "2 Timothy 3:16",
+     "text": "All Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for training in righteousness,"
+    }
+   ],
+   "pointers": [
+    {
+     "type": "read",
+     "b": "1TI",
+     "c": 4,
+     "v": 16,
+     "label": "Read 1 Timothy 4"
+    },
+    {
+     "type": "read",
+     "b": "2TI",
+     "c": 3,
+     "v": 16,
+     "label": "Read 2 Timothy 3"
+    }
+   ],
+   "keywords": "doctrine teaching truth sound doctrine believe"
+  },
+  {
+   "id": "doctrine-of-god",
+   "topic": "God",
+   "q": "Who is God?",
+   "a": "Start where Israel started every day: \"Hear, O Israel: The LORD our God, the LORD is one\" (Deuteronomy 6:4). There is one God — not a crowd of gods, not a force, not an idea, but one living God who made all things and rules all things. And this one God has made Himself known as three Persons: we baptize \"in the name of the Father and of the Son and of the Holy Spirit\" (Matthew 28:19) — one name, three Persons, each fully God. What is He like? He told us Himself. Passing before Moses, He proclaimed: \"The LORD, the LORD, a God merciful and gracious, slow to anger, and abounding in steadfast love and faithfulness, keeping steadfast love for thousands, forgiving iniquity and transgression and sin, but who will by no means clear the guilty\" (Exodus 34:6–7). Around that anchor stand the rest: He is eternal, unchanging, all-powerful, everywhere present, all-knowing, holy, just, and love itself. This is the overview — the deep water is in the answers here on His attributes, His names, and His holiness, and in the answer on the Trinity. And the best news of all: this God does not stay far off. He makes Himself known in Christ and draws near to sinners. I taught through this in full on the blog, \"Doctrine of God — Who God Is\": https://thehopeconnectionministry.github.io/teachings/doctrine-of-god.html",
+   "scriptures": [
+    {
+     "ref": "Deuteronomy 6:4",
+     "text": "Hear, O Israel: The LORD our God, the LORD is one."
+    },
+    {
+     "ref": "Exodus 34:6",
+     "text": "The LORD passed before him and proclaimed, \"The LORD, the LORD, a God merciful and gracious, slow to anger, and abounding in steadfast love and faithfulness,\""
+    },
+    {
+     "ref": "Matthew 28:19",
+     "text": "Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit,"
+    }
+   ],
+   "pointers": [
+    {
+     "type": "read",
+     "b": "DEU",
+     "c": 6,
+     "v": 4,
+     "label": "Read Deuteronomy 6"
+    },
+    {
+     "type": "read",
+     "b": "MAT",
+     "c": 28,
+     "v": 19,
+     "label": "Read Matthew 28"
+    }
+   ],
+   "keywords": "god who is god father creator trinity overview"
+  },
+  {
+   "id": "doctrine-of-satan",
+   "topic": "the enemy",
+   "q": "Who is Satan — and should I fear him?",
+   "a": "Satan is real — the Bible never treats him as a symbol — but he is not God's equal opposite, and he is not someone a Christian needs to fear. He is a created being who fell, and he works only as far as God allows. When he came for Job, the LORD set the boundary Himself: \"Behold, all that he has is in your hand. Only against him do not stretch out your hand\" (Job 1:12). He is on a leash, and God holds it. His character is plain: Jesus said he \"was a murderer from the beginning, and does not stand in the truth, because there is no truth in him. When he lies, he speaks out of his own character, for he is a liar and the father of lies\" (John 8:44). His weapons are lies, accusation, and temptation — he is called \"the accuser of our brothers\" — and his favorite hour is when a believer is tired and alone. But hear the whole story: at the cross, Christ \"disarmed the rulers and authorities and put them to open shame, by triumphing over them in him\" (Colossians 2:15). The enemy is defeated, and his end is written: \"The God of peace will soon crush Satan under your feet\" (Romans 16:20). So no — not fear, and not fascination either. Stand in Christ, tell the truth, and resist him, and he flees. I taught through this in full on the blog, \"Doctrine of Satan — A Real but Defeated Enemy\": https://thehopeconnectionministry.github.io/teachings/doctrine-of-satan.html — and for how we stand day by day, see \"Spiritual Warfare — Standing in the Armor of God\": https://thehopeconnectionministry.github.io/teachings/spiritual-warfare.html",
+   "scriptures": [
+    {
+     "ref": "Job 1:12",
+     "text": "And the LORD said to Satan, \"Behold, all that he has is in your hand. Only against him do not stretch out your hand.\" So Satan went out from the presence of the LORD."
+    },
+    {
+     "ref": "John 8:44",
+     "text": "He was a murderer from the beginning, and does not stand in the truth, because there is no truth in him. When he lies, he speaks out of his own character, for he is a liar and the father of lies."
+    },
+    {
+     "ref": "Colossians 2:15",
+     "text": "He disarmed the rulers and authorities and put them to open shame, by triumphing over them in him."
+    },
+    {
+     "ref": "Romans 16:20",
+     "text": "The God of peace will soon crush Satan under your feet. The grace of our Lord Jesus Christ be with you."
+    }
+   ],
+   "pointers": [
+    {
+     "type": "read",
+     "b": "JOB",
+     "c": 1,
+     "v": 12,
+     "label": "Read Job 1"
+    },
+    {
+     "type": "read",
+     "b": "COL",
+     "c": 2,
+     "v": 15,
+     "label": "Read Colossians 2"
+    },
+    {
+     "type": "read",
+     "b": "ROM",
+     "c": 16,
+     "v": 20,
+     "label": "Read Romans 16"
+    }
+   ],
+   "keywords": "satan devil enemy accuser defeated fear"
+  },
+  {
+   "id": "theology",
+   "topic": "doctrine",
+   "q": "What is theology?",
+   "a": "Theology is a big word for a simple thing: words about God, drawn from His Word. Theo means God, logy means words or study — theology is the study of God Himself. And here is what most people never hear: every believer is a theologian. The only question is whether you are a true one. You do not need a title or a degree for it — you need a Bible, because God must tell us about Himself, and He has. Paul, after eleven chapters of the deepest teaching in Romans, did not end with pride. He ended on his knees: \"Oh, the depth of the riches and wisdom and knowledge of God! How unsearchable are his judgments and how inscrutable his ways!\" (Romans 11:33), and \"For from him and through him and to him are all things. To him be glory forever. Amen\" (Romans 11:36). That is where true theology always lands — not in a swelled head but in worship, because its aim is not just knowing about God. Jesus said: \"And this is eternal life, that they know you, the only true God, and Jesus Christ whom you have sent\" (John 17:3). Theology is knowing God — and knowledge that ends anywhere but worship and obedience has missed its own subject. I taught through this in full on the blog, \"Theology — Knowing God\": https://thehopeconnectionministry.github.io/teachings/what-is-theology.html",
+   "scriptures": [
+    {
+     "ref": "Romans 11:33",
+     "text": "Oh, the depth of the riches and wisdom and knowledge of God! How unsearchable are his judgments and how inscrutable his ways!"
+    },
+    {
+     "ref": "Romans 11:36",
+     "text": "For from him and through him and to him are all things. To him be glory forever. Amen."
+    },
+    {
+     "ref": "John 17:3",
+     "text": "And this is eternal life, that they know you, the only true God, and Jesus Christ whom you have sent."
+    }
+   ],
+   "pointers": [
+    {
+     "type": "read",
+     "b": "ROM",
+     "c": 11,
+     "v": 33,
+     "label": "Read Romans 11"
+    },
+    {
+     "type": "read",
+     "b": "JHN",
+     "c": 17,
+     "v": 3,
+     "label": "Read John 17"
+    }
+   ],
+   "keywords": "theology study of god knowing god words about god"
+  },
+  {
+   "id": "hermeneutics",
+   "topic": "the Bible",
+   "q": "How should I read and understand the Bible?",
+   "a": "Read it like a worker who wants to get it right, not like a shopper picking out what he already likes. Paul's charge is the anchor: \"Do your best to present yourself to God as one approved, a worker who has no need to be ashamed, rightly handling the word of truth\" (2 Timothy 2:15). A few plain rules carry most of the weight. First, read in context — who wrote it, to whom, in what setting — and let the clear passages explain the hard ones; a verse torn out of its setting can be made to say anything. Second, remember whose book it is: \"no prophecy of Scripture comes from someone's own interpretation, for no prophecy ever came by the will of man, but men spoke from God as they were carried along by the Holy Spirit\" (2 Peter 1:20–21). Third, read it toward Christ — on the Emmaus road, Jesus, \"beginning with Moses and all the Prophets, interpreted to them in all the Scriptures the things concerning himself\" (Luke 24:27). He is the Bible's own key. Fourth, be a Berean: Luke praised them because \"they received the word with all eagerness, examining the Scriptures daily to see if these things were so\" (Acts 17:11) — check everything you hear, this answer included, against the Book. Then ask what it meant there, carry it home honestly, and obey it. I taught through this in full on the blog, \"Hermeneutics — Reading the Bible Right\": https://thehopeconnectionministry.github.io/teachings/hermeneutics.html",
+   "scriptures": [
+    {
+     "ref": "2 Timothy 2:15",
+     "text": "Do your best to present yourself to God as one approved, a worker who has no need to be ashamed, rightly handling the word of truth."
+    },
+    {
+     "ref": "Luke 24:27",
+     "text": "And beginning with Moses and all the Prophets, he interpreted to them in all the Scriptures the things concerning himself."
+    },
+    {
+     "ref": "Acts 17:11",
+     "text": "Now these Jews were more noble than those in Thessalonica; they received the word with all eagerness, examining the Scriptures daily to see if these things were so."
+    },
+    {
+     "ref": "2 Peter 1:20–21",
+     "text": "knowing this first of all, that no prophecy of Scripture comes from someone's own interpretation. For no prophecy ever came by the will of man, but men spoke from God as they were carried along by the Holy Spirit."
+    }
+   ],
+   "pointers": [
+    {
+     "type": "read",
+     "b": "2TI",
+     "c": 2,
+     "v": 15,
+     "label": "Read 2 Timothy 2"
+    },
+    {
+     "type": "read",
+     "b": "LUK",
+     "c": 24,
+     "v": 27,
+     "label": "Read Luke 24"
+    },
+    {
+     "type": "read",
+     "b": "ACT",
+     "c": 17,
+     "v": 11,
+     "label": "Read Acts 17"
+    }
+   ],
+   "keywords": "hermeneutics interpret interpretation read bible understand rightly handling"
   }
  ],
  "verseMeanings": {},
