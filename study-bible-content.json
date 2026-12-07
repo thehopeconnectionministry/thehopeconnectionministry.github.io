@@ -1,5 +1,5 @@
 {
- "version": 24,
+ "version": 25,
  "plans": {
   "p30": {
    "title": "30 Days With Jesus",
@@ -7608,6 +7608,72 @@
     }
    ],
    "topic": "last things"
+  },
+  {
+   "a": "Three ways, friend, and the first one is the Bible's own. The 150 psalms are gathered into five books — Psalms 1–41, 42–72, 73–89, 90–106, and 107–150 — five books answering the five books of Moses, and every book ends with a doxology. Book I closes, \"Blessed be the LORD, the God of Israel, from everlasting to everlasting! Amen and Amen\" (Psalm 41:13), and the whole songbook ends with Psalm 150: \"Let everything that has breath praise the LORD! Praise the LORD!\" (Psalm 150:6). Cut it a second way, by kind: hymns of praise, thanksgiving psalms, royal psalms, wisdom psalms — and laments, which are the largest kind of all, because God gave His hurting people words for the dark. Some psalms are messianic — Psalm 22 and Psalm 110 point straight at Christ. Cut it a third way, by collection: David wrote 73, Asaph and the sons of Korah lead whole shelves, Moses wrote Psalm 90, the Songs of Ascents (120–134) were sung on the road up to Jerusalem, and the Hallel (113–118) is what Jesus sang at the Last Supper. I walked through all of it — the five books, the kinds, the collections, and which shelf to reach for when — in a full teaching on the blog, \"Dividing the Psalms — Five Books, One Songbook\": https://thehopeconnectionministry.github.io/teachings/dividing-the-psalms.html",
+   "id": "dividing-the-psalms",
+   "keywords": "psalms divided five books psalter doxology songbook kinds laments collections ascents hallel how many books of psalms",
+   "pointers": [
+    {
+     "b": "PSA",
+     "c": 41,
+     "label": "Read Psalm 41",
+     "type": "read",
+     "v": 13
+    },
+    {
+     "b": "PSA",
+     "c": 150,
+     "label": "Read Psalm 150",
+     "type": "read",
+     "v": 6
+    }
+   ],
+   "q": "How are the Psalms divided?",
+   "scriptures": [
+    {
+     "ref": "Psalm 41:13",
+     "text": "Blessed be the LORD, the God of Israel, from everlasting to everlasting! Amen and Amen."
+    },
+    {
+     "ref": "Psalm 150:6",
+     "text": "Let everything that has breath praise the LORD! Praise the LORD!"
+    }
+   ],
+   "topic": "the Bible"
+  },
+  {
+   "a": "Here is the whole Bible on its shelves, plain as I can make it. Jesus Himself named the Old Testament's three great divisions — \"everything written about me in the Law of Moses and the Prophets and the Psalms must be fulfilled\" (Luke 24:44) — and the church has long used a fivefold map. In the Old Testament: the Law — Genesis, Exodus, Leviticus, Numbers, Deuteronomy. History — Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Ezra, Nehemiah, Esther. Poetry and Wisdom — Job, Psalms, Proverbs, Ecclesiastes, Song of Solomon. The Major Prophets — Isaiah, Jeremiah, Lamentations, Ezekiel, Daniel. The Minor Prophets — Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi (\"major\" and \"minor\" speak of length, not importance). In the New Testament: the Gospels — Matthew, Mark, Luke, John. History — Acts. Paul's Letters — Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon. The General Letters — Hebrews, James, 1 Peter, 2 Peter, 1 John, 2 John, 3 John, Jude. And Prophecy — Revelation. Underneath every shelf stands one God and one promise: \"Hear, O Israel: The LORD our God, the LORD is one\" (Deuteronomy 6:4). I walked through every book, one plain line each, in the two survey teachings on the blog, \"Old Testament Survey — A Walk Through the Books\": https://thehopeconnectionministry.github.io/teachings/old-testament-survey.html and \"New Testament Survey — A Walk Through the Books\": https://thehopeconnectionministry.github.io/teachings/new-testament-survey.html",
+   "id": "bible-divisions",
+   "keywords": "bible divisions sections law history poetry wisdom major minor prophets gospels letters books order how is the bible organized",
+   "pointers": [
+    {
+     "b": "LUK",
+     "c": 24,
+     "label": "Read Luke 24",
+     "type": "read",
+     "v": 44
+    },
+    {
+     "b": "DEU",
+     "c": 6,
+     "label": "Read Deuteronomy 6",
+     "type": "read",
+     "v": 4
+    }
+   ],
+   "q": "How is the Bible divided — which books are the Law, History, Poetry, and Prophets?",
+   "scriptures": [
+    {
+     "ref": "Luke 24:44",
+     "text": "Then he said to them, \"These are my words that I spoke to you while I was still with you, that everything written about me in the Law of Moses and the Prophets and the Psalms must be fulfilled.\""
+    },
+    {
+     "ref": "Deuteronomy 6:4",
+     "text": "Hear, O Israel: The LORD our God, the LORD is one."
+    }
+   ],
+   "topic": "the Bible"
   }
  ],
  "verseMeanings": {},
