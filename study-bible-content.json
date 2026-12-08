@@ -1,5 +1,5 @@
 {
-  "version": 28,
+  "version": 29,
   "plans": {
     "p30": {
       "title": "30 Days With Jesus",
@@ -2549,8 +2549,8 @@
       }
     ],
     "current": {
-      "index": 2,
-      "week_start": "2026-11-23"
+      "index": 4,
+      "week_start": "2026-12-07"
     }
   },
   "weeklyStudies": [
