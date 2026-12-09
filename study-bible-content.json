@@ -1,5 +1,17 @@
 {
-  "version": 33,
+  "version": 34,
+  "trivia": {
+    "question": "Who was the first man God formed from the dust of the ground?",
+    "answer": "Adam",
+    "reference": "Genesis 2:7",
+    "date": "2026-12-09"
+  },
+  "quote": {
+    "text": "He never yet refused to receive a soul that came to him by Jesus Christ his Son.",
+    "author": "Charles H. Spurgeon",
+    "source": "Sermon No. 2452, \"Hope for the Worst Backsliders\" (Jeremiah 3:22–23), delivered 14 Feb 1886",
+    "date": "2026-12-09"
+  },
   "community": {
     "doors": {
       "facebookGroup": {
