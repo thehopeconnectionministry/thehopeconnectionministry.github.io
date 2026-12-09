@@ -53,7 +53,7 @@ blockquote p{margin:0;}
 <p><em>The Hope Connection — Lewis Fuller</em></p>
 <div id="content"><p>Loading this history…</p></div>
 <hr />
-<nav class="chapter-nav"><a href="../../the-histories/index.html">← The Histories</a><a href="../the-history-of-christianity/index.html">A History of Christianity →</a></nav>
+<nav class="chapter-nav"><a href="../the-histories/index.html">← The Histories</a><a href="../the-history-of-christianity/index.html">A History of Christianity →</a></nav>
 </div>
 </article>
 <footer class="site-footer">
@@ -70,7 +70,7 @@ function stripByline(t){var lines=t.split('\n');var out=[];for(var i=0;i<lines.l
 function stripTitle(md){return md.replace(/^#\s+.*$/m,'');}
 function stripHistory(t){var lines=t.split('\n');var out=[];var seenH2=false;for(var i=0;i<lines.length;i++){var L=lines[i];var tr=L.trim();if(/^##\s/.test(tr))seenH2=true;if(/^#\s/.test(tr))continue;if(/^###\s/.test(tr))continue;if(tr==='*The Hope Connection — Lewis Fuller*')continue;if(!seenH2&&tr==='---')continue;out.push(L);}return out.join('\n');}
 function pad(n){return n<10?'0'+n:''+n;}
-fetch('the-dead-sea-scrolls-a-history.md').then(function(r){if(!r.ok)throw new Error('load '+r.status);return r.text();}).then(function(md){document.getElementById('content').innerHTML=mdHtml(stripHistory(md));}).catch(function(e){document.getElementById('content').innerHTML='<p>Sorry — this history could not be loaded just now. Please try again, or return to the <a href="../../the-histories/index.html">histories index</a>.</p>';});
+fetch('the-dead-sea-scrolls-a-history.md').then(function(r){if(!r.ok)throw new Error('load '+r.status);return r.text();}).then(function(md){document.getElementById('content').innerHTML=mdHtml(stripHistory(md));}).catch(function(e){document.getElementById('content').innerHTML='<p>Sorry — this history could not be loaded just now. Please try again, or return to the <a href="../the-histories/index.html">histories index</a>.</p>';});
 </script>
 </body>
 </html>
