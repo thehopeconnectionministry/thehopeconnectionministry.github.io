@@ -110,4 +110,5 @@ q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),shown=0
 cards.forEach(function(c){var ok=!v||c.getAttribute('data-search').indexOf(v)>-1;c.style.display=ok?'':'none';if(ok)shown++;});
 document.querySelectorAll('section').forEach(function(s){var any=false;s.querySelectorAll('.card').forEach(function(c){if(c.style.display!=='none')any=true;});s.style.display=any?'':'none';});
 none.style.display=shown?'none':'block';});
-</script></body></html>
+</script><script src="/assets/listen.js" defer></script>
+</body></html>

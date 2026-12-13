@@ -62,4 +62,5 @@ h2{color:#d8b45a;font-size:15px;letter-spacing:3px;text-transform:uppercase;marg
 <div class="row" style="margin-top:34px"><a class="btn" id="share" href="#">Share All Links</a></div>
 <p class="foot">Christ Proclaimed. Jesus is Lord.</p></main>
 <script>document.querySelectorAll('.copy').forEach(function(b){b.onclick=function(e){e.preventDefault();navigator.clipboard.writeText(b.dataset.u).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)})}});document.getElementById('share').onclick=function(e){e.preventDefault();var u="https://thehopeconnectionministry.github.io/links/";if(navigator.share){navigator.share({title:"The Hope Connection",url:u})}else{navigator.clipboard.writeText(u);this.textContent="Link Copied"}};</script>
+<script src="/assets/listen.js" defer></script>
 </body></html>

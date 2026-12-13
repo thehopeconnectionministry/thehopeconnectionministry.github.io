@@ -1,0 +1,308 @@
+/* The Hope Connection — Listen (read aloud) v1, Dec 12, 2026.
+   One tap reads the main content of the page aloud using the device voice
+   (browser speechSynthesis). No account, no tracking, nothing leaves the phone.
+   Skips header/nav/footer/forms/buttons. Safe to include on every page:
+   it hides itself on short/redirect/tool pages. */
+(function () {
+  "use strict";
+  if (window.__hcListen) return;
+  window.__hcListen = true;
+
+  function ready(fn) {
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fn);
+    else fn();
+  }
+
+  ready(function () {
+    try { init(); } catch (e) { /* never break the page */ }
+  });
+
+  function extractText() {
+    var root = document.querySelector("article") || document.querySelector("main") ||
+               document.querySelector(".wrap") || document.body;
+    if (!root) return "";
+    var clone = root.cloneNode(true);
+    var kill = clone.querySelectorAll(
+      "header,nav,footer,script,style,noscript,form,button,input,select,textarea," +
+      "iframe,video,audio,svg,img,.site-header,.site-nav,.site-footer,#hc-listen," +
+      "[aria-hidden='true']");
+    for (var i = 0; i < kill.length; i++) kill[i].remove();
+    // Give headings/paragraphs/list items breathing room so sentences don't run together.
+    var blocks = clone.querySelectorAll("h1,h2,h3,h4,p,li,blockquote,td");
+    for (var j = 0; j < blocks.length; j++) blocks[j].appendChild(document.createTextNode(". "));
+    var text = (clone.innerText || clone.textContent || "")
+      .replace(/[\u00a0]/g, " ")
+      .replace(/[ \t]+/g, " ")
+      .replace(/\s*\n\s*/g, "\n")
+      .replace(/\n{2,}/g, "\n")
+      .replace(/(\.\s*){2,}/g, ". ")
+      .trim();
+    var title = (document.querySelector("h1") || {}).innerText || document.title || "";
+    title = title.replace(/\s+/g, " ").trim();
+    if (title && text.indexOf(title) !== 0) text = title + ". " + text;
+    return text;
+  }
+
+  function chunks(text) {
+    // Split into sentence-sized pieces; long utterances get cut off on some phones.
+    var parts = text.match(/[^.!?\n]+[.!?]+["'”’)]*\s*|\n+|[^.!?\n]+$/g) || [text];
+    var out = [], cur = "";
+    parts.forEach(function (p) {
+      p = p.trim();
+      if (!p) return;
+      if ((cur + " " + p).length > 220 && cur) { out.push(cur); cur = p; }
+      else cur = cur ? cur + " " + p : p;
+      while (cur.length > 320) { out.push(cur.slice(0, 320)); cur = cur.slice(320); }
+    });
+    if (cur) out.push(cur);
+    return out;
+  }
+
+  function init() {
+    var path = location.pathname || "";
+    if (path.indexOf("/generator") === 0) return; // interactive tool, not a reading page
+    // Search hand-off: /library/?q=worry fills the Library's own search box.
+    try {
+      var q = new URLSearchParams(location.search).get("q");
+      var ls = document.getElementById("libsearch");
+      if (q && ls) { ls.value = q; ls.dispatchEvent(new Event("input", { bubbles: true })); }
+    } catch (e) {}
+    var text = extractText();
+    if (!text || text.length < 400) return; // hub/redirect/short pages: stay out of the way
+
+    var nativeBridge = (window.HCListen && typeof window.HCListen.speak === "function") ? window.HCListen : null;
+    var supported = !!nativeBridge || ("speechSynthesis" in window && "SpeechSynthesisUtterance" in window);
+
+    var bar = document.createElement("div");
+    bar.id = "hc-listen";
+    bar.setAttribute("role", "region");
+    bar.setAttribute("aria-label", "Listen to this page");
+    bar.innerHTML =
+      '<style>' +
+      '#hc-listen{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:9999;' +
+      'font-family:Georgia,"Times New Roman",serif;display:flex;gap:6px;align-items:center;' +
+      'background:#0a1120;border:1px solid #d8b45a;border-radius:999px;padding:6px;' +
+      'box-shadow:0 4px 18px rgba(0,0,0,.45);max-width:calc(100vw - 24px)}' +
+      '#hc-listen button{appearance:none;border:1px solid #d8b45a;background:#132033;color:#f3ead3;' +
+      'border-radius:999px;min-height:48px;padding:0 16px;font-size:16px;font-family:inherit;cursor:pointer}' +
+      '#hc-listen button:active{background:#d8b45a;color:#0a1120}' +
+      '#hc-listen .hc-main{background:#d8b45a;color:#0a1120;font-weight:bold}' +
+      '#hc-listen .hc-note{color:#f3ead3;font-size:14px;padding:4px 10px;max-width:70vw}' +
+      '#hc-listen [hidden]{display:none!important}' +
+      '@media (max-width:480px){#hc-listen button{padding:0 12px;font-size:15px}}' +
+      '</style>';
+
+
+    var playBtn = btn("▶ Listen", "hc-main", "Listen to this page");
+    var pauseBtn = btn("❚❚ Pause", "", "Pause or resume");
+    var stopBtn = btn("■ Stop", "", "Stop listening");
+    var speedBtn = btn("1×", "", "Reading speed");
+    pauseBtn.hidden = true; stopBtn.hidden = true; speedBtn.hidden = true;
+    bar.appendChild(playBtn); bar.appendChild(pauseBtn);
+    bar.appendChild(stopBtn); bar.appendChild(speedBtn);
+    document.body.appendChild(bar);
+
+    function btn(label, cls, aria) {
+      var b = document.createElement("button");
+      b.type = "button"; b.textContent = label; b.className = cls;
+      b.setAttribute("aria-label", aria);
+      return b;
+    }
+
+    var speeds = [1, 1.15, 1.3, 0.85], speedIdx = 0;
+    var queue = [], idx = 0, playing = false, paused = false, keepAlive = null, gen = 0;
+
+    function pickVoice() {
+      var vs = window.speechSynthesis.getVoices() || [];
+      for (var i = 0; i < vs.length; i++)
+        if (/^en[-_]US/i.test(vs[i].lang) && /natural|neural|google|samantha|zira|aria/i.test(vs[i].name)) return vs[i];
+      for (var j = 0; j < vs.length; j++) if (/^en[-_]US/i.test(vs[j].lang)) return vs[j];
+      for (var k = 0; k < vs.length; k++) if (/^en/i.test(vs[k].lang)) return vs[k];
+      return null;
+    }
+    if (window.speechSynthesis.onvoiceschanged !== undefined)
+      window.speechSynthesis.onvoiceschanged = function () {};
+
+    function speakNext() {
+      if (!playing || idx >= queue.length) { finish(); return; }
+      var u = new SpeechSynthesisUtterance(queue[idx]);
+      u.rate = speeds[speedIdx]; u.pitch = 1;
+      var v = pickVoice(); if (v) { u.voice = v; u.lang = v.lang; } else u.lang = "en-US";
+      var myGen = gen;
+      u.onend = function () { if (myGen === gen && playing && !paused) { idx++; speakNext(); } };
+      u.onerror = function (e) {
+        if (e && (e.error === "interrupted" || e.error === "canceled")) return;
+        if (myGen === gen && playing && !paused) { idx++; speakNext(); }
+      };
+      window.speechSynthesis.speak(u);
+    }
+
+    function start() {
+      if (nativeBridge) {
+        playing = true; paused = false;
+        playBtn.hidden = true;
+        pauseBtn.hidden = false; stopBtn.hidden = false; speedBtn.hidden = false;
+        pauseBtn.textContent = "❚❚ Pause";
+        window.__hcState = function (st) { if (st === "ended" || st === "error") finish(); };
+        try { nativeBridge.speak(extractText(), speeds[speedIdx]); } catch (e) { finish(); }
+        return;
+      }
+      window.speechSynthesis.cancel();
+      queue = chunks(extractText()); idx = 0; playing = true; paused = false;
+      playBtn.hidden = true;
+      pauseBtn.hidden = false; stopBtn.hidden = false; speedBtn.hidden = false;
+      pauseBtn.textContent = "❚❚ Pause";
+      // Chrome desktop stalls on long sessions without a periodic nudge.
+      clearInterval(keepAlive);
+      keepAlive = setInterval(function () {
+        if (playing && !paused && window.speechSynthesis.speaking) {
+          window.speechSynthesis.pause(); window.speechSynthesis.resume();
+        }
+      }, 10000);
+      speakNext();
+    }
+
+    function finish() {
+      playing = false; paused = false; clearInterval(keepAlive);
+      playBtn.hidden = false; playBtn.textContent = "▶ Listen";
+      pauseBtn.hidden = true; stopBtn.hidden = true; speedBtn.hidden = true;
+    }
+
+    playBtn.addEventListener("click", function () {
+      if (!supported) {
+        playBtn.textContent = "Listen needs Chrome or Safari";
+        setTimeout(function () { playBtn.textContent = "▶ Listen"; }, 3500);
+        return;
+      }
+      start();
+    });
+    pauseBtn.addEventListener("click", function () {
+      if (!playing) return;
+      if (paused) { paused = false; if (nativeBridge) { try{nativeBridge.resume();}catch(e){} } else window.speechSynthesis.resume(); pauseBtn.textContent = "❚❚ Pause"; }
+      else { paused = true; if (nativeBridge) { try{nativeBridge.pause();}catch(e){} } else window.speechSynthesis.pause(); pauseBtn.textContent = "▶ Resume"; }
+    });
+    stopBtn.addEventListener("click", function () {
+      playing = false; paused = false; clearInterval(keepAlive);
+      if (nativeBridge) { try{nativeBridge.stop();}catch(e){} } else window.speechSynthesis.cancel();
+      finish();
+    });
+    speedBtn.addEventListener("click", function () {
+      speedIdx = (speedIdx + 1) % speeds.length;
+      speedBtn.textContent = speeds[speedIdx] + "×";
+      if (playing && !paused) { // restart current sentence at the new speed
+        if (nativeBridge) { try{nativeBridge.setRate(speeds[speedIdx]);}catch(e){} }
+        else { gen++; window.speechSynthesis.cancel(); setTimeout(speakNext, 60); }
+      }
+    });
+
+    /* --- Simple accessibility: large text, contrast, bookmark, resume, search, home --- */
+    var store = {
+      get: function (k, d) { try { var v = localStorage.getItem("hc-" + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+      set: function (k, v) { try { localStorage.setItem("hc-" + k, JSON.stringify(v)); } catch (e) {} }
+    };
+    var mainEl = document.querySelector("article") || document.querySelector("main") || document.querySelector(".wrap") || document.body;
+    function applyText(scale) {
+      store.set("textScale", scale);
+      if (mainEl) mainEl.style.fontSize = scale === 1 ? "" : Math.round(scale * 100) + "%";
+    }
+    function applyContrast(on) {
+      store.set("contrast", on);
+      var id = "hc-contrast-style", el = document.getElementById(id);
+      if (on && !el) {
+        el = document.createElement("style"); el.id = id;
+        el.textContent = "body,article,main,.wrap{background:#000!important;color:#fff!important}" +
+          "p,li,td,blockquote,h1,h2,h3,h4,span,div{color:#fff!important}" +
+          "a{color:#ffd94d!important;text-decoration:underline!important}";
+        document.head.appendChild(el);
+      } else if (!on && el) el.remove();
+    }
+    applyText(store.get("textScale", 1));
+    applyContrast(store.get("contrast", false));
+
+    var homeBtn = btn("⌂", "", "Back to home");
+    homeBtn.addEventListener("click", function () { location.href = "/"; });
+    var aaBtn = btn("Aa", "", "Text size, contrast, bookmarks and search");
+    bar.appendChild(aaBtn); bar.appendChild(homeBtn);
+
+    var panel = document.createElement("div");
+    panel.id = "hc-panel"; panel.hidden = true;
+    panel.setAttribute("role", "dialog"); panel.setAttribute("aria-label", "Reading help");
+    panel.innerHTML =
+      '<style>#hc-panel{position:fixed;right:12px;bottom:calc(76px + env(safe-area-inset-bottom));z-index:9999;' +
+      'background:#0a1120;border:1px solid #d8b45a;border-radius:16px;padding:14px;width:min(320px,calc(100vw - 24px));' +
+      'font-family:Georgia,serif;color:#f3ead3;box-shadow:0 6px 24px rgba(0,0,0,.5)}' +
+      '#hc-panel button{appearance:none;border:1px solid #d8b45a;background:#132033;color:#f3ead3;border-radius:999px;' +
+      'min-height:48px;padding:0 14px;font-size:16px;font-family:inherit;margin:4px 2px;cursor:pointer}' +
+      '#hc-panel input{width:100%;box-sizing:border-box;min-height:48px;font-size:16px;border-radius:10px;' +
+      'border:1px solid #d8b45a;padding:0 12px;margin:6px 0;background:#fff;color:#0a1120}' +
+      '#hc-panel a{color:#ffd94d;display:block;padding:8px 2px;font-size:16px}' +
+      '#hc-panel .hc-row{display:flex;flex-wrap:wrap;align-items:center;gap:2px}' +
+      '#hc-panel h2{font-size:17px;margin:8px 0 2px;color:#d8b45a}</style>' +
+      '<h2>Reading help</h2><div class="hc-row">' +
+      '<button type="button" data-hc="smaller">A− Smaller</button>' +
+      '<button type="button" data-hc="bigger">A+ Bigger</button>' +
+      '<button type="button" data-hc="contrast">Contrast</button></div>' +
+      '<div class="hc-row"><button type="button" data-hc="bookmark">🔖 Bookmark this page</button></div>' +
+      '<div data-hc="saved"></div>' +
+      '<h2>Search the Library</h2>' +
+      '<input type="search" data-hc="q" placeholder="Try: worry, prodigal, Psalm 13" aria-label="Search the Ministry Library">' +
+      '<div class="hc-row"><button type="button" data-hc="search">Search</button>' +
+      '<button type="button" data-hc="close">Close</button></div>';
+    document.body.appendChild(panel);
+
+    function renderSaved() {
+      var box = panel.querySelector('[data-hc="saved"]');
+      var marks = store.get("bookmarks", []);
+      box.innerHTML = marks.length ? "<h2>Saved pages</h2>" : "";
+      marks.slice(0, 8).forEach(function (m) {
+        var a = document.createElement("a"); a.href = m.url; a.textContent = "🔖 " + m.title;
+        box.appendChild(a);
+      });
+    }
+    renderSaved();
+    aaBtn.addEventListener("click", function () { panel.hidden = !panel.hidden; if (!panel.hidden) renderSaved(); });
+    panel.addEventListener("click", function (e) {
+      var act = e.target && e.target.getAttribute && e.target.getAttribute("data-hc");
+      if (!act) return;
+      if (act === "bigger") applyText(Math.min(1.6, Math.round((store.get("textScale", 1) + 0.15) * 100) / 100));
+      else if (act === "smaller") applyText(Math.max(0.85, Math.round((store.get("textScale", 1) - 0.15) * 100) / 100));
+      else if (act === "contrast") applyContrast(!store.get("contrast", false));
+      else if (act === "bookmark") {
+        var marks = store.get("bookmarks", []).filter(function (m) { return m.url !== location.pathname; });
+        marks.unshift({ url: location.pathname, title: (document.title || "Saved page").replace(/\s*\|.*$/, "") });
+        store.set("bookmarks", marks.slice(0, 30)); renderSaved();
+        e.target.textContent = "🔖 Saved ✓";
+      }
+      else if (act === "search") {
+        var q = panel.querySelector('[data-hc="q"]').value.trim();
+        if (q) location.href = "/library/?q=" + encodeURIComponent(q);
+      }
+      else if (act === "close") panel.hidden = true;
+    });
+    panel.querySelector('[data-hc="q"]').addEventListener("keydown", function (e) {
+      if (e.key === "Enter") panel.querySelector('[data-hc="search"]').click();
+    });
+
+    /* Resume where you left off: remember scroll spot on long pages, offer one tap back. */
+    var posKey = "pos:" + location.pathname, savedPos = store.get(posKey, 0), saveTimer = null;
+    window.addEventListener("scroll", function () {
+      clearTimeout(saveTimer);
+      saveTimer = setTimeout(function () {
+        if (window.scrollY > 600) store.set(posKey, Math.round(window.scrollY));
+      }, 400);
+    }, { passive: true });
+    if (savedPos > 600 && document.documentElement.scrollHeight > savedPos + 400) {
+      var chip = btn("↩ Where you left off", "hc-main", "Go back to where you left off");
+      chip.style.cssText = "position:fixed;left:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:9999;" +
+        "background:#d8b45a;color:#0a1120;border:1px solid #d8b45a;border-radius:999px;min-height:48px;" +
+        "padding:0 16px;font-size:16px;font-family:Georgia,serif;font-weight:bold;cursor:pointer";
+      chip.addEventListener("click", function () { window.scrollTo({ top: savedPos, behavior: "smooth" }); chip.remove(); });
+      document.body.appendChild(chip);
+      setTimeout(function () { if (chip.parentNode) chip.remove(); }, 20000);
+    }
+
+    window.addEventListener("pagehide", function () {
+      try { if (nativeBridge) nativeBridge.stop(); else window.speechSynthesis.cancel(); } catch (e) {}
+    });
+  }
+})();
