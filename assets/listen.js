@@ -52,7 +52,43 @@
     return out;
   }
 
+
+  /* Your Next Step footer (Dec 13, 2026 audit): no page is a dead end.
+     One door first: the Dec 16 book (not out yet), then Feeling,
+     Gather & Grow, and help. Skips redirect stubs and pages that
+     already carry both Feeling and Gather & Grow doors, and any page
+     with a static #hc-next-step footer. */
+  function injectNextStep() {
+    try {
+      if (document.getElementById("hc-next-step")) return;
+      if (document.querySelector('meta[http-equiv="refresh" i]')) return;
+      var hrefs = Array.prototype.map.call(document.querySelectorAll("a[href]"),
+        function (a) { return a.getAttribute("href") || ""; }).join(" ");
+      if (hrefs.indexOf("/feeling/") !== -1 && hrefs.indexOf("/gather-grow/") !== -1) return;
+      var s = document.createElement("section");
+      s.id = "hc-next-step";
+      s.setAttribute("aria-label", "Your next step");
+      s.style.cssText = "max-width:820px;margin:36px auto;background:#000;border:2px solid #d8b45a;" +
+        "border-radius:14px;padding:24px;text-align:center;font-family:Georgia,serif;color:#f3ead3";
+      s.innerHTML =
+        '<h2 style="margin-top:0;color:#f0d47a">Your Next Step</h2>' +
+        '<p><strong>&ldquo;Hope Met Me Where I Was&rdquo;</strong> &mdash; Lewis\'s book, coming ' +
+        '<strong>December 16, 2026</strong>. Not out yet &mdash; ' +
+        '<a href="/articles/hope-met-me-where-i-was-announcement/" style="color:#f0d47a">read the announcement</a>.</p>' +
+        '<p><a href="/feeling/" style="color:#f0d47a">How are you feeling today?</a> &middot; ' +
+        '<a href="/gather-grow/" style="color:#f0d47a">Gather &amp; Grow &mdash; your next step</a> &middot; ' +
+        '<a href="/help/" style="color:#f0d47a">Need help now?</a></p>' +
+        '<p><a href="/library/" style="color:#f0d47a">Ministry Library</a> &middot; ' +
+        '<a href="/books/" style="color:#f0d47a">Books Shelf</a> &middot; ' +
+        '<a href="/sneak-peek/" style="color:#f0d47a">Sneak Peek &amp; release order</a></p>';
+      var foot = document.querySelector("footer");
+      if (foot && foot.parentNode) foot.parentNode.insertBefore(s, foot);
+      else document.body.appendChild(s);
+    } catch (e) {}
+  }
+
   function init() {
+    injectNextStep();
     var path = location.pathname || "";
     if (path.indexOf("/generator") === 0) return;
     try {
