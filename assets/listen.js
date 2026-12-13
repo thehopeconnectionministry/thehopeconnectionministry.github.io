@@ -99,7 +99,7 @@
       '#hc-listen .hc-main{background:#d8b45a;color:#0a1120;font-weight:bold}' +
       '#hc-listen .hc-prog{color:#d8b45a;font-size:13px;padding:0 2px;white-space:nowrap}' +
       '#hc-listen [hidden]{display:none!important}' +
-      '@media (max-width:480px){#hc-listen button{padding:0 10px;font-size:15px}}' +
+      '@media (max-width:480px){#hc-listen button{padding:0 8px;font-size:15px;min-width:44px}#hc-listen .hc-prog{font-size:12px}}' +
       '</style>';
     function btn(label, cls, aria) {
       var b = document.createElement("button");
@@ -126,10 +126,11 @@
       pauseBtn.hidden = false; stopBtn.hidden = false;
       var seekable = !nativeBridge || nativeSeek;
       prevBtn.hidden = !seekable; nextBtn.hidden = !seekable;
-      prog.hidden = false; updateProg();
+      prog.hidden = false; if (typeof homeBtn !== 'undefined' && homeBtn) homeBtn.hidden = true; updateProg();
     }
     function updateProg() {
-      prog.textContent = queue.length ? (Math.min(idx + 1, queue.length) + " of " + queue.length) : "";
+      prog.textContent = queue.length ? (Math.min(idx + 1, queue.length) + "/" + queue.length) : "";
+      prog.title = queue.length ? ("Part " + Math.min(idx + 1, queue.length) + " of " + queue.length) : "";
     }
     function savePos() {
       if (idx > 0 && idx < queue.length - 1) store.set(posKey, { i: idx, n: queue.length });
@@ -200,7 +201,7 @@
       playBtn.hidden = false;
       playBtn.textContent = resumeIdx && !natural ? "▶ Resume listening" : "▶ Listen";
       pauseBtn.hidden = true; prevBtn.hidden = true; nextBtn.hidden = true;
-      stopBtn.hidden = true; prog.hidden = true;
+      stopBtn.hidden = true; prog.hidden = true; if (typeof homeBtn !== 'undefined' && homeBtn) homeBtn.hidden = false;
       if (natural && wasPlaying && !stoppedByUser && store.get("autoNext", false)) goNextTeaching();
     }
     function stopPlayback(clearResume) {
