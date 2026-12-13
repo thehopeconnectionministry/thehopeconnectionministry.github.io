@@ -168,3 +168,54 @@ hr { border: none; border-top: 1px solid var(--line); margin: 30px 0; }
 }
 
 [id] { scroll-margin-top: 96px; }
+
+/* Center everything up (Lewis, Dec 13, 2026): header brand + nav,
+   hero words, headings, cards, cover images and buttons sit centered
+   on phone and desktop. Long teaching paragraphs and lists stay
+   left-aligned inside the centered column so they stay easy to read. */
+html, body { overflow-x: hidden; }
+img { margin-left: auto; margin-right: auto; }
+.site-header {
+  flex-wrap: wrap;
+  justify-content: center;
+  text-align: center;
+  row-gap: 8px;
+}
+.site-header img.logo { margin: 0; }
+.site-header .wordmark { text-align: center; }
+.site-nav {
+  margin: 0 auto;
+  width: 100%;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 8px 18px;
+}
+.site-nav a { text-align: center; }
+.hero img { margin: 0; }
+.hero .overlay { align-items: center; text-align: center; }
+.hero h1, .hero p.tagline, .hero .episode-no { text-align: center; }
+.wrap { margin-left: auto; margin-right: auto; }
+h1, h2, h3 { text-align: center; }
+.meta, .lede { text-align: center; }
+.post-card { text-align: center; margin-left: auto; margin-right: auto; }
+.post-card img { margin: 0; }
+.scripture-box { text-align: center; border-right: 5px solid var(--gold); }
+.pull-quote {
+  text-align: center;
+  border-left: none;
+  border-top: 3px solid var(--gold);
+  border-bottom: 3px solid var(--gold);
+  padding: 16px 10px;
+}
+.tags { justify-content: center; }
+.guide-box, .listen-box { text-align: center; }
+figure { margin-left: auto; margin-right: auto; text-align: center; }
+figcaption { text-align: center; }
+.btn-row { justify-content: center; }
+@media (max-width: 640px) {
+  .site-header { justify-content: center; padding: 12px 14px; }
+  .site-nav { justify-content: center; gap: 8px 16px; }
+  .hero .overlay { padding: 24px 16px; }
+}
