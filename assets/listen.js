@@ -517,3 +517,38 @@
     } catch (e) {}
   }
 })();
+
+/* The Hope Connection — attribution footer, Dec 13, 2026.
+   Every page that quotes the ESV carries the required link to www.esv.org,
+   plus Sources & Legal, copyright, AI-image disclosure, and crisis help.
+   Runs independently of Listen so short/tool pages are covered too. */
+(function () {
+  "use strict";
+  function addLegalFooter() {
+    try {
+      if (document.getElementById("hc-legal-footer")) return;
+      if (location.pathname.indexOf("/sources") === 0) return;
+      var text = (document.body && (document.body.innerText || document.body.textContent)) || "";
+      var quotesESV = /\bESV\b/.test(text);
+      var hasEsvLink = !!document.querySelector('a[href*="esv.org"]');
+      var foot = document.createElement("footer");
+      foot.id = "hc-legal-footer";
+      foot.setAttribute("aria-label", "Sources and legal");
+      foot.style.cssText = "text-align:center;padding:20px 18px 34px;font-family:Georgia,serif;" +
+        "font-size:15px;line-height:1.6;color:#b9ad8e;border-top:1px solid rgba(216,180,90,.35);margin-top:28px";
+      var html = "";
+      if (quotesESV && !hasEsvLink) {
+        html += 'Scripture quotations marked &ldquo;ESV&rdquo; are from the ESV&reg; Bible, &copy; 2001 by Crossway. ' +
+          'Used by permission. <a href="https://www.esv.org/" style="color:#d8b45a">www.esv.org</a><br>';
+      }
+      html += '&copy; Lewis Fuller / The Hope Connection &middot; ' +
+        '<a href="/sources/" style="color:#d8b45a;font-weight:bold">Sources, Citations &amp; Legal</a> &middot; ' +
+        'Scenic images are AI-generated illustrations &middot; ' +
+        'Need help now? Call or text <a href="tel:988" style="color:#d8b45a;font-weight:bold">988</a>';
+      foot.innerHTML = html;
+      document.body.appendChild(foot);
+    } catch (e) { /* never break the page */ }
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", addLegalFooter);
+  else addLegalFooter();
+})();
