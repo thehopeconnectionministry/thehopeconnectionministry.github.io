@@ -1,6 +1,9 @@
-/* The Hope Connection — Listen (read aloud) v1, Dec 12, 2026.
+/* The Hope Connection — Listen (read aloud) v2, Dec 12, 2026.
    One tap reads the main content of the page aloud using the device voice
-   (browser speechSynthesis). No account, no tracking, nothing leaves the phone.
+   (browser speechSynthesis, or the app's native voice through HCListen).
+   v2 adds: remembered speed, resume where you left off, previous/next part,
+   a sleep timer, progress, and optional "keep playing" to the next teaching
+   in the Library. No account, no tracking, nothing leaves the phone.
    Skips header/nav/footer/forms/buttons. Safe to include on every page:
    it hides itself on short/redirect/tool pages. */
 (function () {
@@ -12,10 +15,7 @@
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fn);
     else fn();
   }
-
-  ready(function () {
-    try { init(); } catch (e) { /* never break the page */ }
-  });
+  ready(function () { try { init(); } catch (e) { /* never break the page */ } });
 
   function extractText() {
     var root = document.querySelector("article") || document.querySelector("main") ||
@@ -24,19 +24,15 @@
     var clone = root.cloneNode(true);
     var kill = clone.querySelectorAll(
       "header,nav,footer,script,style,noscript,form,button,input,select,textarea," +
-      "iframe,video,audio,svg,img,.site-header,.site-nav,.site-footer,#hc-listen," +
+      "iframe,video,audio,svg,img,.site-header,.site-nav,.site-footer,#hc-listen,#hc-panel," +
       "[aria-hidden='true']");
     for (var i = 0; i < kill.length; i++) kill[i].remove();
-    // Give headings/paragraphs/list items breathing room so sentences don't run together.
     var blocks = clone.querySelectorAll("h1,h2,h3,h4,p,li,blockquote,td");
     for (var j = 0; j < blocks.length; j++) blocks[j].appendChild(document.createTextNode(". "));
     var text = (clone.innerText || clone.textContent || "")
-      .replace(/[\u00a0]/g, " ")
-      .replace(/[ \t]+/g, " ")
-      .replace(/\s*\n\s*/g, "\n")
-      .replace(/\n{2,}/g, "\n")
-      .replace(/(\.\s*){2,}/g, ". ")
-      .trim();
+      .replace(/[\u00a0]/g, " ").replace(/[ \t]+/g, " ")
+      .replace(/\s*\n\s*/g, "\n").replace(/\n{2,}/g, "\n")
+      .replace(/(\.\s*){2,}/g, ". ").trim();
     var title = (document.querySelector("h1") || {}).innerText || document.title || "";
     title = title.replace(/\s+/g, " ").trim();
     if (title && text.indexOf(title) !== 0) text = title + ". " + text;
@@ -44,12 +40,10 @@
   }
 
   function chunks(text) {
-    // Split into sentence-sized pieces; long utterances get cut off on some phones.
     var parts = text.match(/[^.!?\n]+[.!?]+["'”’)]*\s*|\n+|[^.!?\n]+$/g) || [text];
     var out = [], cur = "";
     parts.forEach(function (p) {
-      p = p.trim();
-      if (!p) return;
+      p = p.trim(); if (!p) return;
       if ((cur + " " + p).length > 220 && cur) { out.push(cur); cur = p; }
       else cur = cur ? cur + " " + p : p;
       while (cur.length > 320) { out.push(cur.slice(0, 320)); cur = cur.slice(320); }
@@ -60,18 +54,34 @@
 
   function init() {
     var path = location.pathname || "";
-    if (path.indexOf("/generator") === 0) return; // interactive tool, not a reading page
-    // Search hand-off: /library/?q=worry fills the Library's own search box.
+    if (path.indexOf("/generator") === 0) return;
     try {
       var q = new URLSearchParams(location.search).get("q");
       var ls = document.getElementById("libsearch");
       if (q && ls) { ls.value = q; ls.dispatchEvent(new Event("input", { bubbles: true })); }
     } catch (e) {}
-    var text = extractText();
-    if (!text || text.length < 400) return; // hub/redirect/short pages: stay out of the way
+    var pageText = extractText();
+    if (!pageText || pageText.length < 400) return;
+
+    var store = {
+      get: function (k, d) { try { var v = localStorage.getItem("hc-" + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+      set: function (k, v) { try { localStorage.setItem("hc-" + k, JSON.stringify(v)); } catch (e) {} },
+      del: function (k) { try { localStorage.removeItem("hc-" + k); } catch (e) {} }
+    };
 
     var nativeBridge = (window.HCListen && typeof window.HCListen.speak === "function") ? window.HCListen : null;
+    var nativeSeek = !!(nativeBridge && typeof nativeBridge.next === "function");
     var supported = !!nativeBridge || ("speechSynthesis" in window && "SpeechSynthesisUtterance" in window);
+
+    var speeds = [0.85, 1, 1.15, 1.3, 1.5];
+    var savedRate = store.get("listenRate", 1);
+    var speedIdx = speeds.indexOf(savedRate); if (speedIdx < 0) speedIdx = 1;
+
+    var queue = chunks(pageText), idx = 0, playing = false, paused = false;
+    var keepAlive = null, gen = 0, stoppedByUser = false;
+    var posKey = "listenPos:" + path;
+    var saved = store.get(posKey, null);
+    var resumeIdx = (saved && saved.n === queue.length && saved.i > 0 && saved.i < queue.length - 1) ? saved.i : 0;
 
     var bar = document.createElement("div");
     bar.id = "hc-listen";
@@ -80,37 +90,52 @@
     bar.innerHTML =
       '<style>' +
       '#hc-listen{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:9999;' +
-      'font-family:Georgia,"Times New Roman",serif;display:flex;gap:6px;align-items:center;' +
-      'background:#0a1120;border:1px solid #d8b45a;border-radius:999px;padding:6px;' +
-      'box-shadow:0 4px 18px rgba(0,0,0,.45);max-width:calc(100vw - 24px)}' +
+      'font-family:Georgia,"Times New Roman",serif;display:flex;gap:6px;align-items:center;flex-wrap:wrap;' +
+      'justify-content:flex-end;background:#0a1120;border:1px solid #d8b45a;border-radius:28px;padding:6px;' +
+      'box-shadow:0 4px 18px rgba(0,0,0,.45);max-width:calc(100vw - 24px);box-sizing:border-box}' +
       '#hc-listen button{appearance:none;border:1px solid #d8b45a;background:#132033;color:#f3ead3;' +
-      'border-radius:999px;min-height:48px;padding:0 16px;font-size:16px;font-family:inherit;cursor:pointer}' +
+      'border-radius:999px;min-height:48px;min-width:48px;padding:0 14px;font-size:16px;font-family:inherit;cursor:pointer}' +
       '#hc-listen button:active{background:#d8b45a;color:#0a1120}' +
       '#hc-listen .hc-main{background:#d8b45a;color:#0a1120;font-weight:bold}' +
-      '#hc-listen .hc-note{color:#f3ead3;font-size:14px;padding:4px 10px;max-width:70vw}' +
+      '#hc-listen .hc-prog{color:#d8b45a;font-size:13px;padding:0 2px;white-space:nowrap}' +
       '#hc-listen [hidden]{display:none!important}' +
-      '@media (max-width:480px){#hc-listen button{padding:0 12px;font-size:15px}}' +
+      '@media (max-width:480px){#hc-listen button{padding:0 10px;font-size:15px}}' +
       '</style>';
-
-
-    var playBtn = btn("▶ Listen", "hc-main", "Listen to this page");
-    var pauseBtn = btn("❚❚ Pause", "", "Pause or resume");
-    var stopBtn = btn("■ Stop", "", "Stop listening");
-    var speedBtn = btn("1×", "", "Reading speed");
-    pauseBtn.hidden = true; stopBtn.hidden = true; speedBtn.hidden = true;
-    bar.appendChild(playBtn); bar.appendChild(pauseBtn);
-    bar.appendChild(stopBtn); bar.appendChild(speedBtn);
-    document.body.appendChild(bar);
-
     function btn(label, cls, aria) {
       var b = document.createElement("button");
       b.type = "button"; b.textContent = label; b.className = cls;
-      b.setAttribute("aria-label", aria);
+      b.setAttribute("aria-label", aria); b.title = aria;
       return b;
     }
+    var playBtn = btn(resumeIdx ? "▶ Resume listening" : "▶ Listen", "hc-main",
+      resumeIdx ? "Resume listening where you left off" : "Listen to this page");
+    var pauseBtn = btn("❚❚", "", "Pause or resume");
+    var prevBtn = btn("⏮", "", "Back one part");
+    var nextBtn = btn("⏭", "", "Skip to next part");
+    var stopBtn = btn("■", "", "Stop listening");
+    var speedBtn = btn(speeds[speedIdx] + "×", "", "Reading speed (remembered)");
+    var prog = document.createElement("span"); prog.className = "hc-prog"; prog.hidden = true;
+    pauseBtn.hidden = true; prevBtn.hidden = true; nextBtn.hidden = true; stopBtn.hidden = true;
+    bar.appendChild(playBtn); bar.appendChild(pauseBtn); bar.appendChild(prevBtn);
+    bar.appendChild(nextBtn); bar.appendChild(stopBtn); bar.appendChild(prog);
+    bar.appendChild(speedBtn);
+    document.body.appendChild(bar);
 
-    var speeds = [1, 1.15, 1.3, 0.85], speedIdx = 0;
-    var queue = [], idx = 0, playing = false, paused = false, keepAlive = null, gen = 0;
+    function showPlaying() {
+      playBtn.hidden = true;
+      pauseBtn.hidden = false; stopBtn.hidden = false;
+      var seekable = !nativeBridge || nativeSeek;
+      prevBtn.hidden = !seekable; nextBtn.hidden = !seekable;
+      prog.hidden = false; updateProg();
+    }
+    function updateProg() {
+      prog.textContent = queue.length ? (Math.min(idx + 1, queue.length) + " of " + queue.length) : "";
+    }
+    function savePos() {
+      if (idx > 0 && idx < queue.length - 1) store.set(posKey, { i: idx, n: queue.length });
+      else if (idx >= queue.length - 1) store.del(posKey);
+      updateProg();
+    }
 
     function pickVoice() {
       var vs = window.speechSynthesis.getVoices() || [];
@@ -120,11 +145,12 @@
       for (var k = 0; k < vs.length; k++) if (/^en/i.test(vs[k].lang)) return vs[k];
       return null;
     }
-    if (window.speechSynthesis.onvoiceschanged !== undefined)
+    if (!nativeBridge && window.speechSynthesis && window.speechSynthesis.onvoiceschanged !== undefined)
       window.speechSynthesis.onvoiceschanged = function () {};
 
     function speakNext() {
-      if (!playing || idx >= queue.length) { finish(); return; }
+      if (!playing || idx >= queue.length) { finish(true); return; }
+      savePos();
       var u = new SpeechSynthesisUtterance(queue[idx]);
       u.rate = speeds[speedIdx]; u.pitch = 1;
       var v = pickVoice(); if (v) { u.voice = v; u.lang = v.lang; } else u.lang = "en-US";
@@ -137,35 +163,53 @@
       window.speechSynthesis.speak(u);
     }
 
-    function start() {
+    function start(fromIdx) {
+      stoppedByUser = false;
+      pageText = extractText(); queue = chunks(pageText);
+      idx = Math.max(0, Math.min(fromIdx || 0, Math.max(0, queue.length - 1)));
+      playing = true; paused = false; pauseBtn.textContent = "❚❚";
+      showPlaying();
       if (nativeBridge) {
-        playing = true; paused = false;
-        playBtn.hidden = true;
-        pauseBtn.hidden = false; stopBtn.hidden = false; speedBtn.hidden = false;
-        pauseBtn.textContent = "❚❚ Pause";
-        window.__hcState = function (st) { if (st === "ended" || st === "error") finish(); };
-        try { nativeBridge.speak(extractText(), speeds[speedIdx]); } catch (e) { finish(); }
+        window.__hcState = function (st) {
+          if (st === "ended") finish(true);
+          else if (st === "sleep") { resumeIdx = idx; savePos(); finish(false); }
+          else if (st === "error") finish(false);
+        };
+        window.__hcProgress = function (i, n) { if (typeof i === "number") { idx = i; savePos(); } };
+        try {
+          if (typeof nativeBridge.speakFrom === "function")
+            nativeBridge.speakFrom(pageText, speeds[speedIdx], idx);
+          else nativeBridge.speak(pageText, speeds[speedIdx]);
+        } catch (e) { finish(false); }
         return;
       }
-      window.speechSynthesis.cancel();
-      queue = chunks(extractText()); idx = 0; playing = true; paused = false;
-      playBtn.hidden = true;
-      pauseBtn.hidden = false; stopBtn.hidden = false; speedBtn.hidden = false;
-      pauseBtn.textContent = "❚❚ Pause";
-      // Chrome desktop stalls on long sessions without a periodic nudge.
+      gen++; window.speechSynthesis.cancel();
       clearInterval(keepAlive);
       keepAlive = setInterval(function () {
         if (playing && !paused && window.speechSynthesis.speaking) {
           window.speechSynthesis.pause(); window.speechSynthesis.resume();
         }
       }, 10000);
-      speakNext();
+      setTimeout(speakNext, 60);
     }
 
-    function finish() {
+    function finish(natural) {
+      var wasPlaying = playing;
       playing = false; paused = false; clearInterval(keepAlive);
-      playBtn.hidden = false; playBtn.textContent = "▶ Listen";
-      pauseBtn.hidden = true; stopBtn.hidden = true; speedBtn.hidden = true;
+      if (natural) { store.del(posKey); resumeIdx = 0; }
+      playBtn.hidden = false;
+      playBtn.textContent = resumeIdx && !natural ? "▶ Resume listening" : "▶ Listen";
+      pauseBtn.hidden = true; prevBtn.hidden = true; nextBtn.hidden = true;
+      stopBtn.hidden = true; prog.hidden = true;
+      if (natural && wasPlaying && !stoppedByUser && store.get("autoNext", false)) goNextTeaching();
+    }
+    function stopPlayback(clearResume) {
+      stoppedByUser = true; playing = false; paused = false;
+      clearInterval(keepAlive); gen++;
+      try { if (nativeBridge) nativeBridge.stop(); else window.speechSynthesis.cancel(); } catch (e) {}
+      if (clearResume) { store.del(posKey); resumeIdx = 0; }
+      else if (idx > 0 && idx < queue.length - 1) { resumeIdx = idx; savePos(); }
+      finish(false);
     }
 
     playBtn.addEventListener("click", function () {
@@ -174,33 +218,117 @@
         setTimeout(function () { playBtn.textContent = "▶ Listen"; }, 3500);
         return;
       }
-      start();
+      start(resumeIdx);
     });
     pauseBtn.addEventListener("click", function () {
       if (!playing) return;
-      if (paused) { paused = false; if (nativeBridge) { try{nativeBridge.resume();}catch(e){} } else window.speechSynthesis.resume(); pauseBtn.textContent = "❚❚ Pause"; }
-      else { paused = true; if (nativeBridge) { try{nativeBridge.pause();}catch(e){} } else window.speechSynthesis.pause(); pauseBtn.textContent = "▶ Resume"; }
+      if (paused) {
+        paused = false;
+        if (nativeBridge) { try { nativeBridge.resume(); } catch (e) {} }
+        else window.speechSynthesis.resume();
+        pauseBtn.textContent = "❚❚";
+      } else {
+        paused = true; savePos(); resumeIdx = idx;
+        if (nativeBridge) { try { nativeBridge.pause(); } catch (e) {} }
+        else window.speechSynthesis.pause();
+        pauseBtn.textContent = "▶ Resume";
+      }
     });
-    stopBtn.addEventListener("click", function () {
-      playing = false; paused = false; clearInterval(keepAlive);
-      if (nativeBridge) { try{nativeBridge.stop();}catch(e){} } else window.speechSynthesis.cancel();
-      finish();
-    });
+    stopBtn.addEventListener("click", function () { stopPlayback(true); });
+    function seek(delta) {
+      if (!playing) return;
+      idx = Math.max(0, Math.min(idx + delta, queue.length - 1));
+      savePos(); resumeIdx = idx; paused = false; pauseBtn.textContent = "❚❚";
+      if (nativeBridge) {
+        try { if (delta < 0) nativeBridge.prev(); else nativeBridge.next(); } catch (e) {}
+      } else { gen++; window.speechSynthesis.cancel(); setTimeout(speakNext, 60); }
+    }
+    prevBtn.addEventListener("click", function () { seek(-1); });
+    nextBtn.addEventListener("click", function () { seek(1); });
     speedBtn.addEventListener("click", function () {
       speedIdx = (speedIdx + 1) % speeds.length;
       speedBtn.textContent = speeds[speedIdx] + "×";
-      if (playing && !paused) { // restart current sentence at the new speed
-        if (nativeBridge) { try{nativeBridge.setRate(speeds[speedIdx]);}catch(e){} }
+      store.set("listenRate", speeds[speedIdx]);
+      if (playing && !paused) {
+        if (nativeBridge) { try { nativeBridge.setRate(speeds[speedIdx]); } catch (e) {} }
         else { gen++; window.speechSynthesis.cancel(); setTimeout(speakNext, 60); }
       }
     });
 
-    /* --- Simple accessibility: large text, contrast, bookmark, resume, search, home --- */
-    var store = {
-      get: function (k, d) { try { var v = localStorage.getItem("hc-" + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
-      set: function (k, v) { try { localStorage.setItem("hc-" + k, JSON.stringify(v)); } catch (e) {} }
-    };
-    var mainEl = document.querySelector("article") || document.querySelector("main") || document.querySelector(".wrap") || document.body;
+    /* Sleep timer: stops the voice after the chosen time. Session only. */
+    var sleepMins = [0, 10, 20, 30, 45, 60], sleepIdx = 0, sleepTimer = null, sleepEnds = 0, sleepTick = null;
+    function setSleep(mins) {
+      clearTimeout(sleepTimer); clearInterval(sleepTick); sleepEnds = 0;
+      if (nativeBridge && typeof nativeBridge.setSleep === "function") {
+        try { nativeBridge.setSleep(mins); } catch (e) {}
+      }
+      if (!mins) { renderSleep(); return; }
+      sleepEnds = Date.now() + mins * 60000;
+      sleepTimer = setTimeout(function () {
+        sleepIdx = 0; sleepEnds = 0; renderSleep();
+        if (playing) stopPlayback(false);
+      }, mins * 60000);
+      sleepTick = setInterval(renderSleep, 20000);
+      renderSleep();
+    }
+    function renderSleep() {
+      if (!sleepBtn) return;
+      if (!sleepEnds) sleepBtn.textContent = "🌙 Sleep timer: Off";
+      else {
+        var left = Math.max(1, Math.round((sleepEnds - Date.now()) / 60000));
+        sleepBtn.textContent = "🌙 Sleep in " + left + " min (tap to change)";
+      }
+    }
+
+    /* Keep playing: next teaching = explicit Next link, else the next
+       content page after this one in the Ministry Library list. */
+    var HUBS = ["/", "/library/", "/books/", "/courses/", "/episodes/", "/feeling/",
+      "/gather-grow/", "/links/", "/prayer-wall/", "/previous-teachings/",
+      "/from-lewiss-heart/", "/start-here/", "/ask/", "/generator/", "/beliefs/"];
+    function norm(p) {
+      try { p = decodeURIComponent(p); } catch (e) {}
+      return p.replace(/index\.html$/, "").replace(/\/$/, "") || "/";
+    }
+    function goNextTeaching() {
+      var next = null;
+      var rel = document.querySelector('a[rel~="next"]');
+      if (rel && rel.href) next = rel.href;
+      if (!next) {
+        var anchors = document.querySelectorAll("a[href]");
+        for (var i = 0; i < anchors.length; i++) {
+          var t = (anchors[i].textContent || "").trim();
+          if (/^(next|continue)\b/i.test(t) && anchors[i].hostname === location.hostname &&
+              norm(anchors[i].pathname) !== norm(path)) { next = anchors[i].href; break; }
+        }
+      }
+      if (next) { location.href = next.split("#")[0] + (next.indexOf("?") < 0 ? "?" : "&") + "hc-play=1"; return; }
+      fetch("/library/", { credentials: "same-origin" }).then(function (r) { return r.text(); })
+        .then(function (html) {
+          var doc = new DOMParser().parseFromString(html, "text/html");
+          var seen = {}, list = [];
+          var links = doc.querySelectorAll("a[href]");
+          for (var i = 0; i < links.length; i++) {
+            var a = links[i];
+            if (a.hostname !== location.hostname) continue;
+            var p = a.pathname;
+            if (HUBS.indexOf(p) >= 0 || seen[norm(p)]) continue;
+            seen[norm(p)] = true; list.push(p);
+          }
+          var at = -1;
+          for (var j = 0; j < list.length; j++) if (norm(list[j]) === norm(path)) { at = j; break; }
+          if (at >= 0 && at + 1 < list.length)
+            location.href = list[at + 1] + "?hc-play=1";
+          else {
+            playBtn.textContent = "▶ Listen (last in Library list)";
+            setTimeout(function () { playBtn.textContent = "▶ Listen"; }, 4000);
+          }
+        }).catch(function () { /* stay put; never strand the reader */ });
+    }
+
+    /* Reading help panel: text size, contrast, bookmarks, search,
+       sleep timer, keep-playing, start over, honest background note. */
+    var mainEl = document.querySelector("article") || document.querySelector("main") ||
+                 document.querySelector(".wrap") || document.body;
     function applyText(scale) {
       store.set("textScale", scale);
       if (mainEl) mainEl.style.fontSize = scale === 1 ? "" : Math.round(scale * 100) + "%";
@@ -219,17 +347,18 @@
     applyText(store.get("textScale", 1));
     applyContrast(store.get("contrast", false));
 
+    var aaBtn = btn("Aa", "", "Text size, sleep timer, bookmarks and search");
     var homeBtn = btn("⌂", "", "Back to home");
     homeBtn.addEventListener("click", function () { location.href = "/"; });
-    var aaBtn = btn("Aa", "", "Text size, contrast, bookmarks and search");
     bar.appendChild(aaBtn); bar.appendChild(homeBtn);
 
     var panel = document.createElement("div");
     panel.id = "hc-panel"; panel.hidden = true;
-    panel.setAttribute("role", "dialog"); panel.setAttribute("aria-label", "Reading help");
+    panel.setAttribute("role", "dialog"); panel.setAttribute("aria-label", "Reading and listening help");
     panel.innerHTML =
       '<style>#hc-panel{position:fixed;right:12px;bottom:calc(76px + env(safe-area-inset-bottom));z-index:9999;' +
-      'background:#0a1120;border:1px solid #d8b45a;border-radius:16px;padding:14px;width:min(320px,calc(100vw - 24px));' +
+      'background:#0a1120;border:1px solid #d8b45a;border-radius:16px;padding:14px;width:min(330px,calc(100vw - 24px));' +
+      'max-height:calc(100vh - 110px);overflow:auto;box-sizing:border-box;' +
       'font-family:Georgia,serif;color:#f3ead3;box-shadow:0 6px 24px rgba(0,0,0,.5)}' +
       '#hc-panel button{appearance:none;border:1px solid #d8b45a;background:#132033;color:#f3ead3;border-radius:999px;' +
       'min-height:48px;padding:0 14px;font-size:16px;font-family:inherit;margin:4px 2px;cursor:pointer}' +
@@ -237,7 +366,18 @@
       'border:1px solid #d8b45a;padding:0 12px;margin:6px 0;background:#fff;color:#0a1120}' +
       '#hc-panel a{color:#ffd94d;display:block;padding:8px 2px;font-size:16px}' +
       '#hc-panel .hc-row{display:flex;flex-wrap:wrap;align-items:center;gap:2px}' +
-      '#hc-panel h2{font-size:17px;margin:8px 0 2px;color:#d8b45a}</style>' +
+      '#hc-panel h2{font-size:17px;margin:10px 0 2px;color:#d8b45a}' +
+      '#hc-panel p{font-size:14px;line-height:1.45;color:#cfc3a3;margin:6px 0}</style>' +
+      '<h2>Listening</h2><div class="hc-row">' +
+      '<button type="button" data-hc="sleep">🌙 Sleep timer: Off</button></div>' +
+      '<div class="hc-row"><button type="button" data-hc="autonext"></button></div>' +
+      '<div class="hc-row"><button type="button" data-hc="restart">↺ Start this page over</button></div>' +
+      '<p>Speed is remembered. Your place is remembered — leave and come back, ' +
+      'and Listen becomes Resume. ⏮ and ⏭ move one part at a time.</p>' +
+      '<p>Honest word on background: in a browser, keep this tab open — switching ' +
+      'apps or locking the phone may stop the voice. In The Hope Connection app ' +
+      'it usually keeps reading with the screen off; if Android closes the app, ' +
+      'your place is still saved for Resume.</p>' +
       '<h2>Reading help</h2><div class="hc-row">' +
       '<button type="button" data-hc="smaller">A− Smaller</button>' +
       '<button type="button" data-hc="bigger">A+ Bigger</button>' +
@@ -249,6 +389,13 @@
       '<div class="hc-row"><button type="button" data-hc="search">Search</button>' +
       '<button type="button" data-hc="close">Close</button></div>';
     document.body.appendChild(panel);
+    var sleepBtn = panel.querySelector('[data-hc="sleep"]');
+    var autoBtn = panel.querySelector('[data-hc="autonext"]');
+    function renderAuto() {
+      autoBtn.textContent = store.get("autoNext", false)
+        ? "▶▶ Keep playing next teaching: On" : "▶▶ Keep playing next teaching: Off";
+    }
+    renderAuto(); renderSleep();
 
     function renderSaved() {
       var box = panel.querySelector('[data-hc="saved"]');
@@ -260,11 +407,21 @@
       });
     }
     renderSaved();
-    aaBtn.addEventListener("click", function () { panel.hidden = !panel.hidden; if (!panel.hidden) renderSaved(); });
+    aaBtn.addEventListener("click", function () {
+      panel.hidden = !panel.hidden;
+      if (!panel.hidden) { renderSaved(); renderAuto(); renderSleep(); }
+    });
     panel.addEventListener("click", function (e) {
       var act = e.target && e.target.getAttribute && e.target.getAttribute("data-hc");
       if (!act) return;
-      if (act === "bigger") applyText(Math.min(1.6, Math.round((store.get("textScale", 1) + 0.15) * 100) / 100));
+      if (act === "sleep") { sleepIdx = (sleepIdx + 1) % sleepMins.length; setSleep(sleepMins[sleepIdx]); }
+      else if (act === "autonext") { store.set("autoNext", !store.get("autoNext", false)); renderAuto(); }
+      else if (act === "restart") {
+        store.del(posKey); resumeIdx = 0;
+        if (playing) start(0); else playBtn.textContent = "▶ Listen";
+        panel.hidden = true;
+      }
+      else if (act === "bigger") applyText(Math.min(1.6, Math.round((store.get("textScale", 1) + 0.15) * 100) / 100));
       else if (act === "smaller") applyText(Math.max(0.85, Math.round((store.get("textScale", 1) - 0.15) * 100) / 100));
       else if (act === "contrast") applyContrast(!store.get("contrast", false));
       else if (act === "bookmark") {
@@ -283,12 +440,12 @@
       if (e.key === "Enter") panel.querySelector('[data-hc="search"]').click();
     });
 
-    /* Resume where you left off: remember scroll spot on long pages, offer one tap back. */
-    var posKey = "pos:" + location.pathname, savedPos = store.get(posKey, 0), saveTimer = null;
+    /* Scroll resume chip (unchanged from v1). */
+    var scrollKey = "pos:" + location.pathname, savedPos = store.get(scrollKey, 0), saveTimer = null;
     window.addEventListener("scroll", function () {
       clearTimeout(saveTimer);
       saveTimer = setTimeout(function () {
-        if (window.scrollY > 600) store.set(posKey, Math.round(window.scrollY));
+        if (window.scrollY > 600) store.set(scrollKey, Math.round(window.scrollY));
       }, 400);
     }, { passive: true });
     if (savedPos > 600 && document.documentElement.scrollHeight > savedPos + 400) {
@@ -302,7 +459,24 @@
     }
 
     window.addEventListener("pagehide", function () {
+      if (playing && idx > 0) { resumeIdx = idx; savePos(); }
       try { if (nativeBridge) nativeBridge.stop(); else window.speechSynthesis.cancel(); } catch (e) {}
     });
+
+    /* Arrived from "keep playing": start on our own where the platform
+       allows it (the app always does; some browsers need one tap). */
+    try {
+      if (new URLSearchParams(location.search).get("hc-play") === "1" && store.get("autoNext", false)) {
+        setTimeout(function () {
+          start(0);
+          if (!nativeBridge) setTimeout(function () {
+            if (playing && !window.speechSynthesis.speaking && !window.speechSynthesis.pending) {
+              stopPlayback(false); resumeIdx = 0;
+              playBtn.textContent = "▶ Tap to keep listening";
+            }
+          }, 1800);
+        }, 700);
+      }
+    } catch (e) {}
   }
 })();
