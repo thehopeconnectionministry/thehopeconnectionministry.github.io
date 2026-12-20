@@ -54,7 +54,7 @@
 
 
   /* Your Next Step footer (Dec 13, 2026 audit): no page is a dead end.
-     One door first: the Dec 16 book (not out yet), then Feeling,
+     One door first: the free book, then Feeling,
      Gather & Grow, and help. Skips redirect stubs and pages that
      already carry both Feeling and Gather & Grow doors, and any page
      with a static #hc-next-step footer. */
@@ -72,12 +72,13 @@
         "border-radius:14px;padding:24px;text-align:center;font-family:Georgia,serif;color:#f3ead3";
       s.innerHTML =
         '<h2 style="margin-top:0;color:#f0d47a">Your Next Step</h2>' +
-        '<p><strong>&ldquo;Hope Met Me Where I Was&rdquo;</strong> &mdash; Lewis\'s book, coming ' +
-        '<strong>December 16, 2026</strong>. Not out yet &mdash; ' +
-        '<a href="/articles/hope-met-me-where-i-was-announcement/" style="color:#f0d47a">read the announcement</a>.</p>' +
+        '<p><strong>&ldquo;Hope Met Me Where I Was&rdquo;</strong> &mdash; Lewis\'s book, free now: ' +
+        'download the PDF or EPUB free, print at cost &mdash; ' +
+        '<a href="/books/hope-met-me-where-i-was/" style="color:#f0d47a">get the free book</a>.</p>' +
+        '<p style="font-weight:bold;color:#f0d47a">Christ Proclaimed. Jesus is Lord.</p>' +
         '<p><a href="/feeling/" style="color:#f0d47a">How are you feeling today?</a> &middot; ' +
         '<a href="/gather-grow/" style="color:#f0d47a">Gather &amp; Grow &mdash; your next step</a> &middot; ' +
-        '<a href="/help/" style="color:#f0d47a">Need help now?</a></p>' +
+        '<a href="/help/" style="color:#f0d47a">Need Help Now</a></p>' +
         '<p><a href="/library/" style="color:#f0d47a">Ministry Library</a> &middot; ' +
         '<a href="/books/" style="color:#f0d47a">Books Shelf</a> &middot; ' +
         '<a href="/sneak-peek/" style="color:#f0d47a">Sneak Peek &amp; release order</a></p>';
