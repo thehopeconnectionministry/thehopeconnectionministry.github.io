@@ -11,16 +11,85 @@
 <meta property="og:url" content="https://thehopeconnectionministry.github.io/hope-minutes/">
 <link rel="stylesheet" href="../assets/style.css">
 <style>
-.hm-hero{background:#0d1b2e;color:#f5eeda;border-radius:14px;padding:28px 22px;margin:18px 0}
-.hm-hero h1{color:#f5eeda;margin:0 0 10px}
-.hm-hero .gold{color:#d9a441;letter-spacing:.14em;font-size:.8rem;font-weight:700}
-.hm-verse{border-left:4px solid #d9a441;padding:10px 16px;margin:20px 0;background:rgba(217,164,65,.08)}
+/* Ancient calming look (Lewis-approved, Dec 26, 2026): aged sepia parchment,
+   navy / rubric red / gold, serif, subtle shadow-art. Style only. */
+:root{--sepia:#e9dcbd;--parchment:#f4ecd4;--ink2:#2b2113;--navy2:#10233f;--navy-deep2:#0a1830;--rubric:#8c2f26;--gold2:#b8912f;--gold-light2:#e3c878}
+body{background:
+ radial-gradient(ellipse 90% 55% at 50% -5%,rgba(255,250,230,.75),transparent 60%),
+ radial-gradient(ellipse 60% 40% at 8% 30%,rgba(160,120,60,.16),transparent 65%),
+ radial-gradient(ellipse 60% 40% at 95% 65%,rgba(140,90,40,.14),transparent 65%),
+ radial-gradient(ellipse 120% 90% at 50% 115%,rgba(90,60,25,.20),transparent 60%),
+ linear-gradient(180deg,#efe2c2 0%,var(--sepia) 45%,#e2d0a8 100%);
+ background-attachment:fixed;color:var(--ink2);
+ font-family:Georgia,'Iowan Old Style','Times New Roman',serif;font-size:17.5px;line-height:1.72}
+a{color:#7a2a20}
+.site-header{background:linear-gradient(180deg,var(--navy2),var(--navy-deep2));color:#f4ecd4;
+ border-bottom:4px double var(--gold2);box-shadow:0 2px 0 var(--rubric),0 10px 24px rgba(43,30,10,.35);
+ padding:16px 18px 14px}
+.site-header img.logo{border:2px solid var(--gold2);box-shadow:0 3px 10px rgba(0,0,0,.45)}
+.site-header .wordmark strong{font-family:Georgia,serif;font-size:20px;letter-spacing:.4px;color:#f7efda}
+.site-header .wordmark span{color:var(--gold-light2);font-style:italic;font-size:13.5px}
+.site-nav a{color:#f4ecd4;font-size:15.5px}
+.site-nav a:hover{color:var(--gold-light2)}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;color:var(--navy2)}
+h1{font-size:clamp(30px,7vw,40px);line-height:1.18}
+h2{font-size:25px;margin-top:40px;padding-bottom:8px;border-bottom:3px double var(--gold2)}
+h2::after{content:"";display:block;width:64px;height:2px;background:var(--rubric);margin:8px auto 0}
+h3{font-size:20px}
+.hero h1{color:#f7efda;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.hero p.tagline{color:var(--gold-light2)}
+.listen-box h2{color:var(--gold-light2);border-bottom:none}
+.listen-box h2::after{display:none}
+.lede{color:#43331a;font-size:19.5px}
+.wrap{padding:28px 20px 64px}
+.post-card{background:linear-gradient(180deg,#f8f1dc,var(--parchment));border:1px solid #c9b183;
+ border-radius:10px;box-shadow:0 8px 22px rgba(80,58,20,.22),inset 0 1px 0 rgba(255,255,255,.6)}
+.post-card .date{color:#6b5636;font-style:italic}
+.post-card p.excerpt{color:#43331a}
+.read-more{color:var(--rubric)}
+.scripture-box{background:linear-gradient(180deg,var(--navy2),var(--navy-deep2));color:#f4ecd4;
+ border:1px solid var(--gold2);border-left:5px solid var(--gold2);border-right:5px solid var(--gold2);
+ box-shadow:0 10px 26px rgba(43,30,10,.35);border-radius:8px}
+.scripture-box .ref{color:var(--gold-light2)}
+.pull-quote{color:var(--navy2);border-top:3px double var(--gold2);border-bottom:3px double var(--gold2);font-style:italic}
+blockquote{border-left:4px solid var(--rubric);color:#43331a}
+.guide-box{background:linear-gradient(180deg,#f8f1dc,var(--parchment));border:2px solid var(--gold2);
+ box-shadow:0 8px 22px rgba(80,58,20,.20)}
+.listen-box{background:linear-gradient(180deg,var(--navy2),var(--navy-deep2));border:1px solid var(--gold2);
+ box-shadow:0 10px 26px rgba(43,30,10,.35)}
+.btn{background:linear-gradient(180deg,#d9b45c,var(--gold2));color:var(--navy-deep2);
+ box-shadow:0 4px 12px rgba(80,58,20,.35);border-radius:8px}
+.btn.ghost{background:transparent;color:#f4ecd4;border:2px solid var(--gold2)}
+.tags li{border-color:var(--rubric);color:var(--rubric);background:rgba(244,236,212,.6)}
+hr{border-top:3px double #c9b183}
+figure img{box-shadow:0 12px 30px rgba(43,30,10,.35)}
+footer.site-footer{background:linear-gradient(180deg,var(--navy2),var(--navy-deep2));color:#e8dcbc;
+ border-top:4px double var(--gold2);box-shadow:0 -2px 0 var(--rubric)}
+footer.site-footer a{color:var(--gold-light2)}
+@media(max-width:640px){body{font-size:17px}.wrap{padding:22px 17px 52px}h2{font-size:23px}
+ .site-nav{gap:8px 15px}.site-nav a{font-size:15px;padding:3px 0}}
+
+.hm-hero{background:linear-gradient(180deg,var(--navy2),var(--navy-deep2));color:#f4ecd4;
+ border:1px solid var(--gold2);border-radius:12px;padding:30px 24px;margin:18px 0;
+ box-shadow:0 12px 30px rgba(43,30,10,.38),inset 0 1px 0 rgba(227,200,120,.35);text-align:center}
+.hm-hero h1{color:#f7efda;margin:0 0 12px;border:none}
+.hm-hero h1::after{display:none}
+.hm-hero .gold{color:var(--gold-light2);letter-spacing:.16em;font-size:.82rem;font-weight:700}
+.hm-verse{border-left:5px solid var(--rubric);border-right:5px solid var(--rubric);
+ padding:14px 20px;margin:22px 0;background:rgba(244,236,212,.75);text-align:center;
+ font-size:19px;font-style:italic;box-shadow:0 6px 18px rgba(80,58,20,.18)}
+.hm-verse strong{color:var(--rubric);font-style:normal}
 .hm-grid{display:grid;grid-template-columns:1fr;gap:12px;margin:18px 0}
 @media(min-width:640px){.hm-grid{grid-template-columns:1fr 1fr}}
-.hm-card{border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:16px}
-.hm-card h3{margin:0 0 6px}
-.hm-btn{display:inline-block;background:#d9a441;color:#0d1b2e;font-weight:700;padding:14px 22px;border-radius:10px;text-decoration:none;margin:10px 0}
-.hm-help{border:2px solid #b3402e;border-radius:12px;padding:16px;margin:22px 0}
+.hm-card{background:linear-gradient(180deg,#f8f1dc,var(--parchment));border:1px solid #c9b183;
+ border-radius:10px;padding:17px;box-shadow:0 8px 20px rgba(80,58,20,.20)}
+.hm-card h3{margin:0 0 6px;text-align:left}
+.hm-btn{display:inline-block;background:linear-gradient(180deg,#d9b45c,var(--gold2));color:var(--navy-deep2);
+ font-weight:700;padding:15px 24px;border-radius:8px;text-decoration:none;margin:10px 0;
+ box-shadow:0 5px 14px rgba(80,58,20,.38);font-size:17px}
+.hm-help{border:2px solid var(--rubric);border-radius:10px;padding:18px;margin:24px 0;
+ background:rgba(244,236,212,.8);box-shadow:0 8px 20px rgba(120,50,30,.18)}
+.hm-help h2{color:var(--rubric)}
 </style>
 </head>
 <body>
