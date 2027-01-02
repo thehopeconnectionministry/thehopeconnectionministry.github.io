@@ -553,3 +553,44 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", addLegalFooter);
   else addLegalFooter();
 })();
+
+/* Jan 1, 2027 banner + styling repair (one file, every page):
+   173 teaching hero photos point at image files that were never
+   uploaded, and ~15 recent pages miss the stylesheet link.
+   Broken hero images fall back to the navy wax-seal logo over
+   the designed hero background; pages without style.css get it. */
+(function () {
+  "use strict";
+  function fix() {
+    try {
+      var hasCss = false;
+      var links = document.querySelectorAll('link[rel="stylesheet"]');
+      for (var i = 0; i < links.length; i++)
+        if ((links[i].getAttribute("href") || "").indexOf("style.css") >= 0) hasCss = true;
+      if (!hasCss) {
+        var l = document.createElement("link");
+        l.rel = "stylesheet"; l.href = "/assets/style.css";
+        document.head.appendChild(l);
+      }
+      var imgs = document.querySelectorAll(".hero img, article img");
+      for (var j = 0; j < imgs.length; j++) {
+        (function (img) {
+          function fallback() {
+            if (img.getAttribute("data-hc-fallback")) return;
+            img.setAttribute("data-hc-fallback", "1");
+            img.src = "/assets/img/logo-b.svg";
+            img.style.objectFit = "contain";
+            img.style.background = "linear-gradient(180deg,#10233f,#0a1830)";
+            img.style.padding = "24px";
+            img.style.boxSizing = "border-box";
+          }
+          img.addEventListener("error", fallback);
+          if (img.complete && img.naturalWidth === 0) fallback();
+        })(imgs[j]);
+      }
+    } catch (e) { /* never break the page */ }
+  }
+  if (document.readyState === "loading")
+    document.addEventListener("DOMContentLoaded", fix);
+  else fix();
+})();
